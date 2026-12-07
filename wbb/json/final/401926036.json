@@ -286,7 +286,7 @@
 },
 {
 "name": "fastBreakPoints",
-"displayValue": "10",
+"displayValue": "9",
 "abbreviation": "FBPs",
 "label": "Fast Break Points"
 },
@@ -436,7 +436,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"3",
+"13",
 "3",
 "1-1",
 "1-1",
@@ -532,7 +532,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"37",
+"26",
 "18",
 "6-10",
 "0-1",
@@ -580,7 +580,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"16",
+"26",
 "15",
 "4-10",
 "0-2",
@@ -628,7 +628,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"10",
+"20",
 "7",
 "2-3",
 "2-2",
@@ -676,7 +676,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"32",
+"22",
 "4",
 "0-3",
 "0-0",
@@ -820,7 +820,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"34",
+"24",
 "6",
 "2-4",
 "2-4",
@@ -1135,7 +1135,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"19",
+"28",
 "22",
 "8-10",
 "0-0",
@@ -1183,7 +1183,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"38",
+"28",
 "24",
 "11-16",
 "0-0",
@@ -1279,7 +1279,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"26",
+"36",
 "12",
 "5-7",
 "1-2",
@@ -1375,7 +1375,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"4",
+"6",
 "0",
 "0-0",
 "0-0",
@@ -1423,7 +1423,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"21",
+"11",
 "2",
 "1-2",
 "0-0",
@@ -1471,7 +1471,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"18",
+"28",
 "2",
 "1-6",
 "0-1",
@@ -1519,7 +1519,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"18",
+"9",
 "0",
 "0-2",
 "0-1",
@@ -1567,7 +1567,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"5",
+"4",
 "0",
 "0-2",
 "0-0",
@@ -1615,7 +1615,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"23",
+"13",
 "4",
 "1-4",
 "0-3",
@@ -1779,7 +1779,7 @@
 "onWatchESPN": true,
 "recent": false,
 "wallclockAvailable": false,
-"boxscoreSource": "basic",
+"boxscoreSource": "full",
 "playByPlaySource": "none",
 "competitors": [
 {
@@ -2270,7 +2270,7 @@
 "isNational": true
 }
 ],
-"boxscoreMinutes": false,
+"boxscoreMinutes": true,
 "home": {
 "id": "2229",
 "guid": "ab5301e5-944c-9d61-e846-1e09951b2c78",
@@ -3466,6 +3466,70 @@
 ]
 },
 {
+"team": "Temple",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/218/temple-owls",
+"id": "218",
+"uid": "s:40~l:54~t:218",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "7-1",
+"displayValue": "7-1"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-23T22:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/218.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-23T22:08Z"
+}
+]
+},
+{
 "team": "Tulane",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/2655/tulane-green-wave",
 "id": "2655",
@@ -3518,70 +3582,6 @@
 },
 {
 "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2655.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2025-12-23T22:08Z"
-}
-]
-},
-{
-"team": "Temple",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/218/temple-owls",
-"id": "218",
-"uid": "s:40~l:54~t:218",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "6-1",
-"displayValue": "6-1"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2025-12-23T22:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/218.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3863,8 +3863,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "4-3",
-"displayValue": "4-3"
+"summary": "4-4",
+"displayValue": "4-4"
 },
 {
 "name": "gamesBehind",
@@ -3910,70 +3910,6 @@
 "dark"
 ],
 "lastUpdated": "2025-12-23T22:08Z"
-}
-]
-},
-{
-"team": "UAB",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/5/uab-blazers",
-"id": "5",
-"uid": "s:40~l:54~t:5",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "4-4",
-"displayValue": "4-4"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2026-07-01T04:35Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2026-07-01T04:34Z"
 }
 ]
 },
@@ -4042,6 +3978,70 @@
 ]
 },
 {
+"team": "UAB",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/5/uab-blazers",
+"id": "5",
+"uid": "s:40~l:54~t:5",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "4-5",
+"displayValue": "4-5"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2026-07-01T04:35Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/5.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2026-07-01T04:34Z"
+}
+]
+},
+{
 "team": "Wichita State",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/2724/wichita-state-shockers",
 "id": "2724",
@@ -4055,8 +4055,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "4-5",
-"displayValue": "4-5"
+"summary": "4-6",
+"displayValue": "4-6"
 },
 {
 "name": "gamesBehind",
@@ -4119,8 +4119,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "3-5",
-"displayValue": "3-5"
+"summary": "3-6",
+"displayValue": "3-6"
 },
 {
 "name": "gamesBehind",
@@ -4183,8 +4183,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "3-5",
-"displayValue": "3-5"
+"summary": "3-6",
+"displayValue": "3-6"
 },
 {
 "name": "gamesBehind",
@@ -4245,70 +4245,6 @@
 "standings": {
 "entries": [
 {
-"team": "Sam Houston",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2534/sam-houston-bearkats",
-"id": "2534",
-"uid": "s:40~l:54~t:2534",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "5-2",
-"displayValue": "5-2"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2025-12-23T22:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2534.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2026-01-05T20:06Z"
-}
-]
-},
-{
 "team": "Middle Tennessee",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/2393/middle-tennessee-blue-raiders",
 "id": "2393",
@@ -4322,8 +4258,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "6-3",
-"displayValue": "6-3"
+"summary": "7-3",
+"displayValue": "7-3"
 },
 {
 "name": "gamesBehind",
@@ -4386,8 +4322,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "6-3",
-"displayValue": "6-3"
+"summary": "7-3",
+"displayValue": "7-3"
 },
 {
 "name": "gamesBehind",
@@ -4450,8 +4386,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "5-3",
-"displayValue": "5-3"
+"summary": "6-3",
+"displayValue": "6-3"
 },
 {
 "name": "gamesBehind",
@@ -4497,6 +4433,70 @@
 "dark"
 ],
 "lastUpdated": "2025-12-23T22:08Z"
+}
+]
+},
+{
+"team": "Sam Houston",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2534/sam-houston-bearkats",
+"id": "2534",
+"uid": "s:40~l:54~t:2534",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "5-3",
+"displayValue": "5-3"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-23T22:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2534.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2026-01-05T20:06Z"
 }
 ]
 },
@@ -4642,8 +4642,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "4-5",
-"displayValue": "4-5"
+"summary": "4-6",
+"displayValue": "4-6"
 },
 {
 "name": "gamesBehind",
@@ -5402,8 +5402,8 @@
 "shortDisplayName": "MIN",
 "description": "The total number of minutes played.",
 "abbreviation": "MIN",
-"value": 37.0,
-"displayValue": "37"
+"value": 26.0,
+"displayValue": "26"
 },
 {
 "name": "assistTurnoverRatio",
@@ -5419,7 +5419,7 @@
 "value": "4",
 "label": "AST"
 },
-"summary": "6 TO, 37 MIN"
+"summary": "6 TO, 26 MIN"
 }
 ]
 },
@@ -5675,7 +5675,7 @@
 "onWatchESPN": true,
 "recent": false,
 "wallclockAvailable": false,
-"boxscoreSource": "basic",
+"boxscoreSource": "full",
 "playByPlaySource": "none",
 "competitors": [
 {
@@ -6166,7 +6166,7 @@
 "isNational": true
 }
 ],
-"boxscoreMinutes": false,
+"boxscoreMinutes": true,
 "home": {
 "id": "2229",
 "guid": "ab5301e5-944c-9d61-e846-1e09951b2c78",

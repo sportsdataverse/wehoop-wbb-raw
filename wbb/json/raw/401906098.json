@@ -23864,6 +23864,9 @@
 "dsi": {
 "href": "https://www.espn.com/video/clip?id=5ca4bbfdf9f51"
 }
+},
+"short": {
+"href": "https://www.espn.com/video/clip/_/id/50706722/game-highlights"
 }
 }
 },
@@ -24319,6 +24322,9 @@
 "isLiveBlog": false,
 "links": {
 "api": {
+"news": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50706862"
+},
 "self": {
 "href": "https://content.core.api.espn.com/v1/sports/news/50706862"
 }
@@ -24335,6 +24341,36 @@
 "href": "http://www.espn.com/ncw/recap?gameId=401906098"
 }
 },
+"metrics": [
+{
+"count": 0,
+"type": "views"
+},
+{
+"count": 0,
+"type": "fShares"
+},
+{
+"count": 0,
+"type": "tweets"
+},
+{
+"count": 0,
+"type": "comments"
+},
+{
+"count": 0,
+"type": "emails"
+},
+{
+"count": 0,
+"type": "votes"
+},
+{
+"count": 0,
+"type": "popularity"
+}
+],
 "premium": false
 },
 "videos": [
@@ -24463,6 +24499,70 @@
 "standings": {
 "entries": [
 {
+"team": "Stony Brook",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2619/stony-brook-seawolves",
+"id": "2619",
+"uid": "s:40~l:54~t:2619",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "7-2",
+"displayValue": "7-2"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2619.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
 "team": "Charleston",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/232/charleston-cougars",
 "id": "232",
@@ -24523,70 +24623,6 @@
 "dark"
 ],
 "lastUpdated": "2023-12-13T21:30Z"
-}
-]
-},
-{
-"team": "Stony Brook",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2619/stony-brook-seawolves",
-"id": "2619",
-"uid": "s:40~l:54~t:2619",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "6-2",
-"displayValue": "6-2"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2619.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
 }
 ]
 },

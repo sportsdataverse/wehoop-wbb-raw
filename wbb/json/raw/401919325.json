@@ -69,7 +69,7 @@
 },
 {
 "name": "assists",
-"displayValue": "7",
+"displayValue": "12",
 "abbreviation": "AST",
 "label": "Assists"
 },
@@ -538,7 +538,7 @@
 "1-1",
 "0-0",
 "3",
-"1",
+"4",
 "1",
 "3",
 "0",
@@ -586,12 +586,12 @@
 "8-17",
 "1-6",
 "7-7",
-"5",
+"4",
 "1",
 "0",
 "2",
 "0",
-"1",
+"0",
 "4",
 "2"
 ]
@@ -636,7 +636,7 @@
 "0-1",
 "0-0",
 "2",
-"1",
+"2",
 "2",
 "2",
 "0",
@@ -831,12 +831,12 @@
 "0-0",
 "0-0",
 "0-0",
-"4",
+"5",
+"2",
+"0",
+"0",
+"0",
 "1",
-"0",
-"0",
-"0",
-"0",
 "4",
 "0"
 ]
@@ -1080,7 +1080,7 @@
 "5-14",
 "12-15",
 "35",
-"7",
+"12",
 "13",
 "14",
 "2",
@@ -2274,16 +2274,16 @@
 "displayName": "Assists",
 "leaders": [
 {
-"displayValue": "1",
-"value": 1.0,
+"displayValue": "4",
+"value": 4.0,
 "athlete": {
-"id": "5176366",
-"uid": "s:40~l:54~a:5176366",
-"guid": "c3002e7b-3eff-3f39-91a5-a20634fba263",
-"lastName": "Weiss",
-"fullName": "Riley Weiss",
-"displayName": "Riley Weiss",
-"shortName": "R. Weiss",
+"id": "5241574",
+"uid": "s:40~l:54~a:5241574",
+"guid": "162ed7d9-c7da-3067-ba47-ca31799f0522",
+"lastName": "Broom",
+"fullName": "Mia Broom",
+"displayName": "Mia Broom",
+"shortName": "M. Broom",
 "links": [
 {
 "rel": [
@@ -2291,15 +2291,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5176366/riley-weiss",
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5241574/mia-broom",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5176366.png",
-"alt": "Riley Weiss"
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5241574.png",
+"alt": "Mia Broom"
 },
-"jersey": "24",
+"jersey": "5",
 "position": {
 "name": "Guard",
 "displayName": "Guard",
@@ -2323,8 +2323,8 @@
 "shortDisplayName": "AST",
 "description": "The number of times a player who passes the ball to a teammate in a way that leads to a score by field goal, meaning that he or she was \"assisting\" in the basket. There is some judgment involved in deciding whether a passer should be credited with an assist.",
 "abbreviation": "AST",
-"value": 1.0,
-"displayValue": "1"
+"value": 4.0,
+"displayValue": "4"
 },
 {
 "name": "turnovers",
@@ -2332,8 +2332,8 @@
 "shortDisplayName": "TO",
 "description": "The number of times a player loses possession to the other team.",
 "abbreviation": "TO",
-"value": 0.0,
-"displayValue": "0"
+"value": 1.0,
+"displayValue": "1"
 },
 {
 "name": "minutes",
@@ -2341,8 +2341,8 @@
 "shortDisplayName": "MIN",
 "description": "The total number of minutes played.",
 "abbreviation": "MIN",
-"value": 34.0,
-"displayValue": "34"
+"value": 30.0,
+"displayValue": "30"
 },
 {
 "name": "assistTurnoverRatio",
@@ -2350,15 +2350,15 @@
 "shortDisplayName": "AST/TO",
 "description": "The average number of assists a player or team records per turnover",
 "abbreviation": "AST/TO",
-"value": 0.0,
-"displayValue": "INF"
+"value": 4.0,
+"displayValue": "4.0"
 }
 ],
 "mainStat": {
-"value": "1",
+"value": "4",
 "label": "AST"
 },
-"summary": "0 TO, 34 MIN"
+"summary": "1 TO, 30 MIN"
 }
 ]
 },
@@ -26961,6 +26961,70 @@
 "standings": {
 "entries": [
 {
+"team": "Columbia",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/171/columbia-lions",
+"id": "171",
+"uid": "s:40~l:54~t:171",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "9-3",
+"displayValue": "9-3"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2026-07-01T04:35Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/171.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2026-07-01T04:34Z"
+}
+]
+},
+{
 "team": "Pennsylvania",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/219/pennsylvania-quakers",
 "id": "219",
@@ -27089,134 +27153,6 @@
 ]
 },
 {
-"team": "Columbia",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/171/columbia-lions",
-"id": "171",
-"uid": "s:40~l:54~t:171",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "8-3",
-"displayValue": "8-3"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2026-07-01T04:35Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/171.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2026-07-01T04:34Z"
-}
-]
-},
-{
-"team": "Dartmouth",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/159/dartmouth-big-green",
-"id": "159",
-"uid": "s:40~l:54~t:159",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "6-3",
-"displayValue": "6-3"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/159.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
 "team": "Yale",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/43/yale-bulldogs",
 "id": "43",
@@ -27230,8 +27166,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "7-4",
-"displayValue": "7-4"
+"summary": "8-4",
+"displayValue": "8-4"
 },
 {
 "name": "gamesBehind",
@@ -27345,10 +27281,10 @@
 ]
 },
 {
-"team": "Brown",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/225/brown-bears",
-"id": "225",
-"uid": "s:40~l:54~t:225",
+"team": "Dartmouth",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/159/dartmouth-big-green",
+"id": "159",
+"uid": "s:40~l:54~t:159",
 "stats": [
 {
 "id": "0",
@@ -27358,8 +27294,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "6-6",
-"displayValue": "6-6"
+"summary": "6-4",
+"displayValue": "6-4"
 },
 {
 "name": "gamesBehind",
@@ -27385,7 +27321,7 @@
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/159.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -27393,10 +27329,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2023-01-25T22:36Z"
+"lastUpdated": "2018-06-05T12:08Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/225.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/159.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -27404,7 +27340,7 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2023-01-25T22:35Z"
+"lastUpdated": "2018-06-05T12:08Z"
 }
 ]
 },
@@ -27469,6 +27405,70 @@
 "dark"
 ],
 "lastUpdated": "2026-02-09T23:17Z"
+}
+]
+},
+{
+"team": "Brown",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/225/brown-bears",
+"id": "225",
+"uid": "s:40~l:54~t:225",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "6-7",
+"displayValue": "6-7"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/225.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2023-01-25T22:36Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/225.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2023-01-25T22:35Z"
 }
 ]
 }
@@ -27676,6 +27676,70 @@
 ]
 },
 {
+"team": "Air Force",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2005/air-force-falcons",
+"id": "2005",
+"uid": "s:40~l:54~t:2005",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "5-6",
+"displayValue": "5-6"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-24T20:19Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2005.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-24T20:18Z"
+}
+]
+},
+{
 "team": "San Jos\u00e9 State",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/23/san-jose-state-spartans",
 "id": "23",
@@ -27792,70 +27856,6 @@
 },
 {
 "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2439.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2025-12-24T20:18Z"
-}
-]
-},
-{
-"team": "Air Force",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2005/air-force-falcons",
-"id": "2005",
-"uid": "s:40~l:54~t:2005",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "4-6",
-"displayValue": "4-6"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2025-12-24T20:19Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2005.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -28073,8 +28073,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "2-8",
-"displayValue": "2-8"
+"summary": "2-9",
+"displayValue": "2-9"
 },
 {
 "name": "gamesBehind",

@@ -31427,55 +31427,6 @@
 ]
 },
 {
-"active": false,
-"athlete": {
-"id": "5105726",
-"uid": "s:40~l:54~a:5105726",
-"guid": "4816a376-27c0-3ba0-b1de-a30bc71089ef",
-"displayName": "Brianna McLeod",
-"shortName": "B. McLeod",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5105726/brianna-mcleod",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5105726.png",
-"alt": "Brianna McLeod"
-},
-"jersey": "25",
-"position": {
-"name": "Forward",
-"displayName": "Forward",
-"abbreviation": "F"
-}
-},
-"starter": false,
-"didNotPlay": false,
-"ejected": false,
-"stats": [
-"0",
-"0",
-"0-0",
-"0-0",
-"0-0",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0",
-"0"
-]
-},
-{
 "active": true,
 "athlete": {
 "id": "5457759",
@@ -31621,6 +31572,41 @@
 "3",
 "0"
 ]
+},
+{
+"active": false,
+"athlete": {
+"id": "5105726",
+"uid": "s:40~l:54~a:5105726",
+"guid": "4816a376-27c0-3ba0-b1de-a30bc71089ef",
+"displayName": "Brianna McLeod",
+"shortName": "B. McLeod",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5105726/brianna-mcleod",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5105726.png",
+"alt": "Brianna McLeod"
+},
+"jersey": "25",
+"position": {
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F"
+}
+},
+"starter": false,
+"didNotPlay": true,
+"ejected": false,
+"stats": []
 }
 ],
 "totals": [
@@ -33764,70 +33750,6 @@
 ]
 },
 {
-"team": "American University",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/44/american-university-eagles",
-"id": "44",
-"uid": "s:40~l:54~t:44",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "2-7",
-"displayValue": "2-7"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/44.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
 "team": "Boston University",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/104/boston-university-terriers",
 "id": "104",
@@ -33841,8 +33763,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "2-8",
-"displayValue": "2-8"
+"summary": "3-8",
+"displayValue": "3-8"
 },
 {
 "name": "gamesBehind",
@@ -33888,6 +33810,70 @@
 "dark"
 ],
 "lastUpdated": "2020-07-22T18:35Z"
+}
+]
+},
+{
+"team": "American University",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/44/american-university-eagles",
+"id": "44",
+"uid": "s:40~l:54~t:44",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "2-8",
+"displayValue": "2-8"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/44.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
 }
 ]
 },
@@ -34172,8 +34158,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "6-3",
-"displayValue": "6-3"
+"summary": "6-4",
+"displayValue": "6-4"
 },
 {
 "name": "gamesBehind",
@@ -34364,8 +34350,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "5-5",
-"displayValue": "5-5"
+"summary": "6-5",
+"displayValue": "6-5"
 },
 {
 "name": "gamesBehind",

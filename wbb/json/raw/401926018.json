@@ -178,23 +178,23 @@
 "statistics": [
 {
 "name": "fieldGoalsMade-fieldGoalsAttempted",
-"displayValue": "15-54",
+"displayValue": "15-55",
 "label": "FG"
 },
 {
 "name": "fieldGoalPct",
-"displayValue": "28",
+"displayValue": "27",
 "abbreviation": "FG%",
 "label": "Field Goal %"
 },
 {
 "name": "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
-"displayValue": "6-27",
+"displayValue": "6-28",
 "label": "3PT"
 },
 {
 "name": "threePointFieldGoalPct",
-"displayValue": "22",
+"displayValue": "21",
 "abbreviation": "3P%",
 "label": "Three Point %"
 },
@@ -1383,12 +1383,12 @@
 "2-5",
 "2-4",
 "0-0",
-"1",
+"0",
 "4",
 "3",
 "2",
-"1",
-"1",
+"0",
+"0",
 "0",
 "2"
 ]
@@ -1534,7 +1534,7 @@
 "0",
 "1",
 "0",
-"0",
+"1",
 "1",
 "1",
 "1"
@@ -1674,8 +1674,8 @@
 "stats": [
 "15",
 "1",
-"0-3",
-"0-3",
+"0-4",
+"0-4",
 "1-2",
 "2",
 "0",
@@ -1775,12 +1775,12 @@
 "0-1",
 "0-1",
 "0-0",
+"1",
 "0",
 "0",
 "0",
 "0",
-"0",
-"0",
+"1",
 "0",
 "0"
 ]
@@ -1908,8 +1908,8 @@
 "totals": [
 "",
 "48",
-"15-54",
-"6-27",
+"15-55",
+"6-28",
 "12-25",
 "38",
 "9",
@@ -25660,70 +25660,6 @@
 ]
 },
 {
-"team": "American University",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/44/american-university-eagles",
-"id": "44",
-"uid": "s:40~l:54~t:44",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "2-7",
-"displayValue": "2-7"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/44.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
 "team": "Boston University",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/104/boston-university-terriers",
 "id": "104",
@@ -25737,8 +25673,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "2-8",
-"displayValue": "2-8"
+"summary": "3-8",
+"displayValue": "3-8"
 },
 {
 "name": "gamesBehind",
@@ -25784,6 +25720,70 @@
 "dark"
 ],
 "lastUpdated": "2020-07-22T18:35Z"
+}
+]
+},
+{
+"team": "American University",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/44/american-university-eagles",
+"id": "44",
+"uid": "s:40~l:54~t:44",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "2-8",
+"displayValue": "2-8"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/44.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
 }
 ]
 },

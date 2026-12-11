@@ -46,6 +46,8 @@ __pycache__/
 # ignore *.log anywhere else.
 *.log
 !logs/*.log
+# Real committed season logs used as fixtures by tests/test_check_scrape_log.py.
+!tests/fixtures/logs/*.log
 
 # Top-level run artifacts. logs/*.log stays tracked via the negation above;
 # stray *.out / *_logfile.txt at the repo root are run debris, not content.

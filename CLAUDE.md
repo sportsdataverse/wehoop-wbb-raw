@@ -61,6 +61,10 @@ ESPN parsing in `sportsdataverse-py`, not here.
 - `.github/workflows/wehoop_wbb_data_trigger.yaml` — on push to `wbb/**`, fires
   `repository_dispatch` event-type `daily_wbb_data` at `sportsdataverse/wehoop-wbb-data`,
   passing the commit message as client-payload. One push/day = one downstream dispatch.
+- `.github/workflows/scrape_health.yml` — the crontab run's exit 1 is seen by nobody, so
+  this runs `scripts/check_scrape_log.sh` on each pushed `logs/*.log` and goes red on its
+  `!!! SCRAPER FAILED` / `::error` lines (the 2026-12-03 schedules 403). It does not
+  cover a run that never starts or never pushes.
 
 ## Gotchas
 

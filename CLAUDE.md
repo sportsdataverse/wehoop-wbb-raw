@@ -54,10 +54,10 @@ ESPN parsing in `sportsdataverse-py`, not here.
 
 ## CI
 
-- `.github/workflows/daily_wbb_raw.yml` — cron (in-season windows, `30 6 UTC`,
-  2h before the data repo's `0 7 UTC`); runner `[self-hosted, sdv-droplet]`;
-  runs all scrapers then one `git add wbb/` + commit + push. `workflow_dispatch`
-  inputs `start_year`/`end_year`/`rescrape`.
+- No daily workflow: the daily run is the sdv-data root crontab (`30 6 * 1-4,11-12 *` America/New_York -> `scripts/daily_wbb_scraper.sh`), in `/mnt/sdv_repos/wehoop-wbb-raw`.
+  The repo is ~45 GB, too big for a GitHub-hosted runner, so backfills run there too:
+  `bash scripts/daily_wbb_scraper.sh -s 2025 -e 2025 -r false`. The self-hosted runner and
+  `daily_wbb_raw.yml` were retired 2026-12-10. `archive` tests run weekly from the same crontab.
 - `.github/workflows/wehoop_wbb_data_trigger.yaml` — on push to `wbb/**`, fires
   `repository_dispatch` event-type `daily_wbb_data` at `sportsdataverse/wehoop-wbb-data`,
   passing the commit message as client-payload. One push/day = one downstream dispatch.

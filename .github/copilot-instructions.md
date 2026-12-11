@@ -75,15 +75,13 @@ a **separate namespace** following build order — the numbers do not correspond
 
 ## Daily Umbrella Workflow
 
-`.github/workflows/daily_wbb_raw.yml` runs every WBB scraper sequentially on
-a single GitHub Actions cron and commits the cumulative output in one push,
-which fires `wehoop_wbb_data_trigger.yaml` exactly once per run.
+`scripts/daily_wbb_scraper.sh` runs every WBB scraper sequentially from
+the sdv-data root crontab (`30 6 * 1-4,11-12 *`, America/New_York)
+and commits the output, which fires `wehoop_wbb_data_trigger.yaml`. There is no
+daily GitHub Actions workflow (retired 2026-12-10 with the self-hosted runner).
 
-- Cron `0 5 UTC` daily, gated to the in-season windows used by
-  `wehoop-wbb-data/daily_wbb.yml` (late Oct, Nov-Dec, Jan-Mar, early Apr).
-- `workflow_dispatch` inputs: `start_year`, `end_year`, `rescrape`.
-- Scripts in run order (the workflow steps and
-  `scripts/daily_wbb_scraper.sh` mirror each other exactly — keep them in
+- Scripts in run order (`scripts/daily_wbb_scraper.sh` and
+  `python/espn_wbb_00_all_scrape.py` mirror each other — keep them in
   sync): `espn_wbb_01_schedules_scrape.py`, `espn_wbb_02_pbp_scrape.py`,
   `espn_wbb_08_team_rosters_scrape.py`, `espn_wbb_09_player_core_scrape.py`,
   `espn_wbb_06_player_season_stats_scrape.py`,

@@ -1,7 +1,7 @@
 """Run every WBB raw scraper for a season range, in dependency order.
 
-Mirrors the step order in ``.github/workflows/daily_wbb_raw.yml`` and
-``scripts/daily_wbb_scraper.sh`` so a local run and a CI run produce the same
+Mirrors the step order in ``scripts/daily_wbb_scraper.sh`` (the sdv-data
+crontab's daily run) so a local run and the daily run produce the same
 on-disk output.
 
 One dead scraper must not stop the others -- whatever DID scrape should still

@@ -222,7 +222,6 @@ wehoop-wbb-raw/
 
 | workflow | schedule | last run |
 |---|---|---|
-| [![daily_wbb_raw.yml](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/daily_wbb_raw.yml/badge.svg)](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/daily_wbb_raw.yml) | days 18-31 06:30 UTC in Oct; daily 06:30 UTC in Nov-Dec; daily 06:30 UTC in Jan-Apr; days 1-12 06:30 UTC in Apr | 2026-05-07 |
 | [![orphan_scripts.yml](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/orphan_scripts.yml/badge.svg)](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/orphan_scripts.yml) | on push / PR / dispatch | 2026-08-24 |
 | [![tests.yml](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/tests.yml/badge.svg)](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/tests.yml) | on push / PR / dispatch | 2026-08-24 |
 | [![wehoop_wbb_data_trigger.yaml](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/wehoop_wbb_data_trigger.yaml/badge.svg)](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/wehoop_wbb_data_trigger.yaml) | on push / dispatch | 2026-08-24 |

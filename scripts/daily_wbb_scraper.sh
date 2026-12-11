@@ -3,8 +3,8 @@
 #   schedules, per-game JSON (PBP), team rosters, player season stats,
 #   team season stats, standings, per-game rosters, per-game officials.
 #
-# Mirrors the step order in .github/workflows/daily_wbb_raw.yml so local
-# runs and CI runs produce the same on-disk output. WBB has no draft;
+# The daily run: the sdv-data root crontab calls this in season. Keep the
+# step order in step with python/espn_wbb_00_all_scrape.py. WBB has no draft;
 # any future annual datasets should get their own script.
 #
 # Usage: bash scripts/daily_wbb_scraper.sh -s 2025 -e 2025 [-r false]

@@ -35135,7 +35135,7 @@
 "timeoutsAvailable": false,
 "possessionArrowAvailable": false,
 "onWatchESPN": false,
-"recent": true,
+"recent": false,
 "wallclockAvailable": true,
 "boxscoreSource": "full",
 "playByPlaySource": "full",
@@ -36023,6 +36023,18 @@
 },
 {
 "rel": [
+"recap",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/womens-college-basketball/recap?gameId=401918900",
+"text": "Recap",
+"shortText": "Recap",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
 "boxscore",
 "desktop",
 "event"
@@ -36307,119 +36319,6 @@
 }
 ],
 "videos": [
-{
-"id": 50757896,
-"cerebroId": "6b1cd64ab6dd03530d145b39",
-"source": "espn",
-"headline": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
-"description": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
-"lastModified": "2026-12-12T05:06:25Z",
-"originalPublishDate": "2026-12-12T05:06:19Z",
-"duration": 77,
-"timeRestrictions": {
-"embargoDate": "2026-12-12T05:06:15Z",
-"expirationDate": "2037-12-31T05:00:00Z"
-},
-"deviceRestrictions": {
-"devices": [
-"settop",
-"tablet",
-"handset",
-"ipad",
-"desktop"
-],
-"type": "whitelist"
-},
-"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.jpg",
-"links": {
-"api": {
-"artwork": {
-"href": "https://artwork.api.espn.com/artwork/collections/media/15fda8aa-38b0-422a-bc1d-638f2f6a47e2"
-},
-"self": {
-"href": "https://content.core.api.espn.com/v1/video/clips/50757896"
-}
-},
-"mobile": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50757896/game-highlights",
-"alert": {
-"href": "https://m.espn.com/general/video/videoAlert?vid=50757896"
-},
-"progressiveDownload": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50757896/game-highlights"
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
-},
-"streaming": {
-"href": "https://watch.auth.api.espn.com/video/auth/brightcove/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50757896/game-highlights"
-}
-},
-"source": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4",
-"HD": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
-},
-"HLS": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
-},
-"HD": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
-},
-"cmaf": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8",
-"9x16": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
-}
-},
-"cmb": {
-"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
-},
-"shield": {
-"href": "https://watch.auth.api.espn.com/video/auth/media/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset"
-}
-},
-"flash": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
-},
-"full": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
-},
-"mezzanine": {
-"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
-}
-},
-"sportscenter": {
-"href": "sportscenter://x-callback-url/showVideo?videoID=50757896&videoDSI=00736ad5aa5cf"
-},
-"web": {
-"href": "https://www.espn.com/video/clip/_/id/50757896/game-highlights",
-"self": {
-"href": "https://www.espn.com/video/clip/_/id/50757896/game-highlights",
-"dsi": {
-"href": "https://www.espn.com/video/clip?id=00736ad5aa5cf"
-}
-}
-}
-},
-"ad": {
-"bundle": "sportscenter",
-"sport": "ncw"
-},
-"tracking": {
-"coverageType": "Final Game Highlight",
-"leagueName": "NCAA Women's Basketball",
-"program": "NCAA Womens Basketball",
-"sportName": "basketball",
-"trackingId": "dm_20261212_NCW_cal_state_bakersfield_roadrunners_vs_ucla_bruins_game_highlights",
-"trackingName": "NCW_One-Play (Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights) 2026/12/12 ESHEET"
-}
-},
 {
 "id": 50757091,
 "cerebroId": "6b1cbc4d70a57a04f3ee90d4",
@@ -37141,10 +37040,10 @@
 ]
 },
 {
-"team": "California Baptist",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2856/california-baptist-lancers",
-"id": "2856",
-"uid": "s:40~l:54~t:2856",
+"team": "UC Irvine",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/300/uc-irvine-anteaters",
+"id": "300",
+"uid": "s:40~l:54~t:300",
 "stats": [
 {
 "id": "0",
@@ -37154,8 +37053,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "7-3",
-"displayValue": "7-3"
+"summary": "6-3",
+"displayValue": "6-3"
 },
 {
 "name": "gamesBehind",
@@ -37181,7 +37080,7 @@
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -37189,10 +37088,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2023-01-23T21:39Z"
+"lastUpdated": "2018-06-05T12:08Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2856.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/300.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -37200,7 +37099,7 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2023-01-23T21:39Z"
+"lastUpdated": "2018-06-05T12:08Z"
 }
 ]
 },
@@ -37269,10 +37168,10 @@
 ]
 },
 {
-"team": "UC Irvine",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/300/uc-irvine-anteaters",
-"id": "300",
-"uid": "s:40~l:54~t:300",
+"team": "California Baptist",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2856/california-baptist-lancers",
+"id": "2856",
+"uid": "s:40~l:54~t:2856",
 "stats": [
 {
 "id": "0",
@@ -37282,8 +37181,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "5-3",
-"displayValue": "5-3"
+"summary": "7-4",
+"displayValue": "7-4"
 },
 {
 "name": "gamesBehind",
@@ -37309,7 +37208,7 @@
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -37317,10 +37216,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2023-01-23T21:39Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/300.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2856.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -37328,7 +37227,7 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2023-01-23T21:39Z"
 }
 ]
 },
@@ -37346,8 +37245,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "5-4",
-"displayValue": "5-4"
+"summary": "5-5",
+"displayValue": "5-5"
 },
 {
 "name": "gamesBehind",
@@ -37410,8 +37309,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "3-5",
-"displayValue": "3-5"
+"summary": "3-6",
+"displayValue": "3-6"
 },
 {
 "name": "gamesBehind",
@@ -37664,6 +37563,70 @@
 "standings": {
 "entries": [
 {
+"team": "Minnesota",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/135/minnesota-golden-gophers",
+"id": "135",
+"uid": "s:40~l:54~t:135",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "12-0",
+"displayValue": "12-0"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "1-0",
+"displayValue": "1-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2025-12-23T01:44Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/135.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2025-12-23T01:44Z"
+}
+]
+},
+{
 "team": "Michigan",
 "link": "https://www.espn.com/womens-college-basketball/team/_/id/130/michigan-wolverines",
 "id": "130",
@@ -37716,70 +37679,6 @@
 },
 {
 "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/130.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2025-12-23T01:44Z"
-}
-]
-},
-{
-"team": "Minnesota",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/135/minnesota-golden-gophers",
-"id": "135",
-"uid": "s:40~l:54~t:135",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "11-0",
-"displayValue": "11-0"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "1-0",
-"displayValue": "1-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2025-12-23T01:44Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/135.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -38253,8 +38152,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "9-1",
-"displayValue": "9-1"
+"summary": "10-1",
+"displayValue": "10-1"
 },
 {
 "name": "gamesBehind",
@@ -38317,8 +38216,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "9-1",
-"displayValue": "9-1"
+"summary": "10-1",
+"displayValue": "10-1"
 },
 {
 "name": "gamesBehind",
@@ -38826,7 +38725,691 @@
 ],
 "isSameConference": true
 },
-"article": [],
+"article": {
+"id": 50766893,
+"nowId": "1-50766893",
+"contentKey": "50766893-1-21-1",
+"dataSourceIdentifier": "9fc333b9719de",
+"publishedkey": "ncw401918900",
+"type": "Recap",
+"gameId": "401918900",
+"headline": "No. 10 UCLA women rout Cal State Bakersfield 85-40 for their 41st consecutive victory",
+"description": "\u2014 KK Bransford scored 20 points, hitting 10 of 11 free throws, and No. 10 UCLA routed Cal State Bakersfield 85-40 on Friday night for its 41st consecutive victory.",
+"linkText": "No. 10 UCLA women rout Cal State Bakersfield 85-40 for their 41st consecutive victory",
+"categorized": "2026-12-13T04:04:32Z",
+"originallyPosted": "2026-12-13T04:04:31Z",
+"lastModified": "2026-12-13T04:04:32Z",
+"published": "2026-12-13T04:04:31Z",
+"section": "Women's College Basketball",
+"source": "AP",
+"images": [
+{
+"type": "Media",
+"name": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"caption": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"height": 324,
+"width": 576,
+"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.jpg"
+}
+],
+"video": [
+{
+"id": 50757896,
+"dataSourceIdentifier": "00736ad5aa5cf",
+"cerebroId": "6b1cd64ab6dd03530d145b39",
+"pccId": "15fda8aa-38b0-422a-bc1d-638f2f6a47e2",
+"source": "espn",
+"headline": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"shortHeadline": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"caption": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"title": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"description": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"shortDescription": "Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights",
+"lastModified": "2026-12-12T05:06:25Z",
+"originalPublishDate": "2026-12-12T05:06:19Z",
+"premium": false,
+"syndicatable": true,
+"duration": 77,
+"videoRatio": "16:9,9:16",
+"timeRestrictions": {
+"embargoDate": "2026-12-12T05:06:15Z",
+"expirationDate": "2037-12-31T05:00:00Z"
+},
+"deviceRestrictions": {
+"devices": [
+"settop",
+"tablet",
+"handset",
+"ipad",
+"desktop"
+],
+"type": "whitelist"
+},
+"gameId": 401918900,
+"plays": [
+{
+"id": 401918900122846803
+}
+],
+"thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.jpg",
+"images": [
+{
+"name": "Poster Image",
+"caption": "",
+"alt": "",
+"credit": "",
+"height": 324,
+"width": 576,
+"url": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.jpg"
+}
+],
+"posterImages": {
+"default": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1_default.jpg",
+"width": 576,
+"height": 324
+},
+"firstFrame": {
+"href": "https://cmp-espn.media.dssott.com/opp/img/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/thumb-1-w720-h406-f4.jpg"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.jpg"
+},
+"square": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1_1x1.jpg"
+},
+"vertical": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1_9x16.jpg"
+},
+"verticalFirstFrame": {
+"href": "https://cmp-espn.media.dssott.com/opp/img/espn/9x16/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/thumb-1-w406-h720-f4.jpg"
+},
+"wide": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1_5x2.jpg"
+}
+},
+"links": {
+"api": {
+"artwork": {
+"href": "https://artwork.api.espn.com/artwork/collections/media/15fda8aa-38b0-422a-bc1d-638f2f6a47e2"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/video/clips/50757896"
+}
+},
+"mobile": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50757896/game-highlights",
+"alert": {
+"href": "https://m.espn.com/general/video/videoAlert?vid=50757896"
+},
+"progressiveDownload": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50757896/game-highlights"
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
+},
+"streaming": {
+"href": "https://watch.auth.api.espn.com/video/auth/brightcove/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50757896/game-highlights"
+}
+},
+"source": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4",
+"HD": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
+},
+"HLS": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
+},
+"HD": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
+},
+"cmaf": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8",
+"9x16": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
+}
+},
+"cmb": {
+"href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1/playlist.m3u8"
+},
+"shield": {
+"href": "https://watch.auth.api.espn.com/video/auth/media/15fda8aa-38b0-422a-bc1d-638f2f6a47e2/asset"
+}
+},
+"flash": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
+},
+"full": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
+},
+"mezzanine": {
+"href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1212/4f17df23-d58a-457e-9eb9-873787e283f1/4f17df23-d58a-457e-9eb9-873787e283f1.mp4"
+}
+},
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showVideo?videoID=50757896&videoDSI=00736ad5aa5cf"
+},
+"web": {
+"href": "https://www.espn.com/video/clip/_/id/50757896/game-highlights",
+"self": {
+"href": "https://www.espn.com/video/clip/_/id/50757896/game-highlights",
+"dsi": {
+"href": "https://www.espn.com/video/clip?id=00736ad5aa5cf"
+}
+},
+"short": {
+"href": "https://www.espn.com/video/clip/_/id/50757896/game-highlights"
+}
+}
+},
+"categories": [
+{
+"id": 634219,
+"type": "athlete",
+"uid": "s:40~l:54~a:5175915",
+"guid": "b23516a5-6710-374e-8297-93b8916fb37c",
+"description": "Donovyn Hunter",
+"sportId": 54,
+"athleteId": 5175915,
+"athlete": {
+"id": 5175915,
+"description": "Donovyn Hunter",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5175915/donovyn-hunter"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5175915/donovyn-hunter"
+}
+}
+}
+}
+},
+{
+"id": 4919,
+"type": "team",
+"uid": "s:40~l:54~t:26",
+"guid": "f430852b-8bf3-6f5f-f713-a28d18e7697d",
+"description": "UCLA Bruins",
+"sportId": 54,
+"teamId": 26,
+"team": {
+"id": 26,
+"description": "UCLA Bruins",
+"abbreviation": "UCLA",
+"shortDisplayName": "UCLA",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/26/ucla-bruins"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/26/ucla-bruins"
+}
+}
+}
+}
+},
+{
+"id": 26,
+"type": "team",
+"guid": "5da8e04c-d85c-376d-b336-9342e0bfdd7c",
+"description": "University of California at Los Angeles",
+"sportId": 3170,
+"teamId": 26,
+"team": {
+"id": 26,
+"description": "University of California at Los Angeles",
+"abbreviation": "UCLA",
+"shortDisplayName": "UCLA"
+}
+},
+{
+"id": 711821,
+"type": "editorialindicator",
+"guid": "f3e05446-8d07-3064-a239-c10c32884ea2",
+"description": "SC4U - Full Highlight"
+},
+{
+"id": 737634,
+"type": "athlete",
+"uid": "s:40~l:54~a:5311746",
+"guid": "e7c9e64f-c670-3ad6-a9ad-6e161cb2ac53",
+"description": "Sienna Betts",
+"sportId": 54,
+"athleteId": 5311746,
+"athlete": {
+"id": 5311746,
+"description": "Sienna Betts",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5311746/sienna-betts"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5311746/sienna-betts"
+}
+}
+}
+}
+},
+{
+"id": 711827,
+"type": "editorialindicator",
+"guid": "26380a67-7938-32a0-9c82-33abab9f7ad4",
+"description": "3 Star Rating"
+},
+{
+"id": 9578,
+"type": "league",
+"uid": "s:40~l:54",
+"guid": "45cd175c-f9f2-338b-83b9-6d7d64001733",
+"description": "NCAA Women's Basketball",
+"sportId": 54,
+"leagueId": 54,
+"league": {
+"id": 54,
+"description": "NCAA Women's Basketball",
+"abbreviation": "NCAAW",
+"links": {
+"mobile": {
+"leagues": {
+"href": "https://www.espn.com/womens-college-basketball/"
+}
+},
+"web": {
+"leagues": {
+"href": "https://www.espn.com/womens-college-basketball/"
+}
+}
+}
+}
+},
+{
+"id": 568386,
+"type": "athlete",
+"uid": "s:40~l:54~a:5105734",
+"guid": "9d4206de-6946-3bd6-804b-2fd4b7f3dc97",
+"description": "Timea Gardiner",
+"sportId": 54,
+"athleteId": 5105734,
+"athlete": {
+"id": 5105734,
+"description": "Timea Gardiner",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5105734/timea-gardiner"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5105734/timea-gardiner"
+}
+}
+}
+}
+},
+{
+"id": 711824,
+"type": "editorialindicator",
+"guid": "d348c764-47d9-3e31-bd75-d39dfde52c26",
+"description": "SC4U  - Eligible"
+},
+{
+"id": 689542,
+"type": "athlete",
+"uid": "s:40~l:54~a:5240813",
+"guid": "7444ea59-e66b-3775-aae9-d03ede267242",
+"description": "Dresha Moore",
+"sportId": 54,
+"athleteId": 5240813,
+"athlete": {
+"id": 5240813,
+"description": "Dresha Moore",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5240813/dresha-moore"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5240813/dresha-moore"
+}
+}
+}
+}
+},
+{
+"id": 569221,
+"type": "athlete",
+"uid": "s:40~l:54~a:4565508",
+"guid": "58679854-503b-36e2-ab9d-1b55a4fa7197",
+"description": "KK Bransford",
+"sportId": 54,
+"athleteId": 4565508,
+"athlete": {
+"id": 4565508,
+"description": "KK Bransford",
+"links": {
+"mobile": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/4565508/kk-bransford"
+}
+},
+"web": {
+"athletes": {
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/4565508/kk-bransford"
+}
+}
+}
+}
+},
+{
+"id": 35135,
+"type": "team",
+"uid": "s:40~l:54~t:2934",
+"guid": "00a67d21-b936-f725-f2df-ad13201cf911",
+"description": "Cal State Bakersfield Roadrunners",
+"sportId": 54,
+"teamId": 2934,
+"team": {
+"id": 2934,
+"description": "Cal State Bakersfield Roadrunners",
+"abbreviation": "CSUB",
+"shortDisplayName": "Bakersfield",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/2934/cal-state-bakersfield-roadrunners"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/2934/cal-state-bakersfield-roadrunners"
+}
+}
+}
+}
+},
+{
+"id": 2934,
+"type": "team",
+"guid": "aced08fc-6716-3968-8b34-0c89127f1e64",
+"description": "Cal State Bakersfield",
+"sportId": 3170,
+"teamId": 2934,
+"team": {
+"id": 2934,
+"description": "Cal State Bakersfield",
+"abbreviation": "Cal State Bakersfield",
+"shortDisplayName": "Cal State Bakersfield"
+}
+},
+{
+"id": 116550,
+"type": "topic",
+"guid": "fe879255-6324-4784-385f-a1a18c22b5cc",
+"description": "espnw",
+"sportId": 0,
+"topicId": 5
+},
+{
+"type": "event",
+"uid": "s:40~l:54~e:401918900",
+"guid": "0d0f7dc8-8d80-31ef-a0e3-99cbb9de51a6",
+"description": "Cal State Bakersfield Roadrunners @ UCLA Bruins",
+"eventId": 401918900,
+"event": {
+"id": 401918900,
+"sport": "basketball",
+"league": "womens-college-basketball",
+"description": "Cal State Bakersfield Roadrunners @ UCLA Bruins",
+"links": {
+"mobile": {
+"event": {
+"href": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918900"
+}
+},
+"web": {
+"event": {
+"href": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918900"
+}
+}
+}
+}
+}
+],
+"ad": {
+"bundle": "sportscenter",
+"sport": "ncw"
+},
+"contributingPartner": "wsc",
+"contributingSystem": "wsc",
+"tracking": {
+"coverageType": "Final Game Highlight",
+"leagueName": "NCAA Women's Basketball",
+"program": "NCAA Womens Basketball",
+"sportName": "basketball",
+"trackingId": "dm_20261212_NCW_cal_state_bakersfield_roadrunners_vs_ucla_bruins_game_highlights",
+"trackingName": "NCW_One-Play (Cal State Bakersfield Roadrunners vs. UCLA Bruins: Game Highlights) 2026/12/12 ESHEET"
+}
+}
+],
+"categories": [
+{
+"id": 9578,
+"type": "league",
+"uid": "s:40~l:54",
+"guid": "45cd175c-f9f2-338b-83b9-6d7d64001733",
+"description": "NCAA Women's Basketball",
+"sportId": 54,
+"leagueId": 54,
+"league": {
+"id": 54,
+"description": "NCAA Women's Basketball",
+"abbreviation": "NCAAW",
+"links": {
+"mobile": {
+"leagues": {
+"href": "https://www.espn.com/womens-college-basketball/"
+}
+},
+"web": {
+"leagues": {
+"href": "https://www.espn.com/womens-college-basketball/"
+}
+}
+}
+}
+},
+{
+"id": 4919,
+"type": "team",
+"uid": "s:40~l:54~t:26",
+"guid": "f430852b-8bf3-6f5f-f713-a28d18e7697d",
+"description": "UCLA Bruins",
+"sportId": 54,
+"teamId": 26,
+"team": {
+"id": 26,
+"description": "UCLA Bruins",
+"abbreviation": "UCLA",
+"shortDisplayName": "UCLA",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/26/ucla-bruins"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/26/ucla-bruins"
+}
+}
+}
+}
+},
+{
+"id": 26,
+"type": "team",
+"guid": "5da8e04c-d85c-376d-b336-9342e0bfdd7c",
+"description": "University of California at Los Angeles",
+"sportId": 3170,
+"teamId": 26,
+"team": {
+"id": 26,
+"description": "University of California at Los Angeles",
+"abbreviation": "UCLA",
+"shortDisplayName": "UCLA"
+}
+},
+{
+"id": 35135,
+"type": "team",
+"uid": "s:40~l:54~t:2934",
+"guid": "00a67d21-b936-f725-f2df-ad13201cf911",
+"description": "Cal State Bakersfield Roadrunners",
+"sportId": 54,
+"teamId": 2934,
+"team": {
+"id": 2934,
+"description": "Cal State Bakersfield Roadrunners",
+"abbreviation": "CSUB",
+"shortDisplayName": "Bakersfield",
+"links": {
+"mobile": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/2934/cal-state-bakersfield-roadrunners"
+}
+},
+"web": {
+"teams": {
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/2934/cal-state-bakersfield-roadrunners"
+}
+}
+}
+}
+},
+{
+"id": 2934,
+"type": "team",
+"guid": "aced08fc-6716-3968-8b34-0c89127f1e64",
+"description": "Cal State Bakersfield",
+"sportId": 3170,
+"teamId": 2934,
+"team": {
+"id": 2934,
+"description": "Cal State Bakersfield",
+"abbreviation": "Cal State Bakersfield",
+"shortDisplayName": "Cal State Bakersfield"
+}
+},
+{
+"type": "event",
+"uid": "s:40~l:54~e:401918900",
+"guid": "0d0f7dc8-8d80-31ef-a0e3-99cbb9de51a6",
+"description": "Cal State Bakersfield Roadrunners @ UCLA Bruins",
+"eventId": 401918900,
+"event": {
+"id": 401918900,
+"sport": "basketball",
+"league": "womens-college-basketball",
+"description": "Cal State Bakersfield Roadrunners @ UCLA Bruins",
+"links": {
+"mobile": {
+"event": {
+"href": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918900"
+}
+},
+"web": {
+"event": {
+"href": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918900"
+}
+}
+}
+}
+}
+],
+"keywords": [
+"NCAA Women's Basketball",
+"UCLA Bruins",
+"University of California at Los Angeles",
+"Cal State Bakersfield Roadrunners",
+"Cal State Bakersfield",
+"Cal State Bakersfield Roadrunners @ UCLA Bruins"
+],
+"story": "\r\n              LOS ANGELES -- \u2014 KK Bransford scored 20 points, hitting 10 of 11 free throws, and No. 10 UCLA routed Cal State Bakersfield 85-40 on Friday night for its 41st consecutive victory.\n\n\r\n              The defending national champion Bruins (10-0) own the longest active winning streak in NCAA women's basketball.\n\n\r\n              The Bruins only had seven available players and five scored in double figures. Sienna Betts shot 7 of 7 from the floor for 16 points and nine rebounds, Timea Gardiner hit four 3-pointers and had 14 points, Donovyn Hunter had 13 points, 10 rebounds and seven assists, and Addy Brown had 10 points.\n\n\r\n              While UCLA didn't come close to equaling its <a href=\"https://apnews.com/article/cal-poly-ucla-score-4ed73f31a2df00f091bf32cc9d599217\">62-point blowout of Cal Poly</a> three weeks ago, the win was its second-biggest of the season.\n\n\r\n              The Bruins dominated most statistical categories, with the notable exception of bench scoring, where the Roadrunners' reserves owned a 25-14 advantage. Bakersfield committed 24 turnovers that led to 35 points for UCLA. The Bruins dominated the paint 42-18 and outscored the Roadrunners 20-5 in fast break points.\n\n\r\n              Elizabeth Johnson had 14 points and 10 rebounds and Dresha Moore added 12 points to lead the Roadrunners (2-8), who have yet to beat the Bruins in five meetings. They were the only players among 13 who saw action to reach double figures.\n\n\r\n              After beating each of their first nine opponents by double digits, the Bruins are set to face their toughest stretch of the season: No. 15 Duke, No. 1 South Carolina and No. 3 Texas, all on neutral courts over a five-day span next week.\n\n\r\n              <hl2>Up next</hl2>\r\n              Cal State Bakersfield hosts UTEP on Monday to begin a five-game homestand.\n\n\r\n              UCLA plays No. 15 Duke on Wednesday at the Scripps Women's Basketball Showcase in Phoenix. \n\n\r\n              ------\n\n\r\n              <a href=\"https://apnews.com/newsletters\">Sign up for Top 25 poll alerts here</a>, visit <a href=\"https://apnews.com/hub/ap-top-25-womens-college-basketball-poll\">the Top 25 here</a> and see AP\u2019s full <a href=\"https://apnews.com/hub/college-basketball\">college basketball coverage here</a>. \n\n\r\n            ",
+"allowComments": true,
+"allowContentReactions": false,
+"allowSearch": true,
+"isLiveBlog": false,
+"links": {
+"api": {
+"news": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50766893"
+},
+"self": {
+"href": "https://content.core.api.espn.com/v1/sports/news/50766893"
+}
+},
+"app": {
+"sportscenter": {
+"href": "sportscenter://x-callback-url/showStory?uid=50766893"
+}
+},
+"mobile": {
+"href": "http://m.espn.go.com/ncw/story?storyId=50766893"
+},
+"web": {
+"href": "http://www.espn.com/ncw/recap?gameId=401918900"
+}
+},
+"metrics": [
+{
+"count": 0,
+"type": "views"
+},
+{
+"count": 0,
+"type": "fShares"
+},
+{
+"count": 0,
+"type": "tweets"
+},
+{
+"count": 0,
+"type": "comments"
+},
+{
+"count": 0,
+"type": "emails"
+},
+{
+"count": 0,
+"type": "votes"
+},
+{
+"count": 0,
+"type": "popularity"
+}
+],
+"premium": false
+},
 "leaders": [
 {
 "team": {
@@ -39827,7 +40410,7 @@
 "timeoutsAvailable": false,
 "possessionArrowAvailable": false,
 "onWatchESPN": false,
-"recent": true,
+"recent": false,
 "wallclockAvailable": true,
 "boxscoreSource": "full",
 "playByPlaySource": "full",

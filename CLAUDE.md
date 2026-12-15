@@ -35,6 +35,7 @@ order is authoritative for execution and is not strictly ascending.
 
 ```sh
 bash scripts/daily_wbb_scraper.sh -s 2025 -e 2025 -r false   # full daily flow
+bash scripts/daily_wbb_scraper.sh --print-season   # resolved season + flags, no scrape
 uv run python python/espn_wbb_00_all_scrape.py -s 2025 -e 2025
 uv run python python/espn_wbb_02_pbp_scrape.py -s 2025 -e 2025   # per-game PBP JSON
 ```

@@ -30617,23 +30617,23 @@
 "statistics": [
 {
 "name": "fieldGoalsMade-fieldGoalsAttempted",
-"displayValue": "20-57",
+"displayValue": "20-55",
 "label": "FG"
 },
 {
 "name": "fieldGoalPct",
-"displayValue": "35",
+"displayValue": "36",
 "abbreviation": "FG%",
 "label": "Field Goal %"
 },
 {
 "name": "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
-"displayValue": "7-24",
+"displayValue": "7-22",
 "label": "3PT"
 },
 {
 "name": "threePointFieldGoalPct",
-"displayValue": "29",
+"displayValue": "32",
 "abbreviation": "3P%",
 "label": "Three Point %"
 },
@@ -30668,7 +30668,7 @@
 },
 {
 "name": "assists",
-"displayValue": "9",
+"displayValue": "10",
 "abbreviation": "AST",
 "label": "Assists"
 },
@@ -31038,13 +31038,13 @@
 "3-8",
 "1-4",
 "4-5",
-"1",
+"2",
+"0",
+"3",
+"2",
+"0",
 "0",
 "2",
-"3",
-"0",
-"0",
-"1",
 "2"
 ]
 },
@@ -31087,12 +31087,12 @@
 "4-8",
 "1-1",
 "0-0",
-"6",
+"7",
 "2",
-"2",
+"1",
 "2",
 "0",
-"2",
+"3",
 "4",
 "5"
 ]
@@ -31133,8 +31133,8 @@
 "stats": [
 "28",
 "13",
-"5-15",
-"3-6",
+"5-14",
+"3-5",
 "0-0",
 "5",
 "1",
@@ -31235,9 +31235,9 @@
 "0-2",
 "0-0",
 "2",
-"1",
+"2",
 "4",
-"1",
+"2",
 "0",
 "1",
 "1",
@@ -31286,7 +31286,7 @@
 "1",
 "0",
 "0",
-"1",
+"0",
 "0",
 "0",
 "1",
@@ -31378,13 +31378,13 @@
 "stats": [
 "26",
 "9",
-"4-9",
-"1-5",
+"4-8",
+"1-4",
 "0-0",
 "2",
-"2",
+"1",
 "0",
-"0",
+"1",
 "0",
 "0",
 "2",
@@ -31431,7 +31431,7 @@
 "0-1",
 "1-2",
 "4",
-"0",
+"1",
 "2",
 "0",
 "0",
@@ -31479,13 +31479,13 @@
 "0-4",
 "0-2",
 "0-0",
-"0",
+"1",
 "1",
 "0",
 "0",
 "0",
 "0",
-"0",
+"1",
 "0"
 ]
 },
@@ -31598,11 +31598,11 @@
 "totals": [
 "",
 "52",
-"20-57",
-"7-24",
+"20-55",
+"7-22",
 "5-7",
 "33",
-"9",
+"10",
 "14",
 "7",
 "0",
@@ -32438,7 +32438,7 @@
 "onWatchESPN": true,
 "recent": false,
 "wallclockAvailable": true,
-"boxscoreSource": "basic",
+"boxscoreSource": "full",
 "playByPlaySource": "full",
 "competitors": [
 {
@@ -32929,7 +32929,7 @@
 "isNational": true
 }
 ],
-"boxscoreMinutes": false,
+"boxscoreMinutes": true,
 "home": {
 "id": "225",
 "guid": "fdded8e8-ad42-5067-569f-0c91ea1a262a",
@@ -35917,8 +35917,8 @@
 "shortDisplayName": "FG",
 "description": "Field Goal makes and attempts.",
 "abbreviation": "FG",
-"value": 0.333333,
-"displayValue": "5/15"
+"value": 0.357143,
+"displayValue": "5/14"
 },
 {
 "name": "freeThrows",
@@ -35934,7 +35934,7 @@
 "value": "13",
 "label": "PTS"
 },
-"summary": "5/15 FG, 0/0 FT"
+"summary": "5/14 FG, 0/0 FT"
 }
 ]
 },
@@ -36001,8 +36001,8 @@
 "shortDisplayName": "TO",
 "description": "The number of times a player loses possession to the other team.",
 "abbreviation": "TO",
-"value": 2.0,
-"displayValue": "2"
+"value": 1.0,
+"displayValue": "1"
 },
 {
 "name": "minutes",
@@ -36019,15 +36019,15 @@
 "shortDisplayName": "AST/TO",
 "description": "The average number of assists a player or team records per turnover",
 "abbreviation": "AST/TO",
-"value": 1.0,
-"displayValue": "1.0"
+"value": 2.0,
+"displayValue": "2.0"
 }
 ],
 "mainStat": {
 "value": "2",
 "label": "AST"
 },
-"summary": "2 TO, 30 MIN"
+"summary": "1 TO, 30 MIN"
 }
 ]
 },
@@ -36036,8 +36036,8 @@
 "displayName": "Rebounds",
 "leaders": [
 {
-"displayValue": "6",
-"value": 6.0,
+"displayValue": "7",
+"value": 7.0,
 "athlete": {
 "id": "5240395",
 "uid": "s:40~l:54~a:5240395",
@@ -36085,8 +36085,8 @@
 "shortDisplayName": "REB",
 "description": "The total number of rebounds (offensive and defensive).",
 "abbreviation": "REB",
-"value": 6.0,
-"displayValue": "6"
+"value": 7.0,
+"displayValue": "7"
 },
 {
 "name": "defensiveRebounds",
@@ -36103,15 +36103,15 @@
 "shortDisplayName": "OREB",
 "description": "The number of times when the offense obtains the possession of the ball after a missed shot.",
 "abbreviation": "OR",
-"value": 2.0,
-"displayValue": "2"
+"value": 3.0,
+"displayValue": "3"
 }
 ],
 "mainStat": {
-"value": "6",
+"value": "7",
 "label": "REB"
 },
-"summary": "4 DREB, 2 OREB"
+"summary": "4 DREB, 3 OREB"
 }
 ]
 }
@@ -36293,7 +36293,7 @@
 "onWatchESPN": true,
 "recent": false,
 "wallclockAvailable": true,
-"boxscoreSource": "basic",
+"boxscoreSource": "full",
 "playByPlaySource": "full",
 "competitors": [
 {
@@ -36784,7 +36784,7 @@
 "isNational": true
 }
 ],
-"boxscoreMinutes": false,
+"boxscoreMinutes": true,
 "home": {
 "id": "225",
 "guid": "fdded8e8-ad42-5067-569f-0c91ea1a262a",

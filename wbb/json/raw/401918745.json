@@ -483,9 +483,9 @@
 "ejected": false,
 "stats": [
 "24",
-"2",
+"5",
 "2-9",
-"0-3",
+"1-3",
 "0-0",
 "3",
 "4",
@@ -581,9 +581,9 @@
 "ejected": false,
 "stats": [
 "35",
-"16",
+"13",
 "5-13",
-"1-3",
+"0-3",
 "3-5",
 "5",
 "4",
@@ -2213,16 +2213,16 @@
 "displayName": "Points",
 "leaders": [
 {
-"displayValue": "16",
-"value": 16.0,
+"displayValue": "14",
+"value": 14.0,
 "athlete": {
-"id": "5314693",
-"uid": "s:40~l:54~a:5314693",
-"guid": "958f73df-68a2-3ec6-8169-ac3dbbc8d13e",
-"lastName": "Joyce",
-"fullName": "Molly Joyce",
-"displayName": "Molly Joyce",
-"shortName": "M. Joyce",
+"id": "5314698",
+"uid": "s:40~l:54~a:5314698",
+"guid": "4407896c-6891-3c90-85bd-11d9b1a9ba19",
+"lastName": "Schlagel",
+"fullName": "Tori Schlagel",
+"displayName": "Tori Schlagel",
+"shortName": "T. Schlagel",
 "links": [
 {
 "rel": [
@@ -2230,15 +2230,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5314693/molly-joyce",
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5314698/tori-schlagel",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5314693.png",
-"alt": "Molly Joyce"
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5314698.png",
+"alt": "Tori Schlagel"
 },
-"jersey": "1",
+"jersey": "33",
 "position": {
 "name": "Guard",
 "displayName": "Guard",
@@ -2262,8 +2262,8 @@
 "shortDisplayName": "PTS",
 "description": "The number of points scored.",
 "abbreviation": "PTS",
-"value": 16.0,
-"displayValue": "16"
+"value": 14.0,
+"displayValue": "14"
 },
 {
 "name": "fieldGoals",
@@ -2271,8 +2271,8 @@
 "shortDisplayName": "FG",
 "description": "Field Goal makes and attempts.",
 "abbreviation": "FG",
-"value": 0.384615,
-"displayValue": "5/13"
+"value": 0.454545,
+"displayValue": "5/11"
 },
 {
 "name": "freeThrows",
@@ -2280,15 +2280,15 @@
 "shortDisplayName": "FT",
 "description": "Free Throw makes and attempts.",
 "abbreviation": "FT",
-"value": 0.6,
-"displayValue": "3/5"
+"value": 0.0,
+"displayValue": "0/0"
 }
 ],
 "mainStat": {
-"value": "16",
+"value": "14",
 "label": "PTS"
 },
-"summary": "5/13 FG, 3/5 FT"
+"summary": "5/11 FG, 0/0 FT"
 }
 ]
 },
@@ -24283,8 +24283,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "8-4",
-"displayValue": "8-4"
+"summary": "8-5",
+"displayValue": "8-5"
 },
 {
 "name": "gamesBehind",
@@ -24330,70 +24330,6 @@
 "dark"
 ],
 "lastUpdated": "2026-07-01T04:34Z"
-}
-]
-},
-{
-"team": "St. Thomas",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2900/st-thomas-tommies",
-"id": "2900",
-"uid": "s:40~l:54~t:2900",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "7-4",
-"displayValue": "7-4"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2023-01-20T22:36Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2900.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2023-01-20T22:35Z"
 }
 ]
 },
@@ -24458,6 +24394,70 @@
 "dark"
 ],
 "lastUpdated": "2023-03-01T14:18Z"
+}
+]
+},
+{
+"team": "St. Thomas",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2900/st-thomas-tommies",
+"id": "2900",
+"uid": "s:40~l:54~t:2900",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "7-5",
+"displayValue": "7-5"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2023-01-20T22:36Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2900.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2023-01-20T22:35Z"
 }
 ]
 },
@@ -24539,8 +24539,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "5-7",
-"displayValue": "5-7"
+"summary": "5-8",
+"displayValue": "5-8"
 },
 {
 "name": "gamesBehind",
@@ -24586,6 +24586,70 @@
 "dark"
 ],
 "lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
+"team": "North Dakota",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/155/north-dakota-fighting-hawks",
+"id": "155",
+"uid": "s:40~l:54~t:155",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "4-7",
+"displayValue": "4-7"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2023-01-20T22:36Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/155.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2023-01-20T22:35Z"
 }
 ]
 },
@@ -24642,70 +24706,6 @@
 },
 {
 "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/140.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2023-01-20T22:35Z"
-}
-]
-},
-{
-"team": "North Dakota",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/155/north-dakota-fighting-hawks",
-"id": "155",
-"uid": "s:40~l:54~t:155",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "3-7",
-"displayValue": "3-7"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 0.0,
-"displayValue": "-"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2023-01-20T22:36Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/155.png",
 "width": 500,
 "height": 500,
 "alt": "",

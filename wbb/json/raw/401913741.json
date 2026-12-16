@@ -229,7 +229,7 @@
 },
 {
 "name": "assists",
-"displayValue": "8",
+"displayValue": "11",
 "abbreviation": "AST",
 "label": "Assists"
 },
@@ -1265,7 +1265,7 @@
 "1-2",
 "5-5",
 "4",
-"2",
+"5",
 "1",
 "1",
 "1",
@@ -1618,7 +1618,7 @@
 "3-10",
 "10-12",
 "42",
-"8",
+"11",
 "10",
 "6",
 "3",
@@ -1824,16 +1824,16 @@
 "displayName": "Assists",
 "leaders": [
 {
-"displayValue": "3",
-"value": 3.0,
+"displayValue": "5",
+"value": 5.0,
 "athlete": {
-"id": "5108302",
-"uid": "s:40~l:54~a:5108302",
-"guid": "caa63fa8-a238-3f5b-96b9-3a66621416a3",
-"lastName": "Wooten",
-"fullName": "Desiree Wooten",
-"displayName": "Desiree Wooten",
-"shortName": "D. Wooten",
+"id": "5174356",
+"uid": "s:40~l:54~a:5174356",
+"guid": "b4c334c8-b0e1-3627-b85c-41ce4952c61a",
+"lastName": "Brooks",
+"fullName": "Zoe Brooks",
+"displayName": "Zoe Brooks",
+"shortName": "Z. Brooks",
 "links": [
 {
 "rel": [
@@ -1841,15 +1841,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5108302/desiree-wooten",
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5174356/zoe-brooks",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5108302.png",
-"alt": "Desiree Wooten"
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5174356.png",
+"alt": "Zoe Brooks"
 },
-"jersey": "3",
+"jersey": "35",
 "position": {
 "name": "Guard",
 "displayName": "Guard",
@@ -1873,8 +1873,8 @@
 "shortDisplayName": "AST",
 "description": "The number of times a player who passes the ball to a teammate in a way that leads to a score by field goal, meaning that he or she was \"assisting\" in the basket. There is some judgment involved in deciding whether a passer should be credited with an assist.",
 "abbreviation": "AST",
-"value": 3.0,
-"displayValue": "3"
+"value": 5.0,
+"displayValue": "5"
 },
 {
 "name": "turnovers",
@@ -1882,8 +1882,8 @@
 "shortDisplayName": "TO",
 "description": "The number of times a player loses possession to the other team.",
 "abbreviation": "TO",
-"value": 3.0,
-"displayValue": "3"
+"value": 1.0,
+"displayValue": "1"
 },
 {
 "name": "minutes",
@@ -1891,8 +1891,8 @@
 "shortDisplayName": "MIN",
 "description": "The total number of minutes played.",
 "abbreviation": "MIN",
-"value": 36.0,
-"displayValue": "36"
+"value": 38.0,
+"displayValue": "38"
 },
 {
 "name": "assistTurnoverRatio",
@@ -1900,15 +1900,15 @@
 "shortDisplayName": "AST/TO",
 "description": "The average number of assists a player or team records per turnover",
 "abbreviation": "AST/TO",
-"value": 1.0,
-"displayValue": "1.0"
+"value": 5.0,
+"displayValue": "5.0"
 }
 ],
 "mainStat": {
-"value": "3",
+"value": "5",
 "label": "AST"
 },
-"summary": "3 TO, 36 MIN"
+"summary": "1 TO, 38 MIN"
 }
 ]
 },
@@ -23348,8 +23348,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "11-2",
-"displayValue": "11-2"
+"summary": "12-2",
+"displayValue": "12-2"
 },
 {
 "name": "gamesBehind",

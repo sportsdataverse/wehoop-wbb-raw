@@ -51,6 +51,8 @@ def download_schedule(season, path_to_schedules=None):
         # An empty day's all-object columns must not decide the season's dtypes.
         if len(date_schedule):
             ev = pd.concat([ev, date_schedule], axis=0, ignore_index=True)
+    if ev.empty:
+        raise ValueError(f"ESPN returned no games for season {season}; schedule left as it was")
     ev = ev[ev["season_type"].isin([2, 3])]
     ev = ev.drop_duplicates(subset=["game_id"], ignore_index=True)
 

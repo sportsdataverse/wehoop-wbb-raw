@@ -71,25 +71,57 @@ def test_a_complete_season_passes():
     assert master.schedule_shortfall(_schedule(2026), _games(2026)) is None
 
 
-@pytest.mark.parametrize(("season", "code"), [(2025, 1), (2026, 0)])
-def test_the_master_step_fails_only_for_the_incomplete_season(
-    season, code, tmp_path, monkeypatch, capsys
+def test_a_season_with_no_games_says_so_and_keeps_its_file(tmp_path, monkeypatch):
+    calendar = pd.DataFrame({"dateURL": ["20251103", "20251104"]})
+    monkeypatch.setattr(scrape.sdv.wbb, "espn_wbb_calendar", lambda *a, **k: calendar)
+    monkeypatch.setattr(scrape.sdv.wbb, "espn_wbb_schedule", lambda **_: pd.DataFrame())
+    with pytest.raises(ValueError, match="no games for season 2026"):
+        scrape.download_schedule(2026, str(tmp_path))
+    assert list(tmp_path.iterdir()) == []
+
+
+@pytest.fixture
+def master_step(tmp_path, monkeypatch):
+    """Run step 99 on one season's real schedule and the given standings text."""
+
+    def run(season: int, standings_text: str | None) -> int:
+        seasons, standings = tmp_path / "parquet", tmp_path / "standings"
+        seasons.mkdir()
+        standings.mkdir()
+        _schedule(season).write_parquet(seasons / f"wbb_schedule_{season}.parquet")
+        if standings_text is not None:
+            (standings / f"{season}.json").write_text(standings_text, encoding="utf-8")
+        monkeypatch.setattr(master, "SEASON_DIR", seasons)
+        monkeypatch.setattr(master, "STANDINGS_DIR", standings)
+        monkeypatch.setattr(master, "MASTER_PATH", tmp_path / "master.parquet")
+        monkeypatch.setattr(master, "COVERAGE_PATH", tmp_path / "coverage.parquet")
+        monkeypatch.setattr(master, "add_capture_columns", lambda frame, **_: frame)
+        monkeypatch.setattr(master, "build_master", lambda frames: pl.concat(frames))
+        monkeypatch.setattr(master, "build_coverage", lambda frame: frame.select(pl.len()))
+        return master.main(["-s", str(season), "-e", str(season)])
+
+    return run
+
+
+@pytest.mark.parametrize(
+    ("season", "standings_text", "code", "marker"),
+    [
+        (2025, "real", 1, "::error ::"),
+        (2026, "real", 0, None),
+        (2026, None, 0, "::warning ::"),
+        (2026, "{}", 0, "::warning ::"),
+        (2026, '{"children": [', 1, "::error ::"),
+    ],
+    ids=["incomplete", "complete", "no-standings", "no-records", "truncated-standings"],
+)
+def test_the_master_step_reports_the_schedule_and_always_writes(
+    season, standings_text, code, marker, master_step, tmp_path, capsys
 ):
-    seasons, standings = tmp_path / "parquet", tmp_path / "standings"
-    seasons.mkdir()
-    standings.mkdir()
-    _schedule(season).write_parquet(seasons / f"wbb_schedule_{season}.parquet")
-    raw = (FIXTURES / f"standings_{season}.json").read_text(encoding="utf-8")
-    (standings / f"{season}.json").write_text(raw, encoding="utf-8")
-    monkeypatch.setattr(master, "SEASON_DIR", seasons)
-    monkeypatch.setattr(master, "STANDINGS_DIR", standings)
-    monkeypatch.setattr(master, "MASTER_PATH", tmp_path / "master.parquet")
-    monkeypatch.setattr(master, "COVERAGE_PATH", tmp_path / "coverage.parquet")
-    monkeypatch.setattr(master, "add_capture_columns", lambda frame, **_: frame)
-    monkeypatch.setattr(master, "build_master", lambda frames: pl.concat(frames))
-    monkeypatch.setattr(master, "build_coverage", lambda frame: frame.select(pl.len()))
-    assert master.main(["-s", str(season), "-e", str(season)]) == code
+    if standings_text == "real":
+        standings_text = (FIXTURES / f"standings_{season}.json").read_text(encoding="utf-8")
+    assert master_step(season, standings_text) == code
     assert (tmp_path / "master.parquet").exists()
-    # scrape_health.yml looks for this marker at the start of a line.
-    lines = capsys.readouterr().out.splitlines()
-    assert any(line.startswith("::error ::") for line in lines) == bool(code)
+    assert (tmp_path / "coverage.parquet").exists()
+    # scrape_health.yml looks for ::error at the start of a line.
+    lines = [x for x in capsys.readouterr().out.splitlines() if x.startswith("::")]
+    assert [x.startswith(marker) for x in lines] == ([True] if marker else [])

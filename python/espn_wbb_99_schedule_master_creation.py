@@ -42,6 +42,8 @@ STANDINGS_DIR = REPO_ROOT / LEAGUE / "standings" / "json"
 MAX_MISSING_TEAM_GAMES = 20
 MAX_MISSING_SHARE = 0.005
 
+COMPLETED = pl.col("status_type_completed").cast(pl.String).str.to_lowercase().is_in(["true", "1"])
+
 # Published id dtype: Int64 for every `id` / `*_id` column of the schedule (id, type_id,
 # status_type_id, game_id, home_id, away_id, venue_id, home_venue_id, away_venue_id,
 # home_conference_id, away_conference_id, groups_id, tournament_id), whatever dtype sdv-py
@@ -99,11 +101,13 @@ def standings_games(payload: object) -> dict[int, int]:
     return out
 
 
+def count_finals(schedule: pl.DataFrame) -> int:
+    return schedule.filter(COMPLETED).height
+
+
 def missing_team_games(schedule: pl.DataFrame, games: dict[int, int]) -> dict[int, int]:
     """Per team, how many games its standings record has beyond the schedule's finals."""
-    finals = schedule.filter(
-        pl.col("status_type_completed").cast(pl.String).str.to_lowercase().is_in(["true", "1"])
-    )
+    finals = schedule.filter(COMPLETED)
     sides = pl.concat([finals.select(team=c) for c in ("home_id", "away_id")])
     played = dict(sides.group_by("team").len().iter_rows())
     short = {team: n - played.get(team, 0) for team, n in games.items()}
@@ -123,6 +127,31 @@ def schedule_shortfall(schedule: pl.DataFrame, games: dict[int, int]) -> str | N
         + ", ".join(f"team {team} by {n}" for team, n in worst)
         + ")"
     )
+
+
+def schedule_is_complete(season: int, schedule: pl.DataFrame) -> bool:
+    """Compare one season with its committed standings; print the annotation it earns."""
+    path = STANDINGS_DIR / f"{season}.json"
+    try:
+        games = standings_games(json.loads(path.read_text(encoding="utf-8")))
+    except FileNotFoundError:
+        games = {}
+    except ValueError as e:
+        print(f"::error ::{season} standings file is unreadable, schedule not checked: {e}")
+        return False
+    if not games:
+        if finals := count_finals(schedule):
+            print(
+                f"::warning ::{season} has {finals} finals but no standings records, "
+                "so its schedule was not checked"
+            )
+        return True
+    if reason := schedule_shortfall(schedule, games):
+        print(
+            f"::error ::{season} schedule is incomplete, or was not refreshed in this run: {reason}"
+        )
+        return False
+    return True
 
 
 def _season_of(path: Path) -> int | None:
@@ -150,7 +179,7 @@ def main(argv: list[str] | None = None) -> int:
 
     frames: list[pl.DataFrame] = []
     restamped = 0
-    incomplete = False
+    checked: list[tuple[int, pl.DataFrame]] = []
     for path in paths:
         frame = cast_ids_int64(pl.read_parquet(path))
         season = _season_of(path)
@@ -158,12 +187,7 @@ def main(argv: list[str] | None = None) -> int:
             frame = add_capture_columns(frame, root=REPO_ROOT, league=LEAGUE)
             frame.write_parquet(path)
             restamped += 1
-            standings = STANDINGS_DIR / f"{season}.json"
-            if standings.exists():
-                games = standings_games(json.loads(standings.read_text(encoding="utf-8")))
-                if reason := schedule_shortfall(frame, games):
-                    incomplete = True
-                    print(f"::error ::{season} schedule is incomplete: {reason}")
+            checked.append((season, frame))
         frames.append(frame)
 
     master = build_master(frames)
@@ -176,8 +200,9 @@ def main(argv: list[str] | None = None) -> int:
     print(f"coverage: {coverage.height} rows -> {COVERAGE_PATH.name}")
     for flag in (c for c in master.columns if c.startswith("has_")):
         print(f"  {flag}: {master[flag].sum()}")
-    # Everything is written either way; the exit code turns the run red.
-    return 1 if incomplete else 0
+    # Everything is written by now; the exit code only turns the run red.
+    # A list, not a generator: every season must print its own line.
+    return 1 if any([not schedule_is_complete(*c) for c in checked]) else 0
 
 
 if __name__ == "__main__":

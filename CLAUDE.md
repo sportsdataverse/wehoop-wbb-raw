@@ -88,5 +88,11 @@ ESPN parsing in `sportsdataverse-py`, not here.
 - Dependencies are `pyproject.toml` + `uv.lock` only. When adding an import,
   add the dependency in the same change — an import audit of `python/*.py` is
   what caught `pyreadr`/`pandas`/`numpy` going missing.
+- **A season's schedule is checked against its standings.** Step 01 asks for every day
+  between ESPN's first and last calendar date, because the calendar can leave game days out.
+  Step 99 compares each team's finals with its standings record and exits 1 (with an
+  `::error ::` line, so `scrape_health.yml` goes red) when more than 20 team games and 0.5%
+  are missing. Everything is still written. 2002 and 2025 fail it
+  until those seasons are re-scraped.
 - WBB has no draft; any future annual dataset needs its own scraper + trigger.
 - Never add AI co-author trailers to commits. Use Conventional Commits (`feat(scrape):`, `fix(scrape):`, `ci:`).

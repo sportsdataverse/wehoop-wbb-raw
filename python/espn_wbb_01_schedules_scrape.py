@@ -29,16 +29,30 @@ def download_game_schedules(seasons, path_to_schedules):
         return result
 
 
+def sweep_dates(calendar):
+    """Every day from the calendar's first date to its last, as YYYYMMDD strings.
+
+    ESPN's calendar is a list of the days it says have games, and it can leave game days
+    out: the 2025 file has no row on 38 days, about 30 of them game days (2025-03-11 to 03-16
+    among them), and lacks about 320 games. A day with no games costs one empty request.
+    """
+    days = pd.to_datetime(pd.Series(calendar).str.replace("-", ""), format="%Y%m%d")
+    return pd.date_range(days.min(), days.max()).strftime("%Y%m%d").tolist()
+
+
 def download_schedule(season, path_to_schedules=None):
     logger.info(f"Scraping WBB schedules for year {season}...")
     df = sdv.wbb.espn_wbb_calendar(season, return_as_pandas=True, num_retries=MAX_RETRIES)
-    calendar = df["dateURL"].str.replace("-", "").tolist()
     ev = pd.DataFrame()
-    for d in calendar:
+    for d in sweep_dates(df["dateURL"]):
         date_schedule = sdv.wbb.espn_wbb_schedule(
             dates=d, return_as_pandas=True, num_retries=MAX_RETRIES
         )
-        ev = pd.concat([ev, date_schedule], axis=0, ignore_index=True)
+        # An empty day's all-object columns must not decide the season's dtypes.
+        if len(date_schedule):
+            ev = pd.concat([ev, date_schedule], axis=0, ignore_index=True)
+    if ev.empty:
+        raise ValueError(f"ESPN returned no games for season {season}; schedule left as it was")
     ev = ev[ev["season_type"].isin([2, 3])]
     ev = ev.drop_duplicates(subset=["game_id"], ignore_index=True)
 

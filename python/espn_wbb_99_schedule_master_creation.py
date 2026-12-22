@@ -20,6 +20,7 @@ Example:
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 import pandas as pd
@@ -33,6 +34,13 @@ LEAGUE = "wbb"
 SEASON_DIR = REPO_ROOT / LEAGUE / "schedules" / "parquet"
 MASTER_PATH = REPO_ROOT / LEAGUE / f"{LEAGUE}_schedule_master.parquet"
 COVERAGE_PATH = REPO_ROOT / LEAGUE / f"{LEAGUE}_schedule_coverage.parquet"
+STANDINGS_DIR = REPO_ROOT / LEAGUE / "standings" / "json"
+
+# Team games the standings count and the schedule lacks: a season fails past the larger of
+# these. Measured 2026-12-22 on 2001-2027: 1,217 of 9,002 for 2002 and 634 of 11,555 for 2025,
+# both files with game days absent, and at most 4 of about 10,000 for every other season.
+MAX_MISSING_TEAM_GAMES = 20
+MAX_MISSING_SHARE = 0.005
 
 # Published id dtype: Int64 for every `id` / `*_id` column of the schedule (id, type_id,
 # status_type_id, game_id, home_id, away_id, venue_id, home_venue_id, away_venue_id,
@@ -74,6 +82,49 @@ def cast_ids_int64(df: pl.DataFrame | pd.DataFrame, *, rds: bool = False):
     return with_int64_ids(df.with_columns(_id_prep(df, c) for c in cols), *cols)
 
 
+def standings_games(payload: object) -> dict[int, int]:
+    """Games played per team id, from the overall W-L records of a standings payload."""
+    out: dict[int, int] = {}
+    if isinstance(payload, list):
+        for item in payload:
+            out |= standings_games(item)
+    elif isinstance(payload, dict):
+        if "team" in payload and "stats" in payload:
+            for stat in payload["stats"]:
+                wins, _, losses = (stat.get("displayValue") or "").partition("-")
+                if stat.get("name") == "overall" and wins.isdigit() and losses.isdigit():
+                    out[int(payload["team"]["id"])] = int(wins) + int(losses)
+        for value in payload.values():
+            out |= standings_games(value)
+    return out
+
+
+def missing_team_games(schedule: pl.DataFrame, games: dict[int, int]) -> dict[int, int]:
+    """Per team, how many games its standings record has beyond the schedule's finals."""
+    finals = schedule.filter(
+        pl.col("status_type_completed").cast(pl.String).str.to_lowercase().is_in(["true", "1"])
+    )
+    sides = pl.concat([finals.select(team=c) for c in ("home_id", "away_id")])
+    played = dict(sides.group_by("team").len().iter_rows())
+    short = {team: n - played.get(team, 0) for team, n in games.items()}
+    return {team: n for team, n in short.items() if n > 0}
+
+
+def schedule_shortfall(schedule: pl.DataFrame, games: dict[int, int]) -> str | None:
+    """Why the season's schedule is incomplete against the standings, or None."""
+    short = missing_team_games(schedule, games)
+    missing, total = sum(short.values()), sum(games.values())
+    if missing <= max(MAX_MISSING_TEAM_GAMES, MAX_MISSING_SHARE * total):
+        return None
+    worst = sorted(short.items(), key=lambda kv: -kv[1])[:5]
+    return (
+        f"{missing} of {total} team games in the standings are not in the schedule "
+        f"({len(short)} teams short; most: "
+        + ", ".join(f"team {team} by {n}" for team, n in worst)
+        + ")"
+    )
+
+
 def _season_of(path: Path) -> int | None:
     stem = path.stem.rsplit("_", 1)[-1]
     return int(stem) if stem.isdigit() else None
@@ -99,6 +150,7 @@ def main(argv: list[str] | None = None) -> int:
 
     frames: list[pl.DataFrame] = []
     restamped = 0
+    incomplete = False
     for path in paths:
         frame = cast_ids_int64(pl.read_parquet(path))
         season = _season_of(path)
@@ -106,6 +158,12 @@ def main(argv: list[str] | None = None) -> int:
             frame = add_capture_columns(frame, root=REPO_ROOT, league=LEAGUE)
             frame.write_parquet(path)
             restamped += 1
+            standings = STANDINGS_DIR / f"{season}.json"
+            if standings.exists():
+                games = standings_games(json.loads(standings.read_text(encoding="utf-8")))
+                if reason := schedule_shortfall(frame, games):
+                    incomplete = True
+                    print(f"::error ::{season} schedule is incomplete: {reason}")
         frames.append(frame)
 
     master = build_master(frames)
@@ -118,7 +176,8 @@ def main(argv: list[str] | None = None) -> int:
     print(f"coverage: {coverage.height} rows -> {COVERAGE_PATH.name}")
     for flag in (c for c in master.columns if c.startswith("has_")):
         print(f"  {flag}: {master[flag].sum()}")
-    return 0
+    # Everything is written either way; the exit code turns the run red.
+    return 1 if incomplete else 0
 
 
 if __name__ == "__main__":

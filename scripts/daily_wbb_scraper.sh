@@ -7,7 +7,7 @@
 # step order in step with python/espn_wbb_00_all_scrape.py. WBB has no draft;
 # any future annual datasets should get their own script.
 #
-# Usage: bash scripts/daily_wbb_scraper.sh [-s 2025 -e 2025] [-r false]
+# Usage: bash scripts/daily_wbb_scraper.sh [-s 2025 -e 2025] [-r false] [--catch-up]
 #   (no -s/-e: the current season, see "Season resolution" below)
 
 
@@ -71,10 +71,19 @@ sdv_current_season() {
   if [ "$month" -ge 10 ]; then echo $((year + 1)); else echo "$year"; fi
 }
 
+# --catch-up runs one step instead of the whole sweep: season stats again for the
+# players ESPN had not updated at the morning run (espn_wbb_06 --behind). Run it
+# after wehoop-wbb-data has published last night's box scores. It commits with the
+# same subject, so a run that changed a file starts one more wehoop-wbb-data build.
 PRINT_SEASON=false
+CATCH_UP=false
 _args=()
 for _a in "$@"; do
-  if [ "$_a" = "--print-season" ]; then PRINT_SEASON=true; else _args+=("$_a"); fi
+  case "$_a" in
+    --print-season) PRINT_SEASON=true;;
+    --catch-up) CATCH_UP=true;;
+    *) _args+=("$_a");;
+  esac
 done
 set -- ${_args[@]+"${_args[@]}"}
 
@@ -86,14 +95,14 @@ do
         r) RESCRAPE=${OPTARG};;
         # An unknown or malformed option (e.g. --print-season=true) stops here
         # instead of falling through into a live run.
-        \?) echo "usage: bash scripts/daily_wbb_scraper.sh [--print-season] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2;;
+        \?) echo "usage: bash scripts/daily_wbb_scraper.sh [--print-season] [--catch-up] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2;;
     esac
 done
 # getopts stops at the first non-option word; a leftover one (a bare year, an
 # em-dash flag) would otherwise run the default season unasked.
 shift $((OPTIND - 1))
 if [ $# -gt 0 ]; then
-  echo "unexpected argument: $1" >&2; echo "usage: bash scripts/daily_wbb_scraper.sh [--print-season] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2
+  echo "unexpected argument: $1" >&2; echo "usage: bash scripts/daily_wbb_scraper.sh [--print-season] [--catch-up] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2
 fi
 if [ -z "${START_YEAR:-}" ] && [ -z "${END_YEAR:-}" ]; then
   START_YEAR=$(sdv_current_season) || exit 2
@@ -105,10 +114,11 @@ RESCRAPE=${RESCRAPE:-true}
 # flag (-s -e 2027 sets START_YEAR=-e), so check the resolved values too.
 if ! [[ "$START_YEAR" =~ ^[0-9]{4}$ && "$END_YEAR" =~ ^[0-9]{4}$ ]] || [[ "$RESCRAPE" == -* ]]; then
   echo "invalid arguments: START_YEAR='$START_YEAR' END_YEAR='$END_YEAR' RESCRAPE='$RESCRAPE'" >&2
-  echo "usage: bash scripts/daily_wbb_scraper.sh [--print-season] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2
+  echo "usage: bash scripts/daily_wbb_scraper.sh [--print-season] [--catch-up] [-s YYYY -e YYYY] [-r true|false]" >&2; exit 2
 fi
 if [ "$PRINT_SEASON" = true ]; then
   printf 'START_YEAR=%s\nEND_YEAR=%s\nRESCRAPE=%s\n' "$START_YEAR" "$END_YEAR" "$RESCRAPE"
+  if [ "$CATCH_UP" = true ]; then echo "CATCH_UP=true"; fi
   exit 0
 fi
 echo "Seasons set to: $START_YEAR-$END_YEAR"
@@ -168,6 +178,8 @@ run_scraper() {
 for i in $(seq "${START_YEAR}" "${END_YEAR}")
 do
     LOGFILE="logs/wehoop_wbb_raw_logfile_${i}.log"
+    # Its own log, so a catch-up never replaces the morning run's.
+    if [ "$CATCH_UP" = true ]; then LOGFILE="logs/wehoop_wbb_raw_catch_up_logfile_${i}.log"; fi
     TMPLOG=$(mktemp "/tmp/wehoop_wbb_raw_logfile_${i}.XXXXXX.log")
     echo "=== Processing season $i ==="
     # Tee inside the block writes to /tmp (untracked) so the `git pull` calls
@@ -176,18 +188,22 @@ do
         git pull >> /dev/null
         git config --local user.email "action@github.com"
         git config --local user.name "Github Action"
-        run_scraper schedules    $PY python/espn_wbb_01_schedules_scrape.py           -s $i -e $i -r $RESCRAPE
-        run_scraper pbp          $PY python/espn_wbb_02_pbp_scrape.py                 -s $i -e $i -r $RESCRAPE
-        run_scraper team_rosters $PY python/espn_wbb_08_team_rosters_scrape.py        -s $i -e $i -r $RESCRAPE
-        run_scraper player_core  $PY python/espn_wbb_09_player_core_scrape.py         -s $i -e $i -r $RESCRAPE
-        run_scraper player_stats $PY python/espn_wbb_06_player_season_stats_scrape.py -s $i -e $i -r $RESCRAPE
-        run_scraper team_stats   $PY python/espn_wbb_07_team_season_stats_scrape.py   -s $i -e $i -r $RESCRAPE
-        run_scraper standings    $PY python/espn_wbb_03_standings_scrape.py           -s $i -e $i -r $RESCRAPE
-        run_scraper game_rosters $PY python/espn_wbb_04_game_rosters_scrape.py        -s $i -e $i -r $RESCRAPE
-        run_scraper officials    $PY python/espn_wbb_10_officials_scrape.py           -s $i -e $i -r $RESCRAPE
-        # Last: stamps has_* capture flags onto the season schedule, then
-        # unions every season into the master + coverage index.
-        run_scraper master       $PY python/espn_wbb_99_schedule_master_creation.py   -s $i -e $i
+        if [ "$CATCH_UP" = true ]; then
+            run_scraper player_stats $PY python/espn_wbb_06_player_season_stats_scrape.py -s $i -e $i --behind
+        else
+            run_scraper schedules    $PY python/espn_wbb_01_schedules_scrape.py           -s $i -e $i -r $RESCRAPE
+            run_scraper pbp          $PY python/espn_wbb_02_pbp_scrape.py                 -s $i -e $i -r $RESCRAPE
+            run_scraper team_rosters $PY python/espn_wbb_08_team_rosters_scrape.py        -s $i -e $i -r $RESCRAPE
+            run_scraper player_core  $PY python/espn_wbb_09_player_core_scrape.py         -s $i -e $i -r $RESCRAPE
+            run_scraper player_stats $PY python/espn_wbb_06_player_season_stats_scrape.py -s $i -e $i -r $RESCRAPE
+            run_scraper team_stats   $PY python/espn_wbb_07_team_season_stats_scrape.py   -s $i -e $i -r $RESCRAPE
+            run_scraper standings    $PY python/espn_wbb_03_standings_scrape.py           -s $i -e $i -r $RESCRAPE
+            run_scraper game_rosters $PY python/espn_wbb_04_game_rosters_scrape.py        -s $i -e $i -r $RESCRAPE
+            run_scraper officials    $PY python/espn_wbb_10_officials_scrape.py           -s $i -e $i -r $RESCRAPE
+            # Last: stamps has_* capture flags onto the season schedule, then
+            # unions every season into the master + coverage index.
+            run_scraper master       $PY python/espn_wbb_99_schedule_master_creation.py   -s $i -e $i
+        fi
         sdv_commit_push "WBB Raw Updated (Start: $i End: $i)" wbb || PUSH_RC=1
     } 2>&1 | tee "$TMPLOG"
 

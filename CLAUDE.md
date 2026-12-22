@@ -36,6 +36,7 @@ order is authoritative for execution and is not strictly ascending.
 ```sh
 bash scripts/daily_wbb_scraper.sh -s 2025 -e 2025 -r false   # full daily flow
 bash scripts/daily_wbb_scraper.sh --print-season   # resolved season + flags, no scrape
+bash scripts/daily_wbb_scraper.sh --catch-up       # later in the day: season stats for players still a game behind
 uv run python python/espn_wbb_00_all_scrape.py -s 2025 -e 2025
 uv run python python/espn_wbb_02_pbp_scrape.py -s 2025 -e 2025   # per-game PBP JSON
 ```
@@ -44,6 +45,13 @@ uv run python python/espn_wbb_02_pbp_scrape.py -s 2025 -e 2025   # per-game PBP 
 them. Dependencies live in `pyproject.toml` + `uv.lock` (there is no
 `requirements.txt`). Scrapers call `sdv.wbb.espn_wbb_*(..., raw=True)` — fix
 ESPN parsing in `sportsdataverse-py`, not here.
+
+`--catch-up` exists because ESPN's career stats trail last night's games at 6:30 AM ET
+(2026-12-21: 1,473 players one game short of their box scores). It runs step 06 with
+`--behind`, which reads the published box scores and fetches only those players, so run it
+after wehoop-wbb-data's morning build. A run that changed a file starts one more data build
+and publish. The log's `behind=` / `still_behind=` counts show whether ESPN had caught up
+by then. It is not in the crontab yet.
 
 ## Outputs (committed to git, under `wbb/`)
 

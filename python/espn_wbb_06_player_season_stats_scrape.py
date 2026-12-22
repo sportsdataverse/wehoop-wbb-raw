@@ -12,6 +12,12 @@ the ``season`` query param and only ever returns the *current* roster, so it
 cannot supply historical rosters (see the NBA sibling,
 ``hoopR-nba-raw/python/scrape_nba_player_stats.py``, for the same pattern).
 
+``--behind`` is the later-in-the-day catch-up. ESPN's women's career stats
+trail last night's games at the 6:30 AM ET run: on 2026-12-21, 1,473 players had
+one game fewer here than in the box scores. It fetches only the players whose
+captured ``gamesPlayed`` is below their box-score games (or who have no capture
+yet) and leaves every other file alone.
+
 Requirements:
     Depends on the ``espn_wbb_player_stats`` helper added to
     ``sportsdataverse-py`` (sportsdataverse/wbb/wbb_player_stats.py).
@@ -21,6 +27,7 @@ import argparse
 import concurrent.futures
 import gc
 import io
+import json
 import logging
 import time
 from pathlib import Path
@@ -82,6 +89,72 @@ def fetch_athlete_ids_for_season(season):
         return []
 
 
+def captured_games_played(path, season):
+    """``gamesPlayed`` for ``season`` in a captured career payload; 0 when the
+    file, the season or the stat is missing, so the athlete is fetched again."""
+    try:
+        payload = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return 0
+    games = 0
+    for category in payload.get("categories") or []:
+        names = category.get("names") or []
+        if "gamesPlayed" not in names:
+            continue
+        i = names.index("gamesPlayed")
+        for row in category.get("statistics") or []:
+            stats = row.get("stats") or []
+            if (row.get("season") or {}).get("year") != int(season) or len(stats) <= i:
+                continue
+            try:
+                games = max(games, int(float(stats[i])))
+            except (TypeError, ValueError):
+                continue
+    return games
+
+
+def fetch_box_games_played(season):
+    """Games with minutes per athlete id, from the published player box scores.
+
+    Raises when the release cannot be read: an empty answer would make a
+    catch-up that did nothing look like one with nothing to do."""
+    import pandas as pd
+
+    resp = download(PLAYER_BOX_RELEASE.format(season=int(season)))
+    if resp.status_code != 200:
+        raise RuntimeError(f"player_box {season}: HTTP {resp.status_code}")
+    df = pd.read_parquet(io.BytesIO(resp.content), columns=["athlete_id", "game_id", "minutes"])
+    df = df[(pd.to_numeric(df["minutes"], errors="coerce") > 0) & df["athlete_id"].notna()]
+    games = df.groupby("athlete_id")["game_id"].nunique()
+    return {int(athlete_id): int(n) for athlete_id, n in games.items()}
+
+
+def athletes_behind(box_games, output_dir, season):
+    """Athlete ids whose capture has fewer games than their box scores.
+
+    Never the other way round: ESPN counts games it published no box score for,
+    so a capture ahead of the box scores is normal."""
+    return sorted(
+        aid
+        for aid, games in box_games.items()
+        if captured_games_played(Path(output_dir) / f"{aid}.json", season) < games
+    )
+
+
+def catch_up_season(season, cores):
+    """Fetch again the athletes whose captured season trails the box scores."""
+    output_dir = Path(f"{PATH_TO_OUTPUT}/{season}")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    box_games = fetch_box_games_played(season)
+    before = athletes_behind(box_games, output_dir, season)
+    if before:
+        download_player_stats_batch(season, before, output_dir, True, cores)
+    after = athletes_behind({aid: box_games[aid] for aid in before}, output_dir, season)
+    summary = f"season={season} athletes={len(box_games)} behind={len(before)} still_behind={len(after)}"
+    logger.info(summary)
+    print(f"Season stats catch-up: {summary}")
+
+
 def download_player_stats_batch(season, athlete_ids, output_dir, rerun_existing, cores):
     threads = min(cores, max(1, len(athlete_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
@@ -136,7 +209,7 @@ def scrape_season(season, cores, rerun_existing):
     )
 
 
-def main():
+def main(args):
     if args.start_year < 2002:
         start_year = 2002
     else:
@@ -145,12 +218,15 @@ def main():
     cores = args.cores if args.cores is not None else DEFAULT_THREADS
 
     for season in range(start_year, end_year + 1):
-        scrape_season(season, cores, args.rerun_existing)
+        if args.behind:
+            catch_up_season(season, cores)
+        else:
+            scrape_season(season, cores, args.rerun_existing)
 
     gc.collect()
 
 
-if __name__ == "__main__":
+def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--start_year",
@@ -181,6 +257,13 @@ if __name__ == "__main__":
         type=lambda v: str(v).lower() in ("true", "1", "yes", "y", "t"),
         help="Re-scrape stats even when the output file already exists. Accepts a true/false value (e.g. `-r true`) for compat with the legacy umbrella workflow; bare `-r` defaults to True.",
     )
-    args = parser.parse_args()
+    parser.add_argument(
+        "--behind",
+        action="store_true",
+        help="Fetch only the athletes whose captured gamesPlayed trails their box scores (ignores -r).",
+    )
+    return parser.parse_args()
 
-    main()
+
+if __name__ == "__main__":
+    main(parse_args())

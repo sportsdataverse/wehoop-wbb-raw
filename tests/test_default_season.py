@@ -157,3 +157,66 @@ def test_unknown_or_malformed_option_stops_before_any_work(
     assert out.returncode == 2
     assert "usage:" in out.stderr
     assert not any(tmp_path.iterdir()), "a bad option must not reach the scrape"
+
+
+def test_catch_up_flag_resolves_the_season_and_says_so(tmp_path):
+    out = _resolve(tmp_path, "--catch-up", today="2026-12-22")
+    assert out == {"START_YEAR": "2027", "END_YEAR": "2027", "RESCRAPE": "true", "CATCH_UP": "true"}
+    assert "CATCH_UP" not in _resolve(tmp_path, today="2026-12-22")
+
+
+@pytest.mark.skipif(shutil.which("git") is None, reason="needs git")
+def test_catch_up_runs_one_step_and_pushes_the_usual_subject(tmp_path):
+    """The whole driver against a stub interpreter and a local remote."""
+    work, calls = tmp_path / "work", tmp_path / "calls.txt"
+    stub = tmp_path / "python"
+    stub.write_text(
+        "#!/bin/bash\n"
+        f'echo "$*" >> "{calls}"\n'
+        'case "$1" in python/*) mkdir -p wbb && echo refreshed > wbb/stats.json;; esac\n'
+    )
+    stub.chmod(0o755)
+    env = {k: v for k, v in os.environ.items() if k not in _SCRUB}
+    env.update(
+        HOME=str(tmp_path),
+        SDV_VENV_PYTHON=str(stub),
+        SDV_ROTATE_LOGS=str(tmp_path / "no-such-rotate"),
+        SDV_SEASON_DATE="2026-12-22",
+        GIT_AUTHOR_NAME="t",
+        GIT_AUTHOR_EMAIL="t@example.com",
+        GIT_COMMITTER_NAME="t",
+        GIT_COMMITTER_EMAIL="t@example.com",
+    )
+
+    def git(*args, cwd=work):
+        return subprocess.run(
+            ["git", *args], cwd=cwd, env=env, check=True, capture_output=True, text=True
+        ).stdout
+
+    git("init", "-q", "--bare", "-b", "main", str(tmp_path / "origin.git"), cwd=tmp_path)
+    git("clone", "-q", str(tmp_path / "origin.git"), str(work), cwd=tmp_path)
+    git("checkout", "-q", "-B", "main")
+    git("commit", "-q", "--allow-empty", "-m", "start")
+    git("push", "-q", "-u", "origin", "main")
+
+    out = subprocess.run(
+        [BASH, str(SCRIPT), "--catch-up"],
+        cwd=work,
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=60,
+    )
+    assert out.returncode == 0, out.stdout + out.stderr
+    steps = [line for line in calls.read_text().splitlines() if line.startswith("python/")]
+    assert steps == ["python/espn_wbb_06_player_season_stats_scrape.py -s 2027 -e 2027 --behind"]
+    # The data repo reads the seasons out of this subject.
+    assert git("log", "--format=%s", "origin/main").splitlines() == [
+        "WBB Raw log update (Start: 2027 End: 2027)",
+        "WBB Raw Updated (Start: 2027 End: 2027)",
+        "start",
+    ]
+    assert git("ls-tree", "-r", "--name-only", "origin/main").split() == [
+        "logs/wehoop_wbb_raw_catch_up_logfile_2027.log",
+        "wbb/stats.json",
+    ]

@@ -23,7 +23,7 @@
 },
 {
 "name": "fieldGoalPct",
-"displayValue": "29.7",
+"displayValue": "30",
 "abbreviation": "FG%",
 "label": "Field Goal %"
 },
@@ -34,7 +34,7 @@
 },
 {
 "name": "threePointFieldGoalPct",
-"displayValue": "25.0",
+"displayValue": "25",
 "abbreviation": "3P%",
 "label": "Three Point %"
 },
@@ -45,7 +45,7 @@
 },
 {
 "name": "freeThrowPct",
-"displayValue": "57.9",
+"displayValue": "58",
 "abbreviation": "FT%",
 "label": "Free Throw %"
 },
@@ -150,7 +150,7 @@
 "slug": "xavier-la-gold-rush",
 "location": "Xavier (LA)",
 "name": "Gold Rush",
-"abbreviation": "XAVL",
+"abbreviation": "XULA",
 "displayName": "Xavier (LA) Gold Rush",
 "shortDisplayName": "Xavier (LA)",
 "color": "000000"
@@ -163,7 +163,7 @@
 },
 {
 "name": "fieldGoalPct",
-"displayValue": "27.4",
+"displayValue": "27",
 "abbreviation": "FG%",
 "label": "Field Goal %"
 },
@@ -174,7 +174,7 @@
 },
 {
 "name": "threePointFieldGoalPct",
-"displayValue": "10.0",
+"displayValue": "10",
 "abbreviation": "3P%",
 "label": "Three Point %"
 },
@@ -185,7 +185,7 @@
 },
 {
 "name": "freeThrowPct",
-"displayValue": "56.0",
+"displayValue": "56",
 "abbreviation": "FT%",
 "label": "Free Throw %"
 },
@@ -303,67 +303,66 @@
 {
 "names": [
 "MIN",
+"PTS",
 "FG",
 "3PT",
 "FT",
-"OREB",
-"DREB",
 "REB",
 "AST",
+"TO",
 "STL",
 "BLK",
-"TO",
-"PF",
-"PTS"
+"OREB",
+"DREB",
+"PF"
 ],
 "keys": [
 "minutes",
+"points",
 "fieldGoalsMade-fieldGoalsAttempted",
 "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
 "freeThrowsMade-freeThrowsAttempted",
-"offensiveRebounds",
-"defensiveRebounds",
 "rebounds",
 "assists",
+"turnovers",
 "steals",
 "blocks",
-"turnovers",
-"fouls",
-"points"
+"offensiveRebounds",
+"defensiveRebounds",
+"fouls"
 ],
 "labels": [
 "MIN",
+"PTS",
 "FG",
 "3PT",
 "FT",
-"OREB",
-"DREB",
 "REB",
 "AST",
+"TO",
 "STL",
 "BLK",
-"TO",
-"PF",
-"PTS"
+"OREB",
+"DREB",
+"PF"
 ],
 "descriptions": [
 "Minutes",
+"Points",
 "Field Goals Made/Attempted",
 "3-Point Field Goals Made/Attempted",
 "Free Throws Made/Attempted",
-"Offensive Rebounds",
-"Defensive Rebounds",
 "Rebounds",
 "Assists",
+"Turnovers",
 "Steals",
 "Blocks",
-"Turnovers",
-"Personal Fouls",
-"Points"
+"Offensive Rebounds",
+"Defensive Rebounds",
+"Personal Fouls"
 ],
 "athletes": [
 {
-"active": false,
 "athlete": {
 "id": "5243430",
 "uid": "s:40~l:54~a:5243430",
@@ -397,22 +396,21 @@
 "ejected": false,
 "stats": [
 "31",
+"11",
 "4-9",
 "0-0",
 "3-4",
-"5",
-"13",
 "18",
 "1",
 "2",
+"2",
 "3",
-"2",
-"2",
-"11"
+"5",
+"13",
+"2"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4433485",
 "uid": "s:40~l:54~a:4433485",
@@ -446,22 +444,21 @@
 "ejected": false,
 "stats": [
 "28",
+"15",
 "5-11",
 "0-0",
 "5-6",
-"2",
-"7",
 "9",
 "1",
-"2",
-"1",
 "1",
 "2",
-"15"
+"1",
+"2",
+"7",
+"2"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5175556",
 "uid": "s:40~l:54~a:5175556",
@@ -495,22 +492,21 @@
 "ejected": false,
 "stats": [
 "29",
+"6",
 "2-10",
 "0-0",
 "2-6",
-"1",
-"1",
 "2",
+"3",
 "3",
 "1",
 "0",
-"3",
-"3",
-"6"
+"1",
+"1",
+"3"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4704536",
 "uid": "s:40~l:54~a:4704536",
@@ -544,22 +540,21 @@
 "ejected": false,
 "stats": [
 "28",
+"10",
 "4-14",
 "1-6",
 "1-2",
-"1",
-"4",
 "5",
 "1",
 "2",
-"0",
 "2",
-"3",
-"10"
+"0",
+"1",
+"4",
+"3"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4704070",
 "uid": "s:40~l:54~a:4704070",
@@ -593,22 +588,21 @@
 "ejected": false,
 "stats": [
 "30",
+"10",
 "3-10",
 "1-1",
 "3-6",
-"4",
-"2",
 "6",
+"3",
 "3",
 "2",
 "0",
-"3",
-"1",
-"10"
+"4",
+"2",
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5177772",
 "uid": "s:40~l:54~a:5177772",
@@ -642,22 +636,21 @@
 "ejected": false,
 "stats": [
 "11",
+"2",
 "0-4",
 "0-0",
 "2-4",
 "4",
 "0",
+"1",
+"1",
+"2",
 "4",
 "0",
-"1",
-"2",
-"1",
-"2",
 "2"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4597506",
 "uid": "s:40~l:54~a:4597506",
@@ -691,22 +684,21 @@
 "ejected": false,
 "stats": [
 "9",
+"0",
 "0-1",
 "0-0",
 "0-0",
-"0",
-"2",
 "2",
 "0",
 "0",
 "0",
 "0",
+"0",
 "2",
-"0"
+"2"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4704029",
 "uid": "s:40~l:54~a:4704029",
@@ -740,22 +732,21 @@
 "ejected": false,
 "stats": [
 "5",
+"5",
 "1-4",
 "0-0",
 "3-4",
-"3",
-"3",
 "6",
 "0",
-"0",
-"0",
 "1",
-"4",
-"5"
+"0",
+"0",
+"3",
+"3",
+"4"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5176121",
 "uid": "s:40~l:54~a:5176121",
@@ -789,22 +780,21 @@
 "ejected": false,
 "stats": [
 "11",
+"3",
 "1-3",
 "1-3",
 "0-0",
-"0",
-"1",
 "1",
 "1",
 "0",
 "0",
 "0",
+"0",
 "1",
-"3"
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5175557",
 "uid": "s:40~l:54~a:5175557",
@@ -838,39 +828,28 @@
 "ejected": false,
 "stats": [
 "9",
+"3",
 "0-5",
 "0-2",
 "3-5",
-"0",
-"1",
 "1",
 "0",
 "0",
 "0",
 "0",
+"0",
 "1",
-"3"
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5243429",
 "uid": "s:40~l:54~a:5243429",
 "guid": "9b77163c-7b56-3ca9-9699-261157c9aa55",
 "displayName": "Nicole Sandifer",
 "shortName": "N. Sandifer",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5243429/nicole-sandifer",
-"text": "Player Card"
-}
-],
+"links": [],
 "headshot": {
 "href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5243429.png",
 "alt": "Nicole Sandifer"
@@ -887,22 +866,21 @@
 "ejected": false,
 "stats": [
 "6",
+"4",
 "2-2",
 "0-0",
 "0-1",
-"0",
-"1",
 "1",
 "0",
+"1",
+"0",
 "0",
 "0",
 "1",
-"1",
-"4"
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5179431",
 "uid": "s:40~l:54~a:5179431",
@@ -936,10 +914,10 @@
 "ejected": false,
 "stats": [
 "3",
+"0",
 "0-1",
 "0-0",
 "0-0",
-"0",
 "0",
 "0",
 "0",
@@ -951,7 +929,6 @@
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5243431",
 "uid": "s:40~l:54~a:5243431",
@@ -975,9 +952,9 @@
 },
 "jersey": "24",
 "position": {
-"name": "Small Forward",
-"displayName": "Small Forward",
-"abbreviation": "SF"
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F"
 }
 },
 "starter": false,
@@ -986,7 +963,6 @@
 "stats": []
 },
 {
-"active": false,
 "athlete": {
 "id": "5108589",
 "uid": "s:40~l:54~a:5108589",
@@ -1023,18 +999,18 @@
 ],
 "totals": [
 "",
+"69",
 "22-74",
 "3-12",
 "22-38",
-"23",
-"38",
 "61",
 "10",
+"14",
 "10",
 "6",
-"14",
-"22",
-"69"
+"23",
+"38",
+"22"
 ]
 }
 ],
@@ -1047,7 +1023,7 @@
 "slug": "xavier-la-gold-rush",
 "location": "Xavier (LA)",
 "name": "Gold Rush",
-"abbreviation": "XAVL",
+"abbreviation": "XULA",
 "displayName": "Xavier (LA) Gold Rush",
 "shortDisplayName": "Xavier (LA)",
 "color": "000000"
@@ -1056,74 +1032,105 @@
 {
 "names": [
 "MIN",
+"PTS",
 "FG",
 "3PT",
 "FT",
-"OREB",
-"DREB",
 "REB",
 "AST",
+"TO",
 "STL",
 "BLK",
-"TO",
-"PF",
-"PTS"
+"OREB",
+"DREB",
+"PF"
 ],
 "keys": [
 "minutes",
+"points",
 "fieldGoalsMade-fieldGoalsAttempted",
 "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
 "freeThrowsMade-freeThrowsAttempted",
-"offensiveRebounds",
-"defensiveRebounds",
 "rebounds",
 "assists",
+"turnovers",
 "steals",
 "blocks",
-"turnovers",
-"fouls",
-"points"
+"offensiveRebounds",
+"defensiveRebounds",
+"fouls"
 ],
 "labels": [
 "MIN",
+"PTS",
 "FG",
 "3PT",
 "FT",
-"OREB",
-"DREB",
 "REB",
 "AST",
+"TO",
 "STL",
 "BLK",
-"TO",
-"PF",
-"PTS"
+"OREB",
+"DREB",
+"PF"
 ],
 "descriptions": [
 "Minutes",
+"Points",
 "Field Goals Made/Attempted",
 "3-Point Field Goals Made/Attempted",
 "Free Throws Made/Attempted",
-"Offensive Rebounds",
-"Defensive Rebounds",
 "Rebounds",
 "Assists",
+"Turnovers",
 "Steals",
 "Blocks",
-"Turnovers",
-"Personal Fouls",
-"Points"
+"Offensive Rebounds",
+"Defensive Rebounds",
+"Personal Fouls"
 ],
 "athletes": [
 {
-"active": false,
+"athlete": {
+"id": "5250884",
+"uid": "s:40~l:54~a:5250884",
+"guid": "e19b64b0-98c7-3279-91e0-323c04d4ffc4",
+"displayName": "Sierra Headquist",
+"shortName": "S. Headquist",
+"jersey": "33",
+"position": {
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F"
+}
+},
+"starter": true,
+"didNotPlay": false,
+"ejected": false,
+"stats": [
+"18",
+"2",
+"1-3",
+"0-0",
+"0-0",
+"2",
+"2",
+"2",
+"0",
+"0",
+"1",
+"1",
+"5"
+]
+},
+{
 "athlete": {
 "id": "4704147",
 "uid": "s:40~l:54~a:4704147",
 "guid": "ebe50c92-9028-37d4-9eb6-79d837942956",
 "displayName": "Zaria Harleaux",
 "shortName": "Z. Harleaux",
-"links": [],
 "headshot": {
 "href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/4704147.png",
 "alt": "Zaria Harleaux"
@@ -1140,64 +1147,27 @@
 "ejected": false,
 "stats": [
 "16",
+"3",
 "0-5",
 "0-0",
 "3-4",
-"2",
-"3",
 "5",
 "0",
-"0",
-"0",
 "1",
+"0",
+"0",
+"2",
 "3",
 "3"
 ]
 },
 {
-"active": false,
-"athlete": {
-"id": "5250884",
-"uid": "s:40~l:54~a:5250884",
-"guid": "e19b64b0-98c7-3279-91e0-323c04d4ffc4",
-"displayName": "Sierra Headquist",
-"shortName": "S. Headquist",
-"links": [],
-"jersey": "33",
-"position": {
-"name": "Center",
-"displayName": "Center",
-"abbreviation": "C"
-}
-},
-"starter": true,
-"didNotPlay": false,
-"ejected": false,
-"stats": [
-"18",
-"1-3",
-"0-0",
-"0-0",
-"1",
-"1",
-"2",
-"2",
-"0",
-"0",
-"2",
-"5",
-"2"
-]
-},
-{
-"active": false,
 "athlete": {
 "id": "5250878",
 "uid": "s:40~l:54~a:5250878",
 "guid": "f94a1bad-bd37-36ff-ab06-f46339439b69",
 "displayName": "Kam Shelley",
 "shortName": "K. Shelley",
-"links": [],
 "jersey": "5",
 "position": {
 "name": "Guard",
@@ -1210,29 +1180,31 @@
 "ejected": false,
 "stats": [
 "31",
+"8",
 "4-24",
 "0-3",
 "0-2",
-"2",
-"4",
 "6",
 "0",
 "3",
-"0",
 "3",
 "0",
-"8"
+"2",
+"4",
+"0"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5186511",
 "uid": "s:40~l:54~a:5186511",
 "guid": "67099ad7-6b48-376e-b642-97a347e620ca",
 "displayName": "Lauren Banks",
 "shortName": "L. Banks",
-"links": [],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5186511.png",
+"alt": "Lauren Banks"
+},
 "jersey": "21",
 "position": {
 "name": "Guard",
@@ -1245,29 +1217,27 @@
 "ejected": false,
 "stats": [
 "35",
+"14",
 "7-13",
 "0-1",
 "0-1",
-"3",
-"3",
 "6",
 "1",
+"3",
 "0",
 "0",
 "3",
 "3",
-"14"
+"3"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4704352",
 "uid": "s:40~l:54~a:4704352",
 "guid": "21935f44-e830-3faf-a210-ecde078c7ed0",
 "displayName": "Joy Campbell",
 "shortName": "J. Campbell",
-"links": [],
 "headshot": {
 "href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/4704352.png",
 "alt": "Joy Campbell"
@@ -1284,29 +1254,27 @@
 "ejected": false,
 "stats": [
 "27",
+"5",
 "1-6",
 "0-0",
 "3-7",
-"1",
-"2",
 "3",
 "5",
-"0",
-"0",
 "4",
+"0",
+"0",
 "1",
-"5"
+"2",
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "4899964",
 "uid": "s:40~l:54~a:4899964",
 "guid": "a61bcd6d-c8d0-3c01-adc3-32903a98bd46",
 "displayName": "Fatima Black",
 "shortName": "F. Black",
-"links": [],
 "headshot": {
 "href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/4899964.png",
 "alt": "Fatima Black"
@@ -1323,29 +1291,31 @@
 "ejected": false,
 "stats": [
 "11",
+"5",
 "2-4",
 "0-1",
 "1-1",
-"2",
-"2",
 "4",
 "1",
 "0",
-"1",
 "0",
+"1",
 "2",
-"5"
+"2",
+"2"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5250886",
 "uid": "s:40~l:54~a:5250886",
 "guid": "c6d80006-b835-36ba-86a4-5c258b84f3c7",
 "displayName": "Patricia Sosa Lora",
 "shortName": "P. Sosa Lora",
-"links": [],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5250886.png",
+"alt": "Patricia Sosa Lora"
+},
 "jersey": "44",
 "position": {
 "name": "Center",
@@ -1358,29 +1328,27 @@
 "ejected": false,
 "stats": [
 "12",
+"7",
 "1-4",
 "0-0",
 "5-8",
-"3",
-"8",
 "11",
 "0",
+"1",
 "0",
 "2",
-"1",
-"4",
-"7"
+"3",
+"8",
+"4"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5250885",
 "uid": "s:40~l:54~a:5250885",
 "guid": "7a2c79fa-91b4-31c1-a636-3fc6ce5471ef",
 "displayName": "Kyla Cage",
 "shortName": "K. Cage",
-"links": [],
 "jersey": "34",
 "position": {
 "name": "Center",
@@ -1393,29 +1361,27 @@
 "ejected": false,
 "stats": [
 "5",
+"0",
 "0-0",
 "0-0",
 "0-0",
 "0",
 "0",
-"0",
-"0",
-"1",
-"0",
 "1",
 "1",
-"0"
+"0",
+"0",
+"0",
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5250883",
 "uid": "s:40~l:54~a:5250883",
 "guid": "d4b4b6db-f292-308b-bd6d-4fa44e576319",
 "displayName": "Jada Williams",
 "shortName": "J. Williams",
-"links": [],
 "jersey": "32",
 "position": {
 "name": "Guard",
@@ -1428,29 +1394,27 @@
 "ejected": false,
 "stats": [
 "5",
+"0",
 "0-0",
 "0-0",
 "0-0",
-"0",
-"1",
-"1",
 "1",
 "1",
 "0",
+"1",
 "0",
-"2",
-"0"
+"0",
+"1",
+"2"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5250882",
 "uid": "s:40~l:54~a:5250882",
 "guid": "0eb7db71-33a2-3441-9d58-e0fde03d8d84",
 "displayName": "Shania Swan",
 "shortName": "S. Swan",
-"links": [],
 "jersey": "30",
 "position": {
 "name": "Guard",
@@ -1463,29 +1427,27 @@
 "ejected": false,
 "stats": [
 "5",
+"0",
 "0-1",
 "0-1",
 "0-0",
-"1",
-"2",
 "3",
 "0",
-"1",
-"0",
 "0",
 "1",
-"0"
+"0",
+"1",
+"2",
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5250880",
 "uid": "s:40~l:54~a:5250880",
 "guid": "449ed764-96a8-35f2-8809-75bc6a96160f",
 "displayName": "Laila Sigure",
 "shortName": "L. Sigure",
-"links": [],
 "jersey": "22",
 "position": {
 "name": "Guard",
@@ -1498,10 +1460,10 @@
 "ejected": false,
 "stats": [
 "1",
+"0",
 "0-1",
 "0-1",
 "0-0",
-"0",
 "0",
 "0",
 "0",
@@ -1513,14 +1475,12 @@
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5250877",
 "uid": "s:40~l:54~a:5250877",
 "guid": "2a2a7dd2-368b-338b-8bf3-a26bb64b6028",
 "displayName": "Emmia Johnson",
 "shortName": "E. Johnson",
-"links": [],
 "jersey": "4",
 "position": {
 "name": "Guard",
@@ -1533,29 +1493,31 @@
 "ejected": false,
 "stats": [
 "9",
+"2",
 "0-2",
 "0-1",
 "2-2",
 "0",
-"0",
-"0",
-"1",
 "1",
 "0",
-"0",
 "1",
-"2"
+"0",
+"0",
+"0",
+"1"
 ]
 },
 {
-"active": false,
 "athlete": {
 "id": "5186502",
 "uid": "s:40~l:54~a:5186502",
 "guid": "0053acf4-a530-3974-a16b-7edc1a49ae61",
 "displayName": "Janiya Reed",
 "shortName": "J. Reed",
-"links": [],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5186502.png",
+"alt": "Janiya Reed"
+},
 "jersey": "12",
 "position": {
 "name": "Guard",
@@ -1568,35 +1530,35 @@
 "ejected": false,
 "stats": [
 "25",
+"9",
 "4-10",
 "1-2",
 "0-0",
-"0",
 "4",
-"4",
+"1",
 "1",
 "3",
 "1",
-"1",
-"2",
-"9"
+"0",
+"4",
+"2"
 ]
 }
 ],
 "totals": [
 "",
+"55",
 "20-73",
 "1-10",
 "14-25",
-"18",
-"36",
 "54",
 "12",
+"17",
 "10",
 "4",
-"17",
-"25",
-"55"
+"18",
+"36",
+"25"
 ]
 }
 ],
@@ -1612,12 +1574,15 @@
 "clock": 600.0
 },
 "overtime": {
+"displayName": "Quarter",
+"slug": "quarter",
 "clock": 300.0
 }
 },
 "gameInfo": {
 "venue": {
 "id": "4827",
+"guid": "61c365a3-5b6e-34b4-8aab-b9151f5dde4a",
 "fullName": "Convocation Center (LA)",
 "address": {
 "city": "New Orleans",
@@ -1666,7 +1631,7 @@
 "id": "2753",
 "uid": "s:40~l:54~t:2753",
 "displayName": "Xavier (LA) Gold Rush",
-"abbreviation": "XAVL",
+"abbreviation": "XULA",
 "links": [
 {
 "href": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2753",
@@ -1682,6 +1647,7 @@
 "leaders": [
 {
 "displayValue": "14",
+"value": 14.0,
 "athlete": {
 "id": "5186511",
 "uid": "s:40~l:54~a:5186511",
@@ -1690,26 +1656,25 @@
 "fullName": "Lauren Banks",
 "displayName": "Lauren Banks",
 "shortName": "L. Banks",
-"links": [
-{
-"rel": [
-"stats",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/womens-college-basketball/player/stats/_/id/5186511/lauren-banks",
-"text": "Stats"
-}
-],
-"jersey": "21",
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5186511.png",
+"alt": "Lauren Banks"
+},
+"jersey": "12",
 "position": {
+"name": "Guard",
+"displayName": "Guard",
 "abbreviation": "G"
 },
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/womens-college-basketball/seasons/2025/teams/2443?lang=en&region=us",
+"id": "2443"
+},
 "status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
+"id": "2",
+"name": "Inactive",
+"type": "inactive",
+"abbreviation": "Inactive"
 }
 },
 "statistics": [
@@ -1740,7 +1705,12 @@
 "value": 0.0,
 "displayValue": "0/1"
 }
-]
+],
+"mainStat": {
+"value": "14",
+"label": "PTS"
+},
+"summary": "7/13 FG, 0/1 FT"
 }
 ]
 },
@@ -1750,6 +1720,7 @@
 "leaders": [
 {
 "displayValue": "5",
+"value": 5.0,
 "athlete": {
 "id": "4704352",
 "uid": "s:40~l:54~a:4704352",
@@ -1758,30 +1729,25 @@
 "fullName": "Joy Campbell",
 "displayName": "Joy Campbell",
 "shortName": "J. Campbell",
-"links": [
-{
-"rel": [
-"stats",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/womens-college-basketball/player/stats/_/id/4704352/joy-campbell",
-"text": "Stats"
-}
-],
 "headshot": {
 "href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/4704352.png",
 "alt": "Joy Campbell"
 },
 "jersey": "3",
 "position": {
+"name": "Guard",
+"displayName": "Guard",
 "abbreviation": "G"
 },
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/womens-college-basketball/seasons/2025/teams/2753?lang=en&region=us",
+"id": "2753"
+},
 "status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
+"id": "2",
+"name": "Inactive",
+"type": "inactive",
+"abbreviation": "Inactive"
 }
 },
 "statistics": [
@@ -1821,7 +1787,12 @@
 "value": 1.25,
 "displayValue": "1.3"
 }
-]
+],
+"mainStat": {
+"value": "5",
+"label": "AST"
+},
+"summary": "4 TO, 27 MIN"
 }
 ]
 },
@@ -1831,6 +1802,7 @@
 "leaders": [
 {
 "displayValue": "11",
+"value": 11.0,
 "athlete": {
 "id": "5250886",
 "uid": "s:40~l:54~a:5250886",
@@ -1839,26 +1811,25 @@
 "fullName": "Patricia Sosa Lora",
 "displayName": "Patricia Sosa Lora",
 "shortName": "P. Sosa Lora",
-"links": [
-{
-"rel": [
-"stats",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/womens-college-basketball/player/stats/_/id/5250886/patricia-sosa-lora",
-"text": "Stats"
-}
-],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5250886.png",
+"alt": "Patricia Sosa Lora"
+},
 "jersey": "44",
 "position": {
+"name": "Center",
+"displayName": "Center",
 "abbreviation": "C"
 },
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/womens-college-basketball/seasons/2025/teams/2154?lang=en&region=us",
+"id": "2154"
+},
 "status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
+"id": "2",
+"name": "Inactive",
+"type": "inactive",
+"abbreviation": "Inactive"
 }
 },
 "statistics": [
@@ -1889,7 +1860,12 @@
 "value": 3.0,
 "displayValue": "3"
 }
-]
+],
+"mainStat": {
+"value": "11",
+"label": "REB"
+},
+"summary": "8 DREB, 3 OREB"
 }
 ]
 }
@@ -1944,6 +1920,7 @@
 "leaders": [
 {
 "displayValue": "15",
+"value": 15.0,
 "athlete": {
 "id": "4433485",
 "uid": "s:40~l:54~a:4433485",
@@ -1969,13 +1946,19 @@
 },
 "jersey": "5",
 "position": {
+"name": "Shooting Guard",
+"displayName": "Shooting Guard",
 "abbreviation": "SG"
 },
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/womens-college-basketball/seasons/2025/teams/2755?lang=en&region=us",
+"id": "2755"
+},
 "status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
+"id": "2",
+"name": "Inactive",
+"type": "inactive",
+"abbreviation": "Inactive"
 }
 },
 "statistics": [
@@ -2006,7 +1989,12 @@
 "value": 0.833333,
 "displayValue": "5/6"
 }
-]
+],
+"mainStat": {
+"value": "15",
+"label": "PTS"
+},
+"summary": "5/11 FG, 5/6 FT"
 }
 ]
 },
@@ -2016,6 +2004,7 @@
 "leaders": [
 {
 "displayValue": "3",
+"value": 3.0,
 "athlete": {
 "id": "4704070",
 "uid": "s:40~l:54~a:4704070",
@@ -2041,13 +2030,19 @@
 },
 "jersey": "2",
 "position": {
+"name": "Point Guard",
+"displayName": "Point Guard",
 "abbreviation": "PG"
 },
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/womens-college-basketball/seasons/2025/teams/2755?lang=en&region=us",
+"id": "2755"
+},
 "status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
+"id": "2",
+"name": "Inactive",
+"type": "inactive",
+"abbreviation": "Inactive"
 }
 },
 "statistics": [
@@ -2087,7 +2082,12 @@
 "value": 1.0,
 "displayValue": "1.0"
 }
-]
+],
+"mainStat": {
+"value": "3",
+"label": "AST"
+},
+"summary": "3 TO, 30 MIN"
 }
 ]
 },
@@ -2097,6 +2097,7 @@
 "leaders": [
 {
 "displayValue": "18",
+"value": 18.0,
 "athlete": {
 "id": "5243430",
 "uid": "s:40~l:54~a:5243430",
@@ -2122,13 +2123,19 @@
 },
 "jersey": "8",
 "position": {
+"name": "Forward",
+"displayName": "Forward",
 "abbreviation": "F"
 },
+"team": {
+"$ref": "http://sports.core.api.espn.pvt/v2/sports/basketball/leagues/womens-college-basketball/seasons/2025/teams/2755?lang=en&region=us",
+"id": "2755"
+},
 "status": {
-"id": "1",
-"name": "Active",
-"type": "active",
-"abbreviation": "Active"
+"id": "2",
+"name": "Inactive",
+"type": "inactive",
+"abbreviation": "Inactive"
 }
 },
 "statistics": [
@@ -2159,7 +2166,12 @@
 "value": 5.0,
 "displayValue": "5"
 }
-]
+],
+"mainStat": {
+"value": "18",
+"label": "REB"
+},
+"summary": "13 DREB, 5 OREB"
 }
 ]
 }
@@ -2219,7 +2231,7 @@
 "id": "2753",
 "uid": "s:40~l:54~t:2753",
 "displayName": "Xavier (LA) Gold Rush",
-"abbreviation": "XAVL",
+"abbreviation": "XULA",
 "links": [
 {
 "href": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2753",
@@ -2238,6 +2250,7 @@
 "uid": "s:40~l:54~e:401728132",
 "season": {
 "year": 2025,
+"current": false,
 "type": 2
 },
 "timeValid": true,
@@ -2268,11 +2281,12 @@
 "winner": false,
 "team": {
 "id": "2753",
+"guid": "0ca78101-405c-70d0-5bf7-340f925110f7",
 "uid": "s:40~l:54~t:2753",
 "location": "Xavier (LA)",
 "name": "Gold Rush",
 "nickname": "Xavier (LA)",
-"abbreviation": "XAVL",
+"abbreviation": "XULA",
 "displayName": "Xavier (LA) Gold Rush",
 "color": "000000",
 "groups": {
@@ -2313,6 +2327,7 @@
 "winner": true,
 "team": {
 "id": "2755",
+"guid": "680ab87c-54c2-b3d5-885d-769b0629280e",
 "uid": "s:40~l:54~t:2755",
 "location": "Grambling",
 "name": "Lady Tigers",
@@ -2353,7 +2368,7 @@
 "full",
 "primary_logo_on_white_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/primary_logo_on_black_color.png",
@@ -2364,7 +2379,7 @@
 "full",
 "primary_logo_on_black_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/primary_logo_on_primary_color.png",
@@ -2375,7 +2390,7 @@
 "full",
 "primary_logo_on_primary_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/primary_logo_on_secondary_color.png",
@@ -2386,7 +2401,29 @@
 "full",
 "primary_logo_on_secondary_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
+},
+{
+"href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-23T17:27Z"
+},
+{
+"href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/secondary_logo_on_white_color.png",
@@ -2397,7 +2434,7 @@
 "full",
 "secondary_logo_on_white_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/secondary_logo_on_black_color.png",
@@ -2408,7 +2445,7 @@
 "full",
 "secondary_logo_on_black_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/secondary_logo_on_primary_color.png",
@@ -2419,7 +2456,7 @@
 "full",
 "secondary_logo_on_primary_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
 },
 {
 "href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/secondary_logo_on_secondary_color.png",
@@ -2430,7 +2467,29 @@
 "full",
 "secondary_logo_on_secondary_color"
 ],
-"lastUpdated": "2024-11-11T01:42Z"
+"lastUpdated": "2026-07-23T17:27Z"
+},
+{
+"href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-23T17:27Z"
+},
+{
+"href": "https://a.espncdn.com/guid/680ab87c-54c2-b3d5-885d-769b0629280e/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-23T17:27Z"
 }
 ],
 "groups": {
@@ -2561,6 +2620,7 @@
 "uid": "s:40~l:54",
 "name": "NCAA Women's Basketball",
 "abbreviation": "NCAAW",
+"shortName": "NCAAW",
 "midsizeName": "NCAAW Basketball",
 "slug": "womens-college-basketball",
 "isTournament": false,
@@ -2633,6 +2693,16 @@
 },
 {
 "rel": [
+"rankings",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=rankings",
+"text": "Rankings"
+},
+{
+"rel": [
 "scores",
 "desktop",
 "league"
@@ -2657,6 +2727,16 @@
 "league"
 ],
 "href": "https://www.espn.com/womens-college-basketball/stats",
+"text": "Stats"
+},
+{
+"rel": [
+"stats",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=stats",
 "text": "Stats"
 },
 {
@@ -2695,6 +2775,41 @@
 ],
 "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=odds",
 "text": "Odds"
+},
+{
+"rel": [
+"playoff-bracket",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/bracket",
+"text": "Bracket"
+},
+{
+"rel": [
+"playoff-bracket",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=bracket",
+"text": "Bracket"
+}
+],
+"logos": [
+{
+"href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+"rel": [
+"full",
+"default"
+]
+},
+{
+"href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+"rel": [
+"full",
+"dark"
+]
 }
 ]
 }
@@ -2707,16 +2822,16 @@
 "text": "Full Standings",
 "href": "https://www.espn.com/womens-college-basketball/standings"
 },
-"header": "2025 Standings",
+"header": "2026-27 Standings",
 "groups": [
 {
 "standings": {
 "entries": [
 {
-"team": "Southern",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2582/southern-jaguars",
-"id": "2582",
-"uid": "s:40~l:54~t:2582",
+"team": "Bethune-Cookman",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2065/bethune-cookman-wildcats",
+"id": "2065",
+"uid": "s:40~l:54~t:2065",
 "stats": [
 {
 "id": "0",
@@ -2726,8 +2841,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "21-15",
-"displayValue": "21-15"
+"summary": "7-6",
+"displayValue": "7-6"
 },
 {
 "name": "gamesBehind",
@@ -2747,392 +2862,8 @@
 "shortDisplayName": "CONF",
 "description": "Conference Record",
 "type": "vsconf",
-"summary": "15-3",
-"displayValue": "15-3"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2582.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
-"team": "Alabama A&M",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2010/alabama-am-bulldogs",
-"id": "2010",
-"uid": "s:40~l:54~t:2010",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "21-11",
-"displayValue": "21-11"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 1.0,
-"displayValue": "1"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "14-4",
-"displayValue": "14-4"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2010.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
-"team": "Texas Southern",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2640/texas-southern-tigers",
-"id": "2640",
-"uid": "s:40~l:54~t:2640",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "17-16",
-"displayValue": "17-16"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 1.0,
-"displayValue": "1"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "14-4",
-"displayValue": "14-4"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2023-12-13T21:29Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2640.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2023-12-13T21:30Z"
-}
-]
-},
-{
-"team": "Jackson State",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2296/jackson-state-lady-tigers",
-"id": "2296",
-"uid": "s:40~l:54~t:2296",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "16-15",
-"displayValue": "16-15"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 2.0,
-"displayValue": "2"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "13-5",
-"displayValue": "13-5"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2296.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
-"team": "Grambling",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2755/grambling-lady-tigers",
-"id": "2755",
-"uid": "s:40~l:54~t:2755",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "15-15",
-"displayValue": "15-15"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 3.0,
-"displayValue": "3"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "12-6",
-"displayValue": "12-6"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2755.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-}
-]
-},
-{
-"team": "Alcorn State",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2016/alcorn-state-lady-braves",
-"id": "2016",
-"uid": "s:40~l:54~t:2016",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "14-18",
-"displayValue": "14-18"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 5.0,
-"displayValue": "5"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "10-8",
-"displayValue": "10-8"
-}
-],
-"logo": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2024-08-21T18:58Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2016.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2024-08-21T18:58Z"
-}
-]
-},
-{
-"team": "Bethune-Cookman",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2065/bethune-cookman-wildcats",
-"id": "2065",
-"uid": "s:40~l:54~t:2065",
-"stats": [
-{
-"id": "0",
-"name": "overall",
-"abbreviation": "Season",
-"displayName": "Team Season Record",
-"shortDisplayName": "Season",
-"description": "Overall Record",
-"type": "total",
-"summary": "10-21",
-"displayValue": "10-21"
-},
-{
-"name": "gamesBehind",
-"displayName": "Games Back",
-"shortDisplayName": "GB",
-"description": "Games Back",
-"abbreviation": "GB",
-"type": "vsconf_gamesbehind",
-"value": 8.0,
-"displayValue": "8"
-},
-{
-"id": "9",
-"name": "vs. Conf.",
-"abbreviation": "VS CONF",
-"displayName": "CONF",
-"shortDisplayName": "CONF",
-"description": "Conference Record",
-"type": "vsconf",
-"summary": "7-11",
-"displayValue": "7-11"
+"summary": "0-0",
+"displayValue": "0-0"
 }
 ],
 "logo": [
@@ -3174,8 +2905,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "10-19",
-"displayValue": "10-19"
+"summary": "4-6",
+"displayValue": "4-6"
 },
 {
 "name": "gamesBehind",
@@ -3184,8 +2915,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "vsconf_gamesbehind",
-"value": 9.0,
-"displayValue": "9"
+"value": 0.0,
+"displayValue": "-"
 },
 {
 "id": "9",
@@ -3195,8 +2926,8 @@
 "shortDisplayName": "CONF",
 "description": "Conference Record",
 "type": "vsconf",
-"summary": "6-12",
-"displayValue": "6-12"
+"summary": "0-0",
+"displayValue": "0-0"
 }
 ],
 "logo": [
@@ -3209,7 +2940,7 @@
 "full",
 "default"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2025-12-06T01:35Z"
 },
 {
 "href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2504.png",
@@ -3220,15 +2951,15 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2025-12-06T01:37Z"
 }
 ]
 },
 {
-"team": "Florida A&M",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/50/florida-am-rattlers",
-"id": "50",
-"uid": "s:40~l:54~t:50",
+"team": "Alabama A&M",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2010/alabama-am-bulldogs",
+"id": "2010",
+"uid": "s:40~l:54~t:2010",
 "stats": [
 {
 "id": "0",
@@ -3238,8 +2969,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "9-21",
-"displayValue": "9-21"
+"summary": "4-7",
+"displayValue": "4-7"
 },
 {
 "name": "gamesBehind",
@@ -3248,8 +2979,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "vsconf_gamesbehind",
-"value": 9.0,
-"displayValue": "9"
+"value": 0.0,
+"displayValue": "-"
 },
 {
 "id": "9",
@@ -3259,13 +2990,13 @@
 "shortDisplayName": "CONF",
 "description": "Conference Record",
 "type": "vsconf",
-"summary": "6-12",
-"displayValue": "6-12"
+"summary": "0-0",
+"displayValue": "0-0"
 }
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3273,10 +3004,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2026-07-01T04:35Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/50.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2010.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3284,15 +3015,15 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2026-07-01T04:34Z"
 }
 ]
 },
 {
-"team": "Mississippi Valley State",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2400/mississippi-valley-state-devilettes",
-"id": "2400",
-"uid": "s:40~l:54~t:2400",
+"team": "Alcorn State",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2016/alcorn-state-lady-braves",
+"id": "2016",
+"uid": "s:40~l:54~t:2016",
 "stats": [
 {
 "id": "0",
@@ -3302,8 +3033,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "8-23",
-"displayValue": "8-23"
+"summary": "3-7",
+"displayValue": "3-7"
 },
 {
 "name": "gamesBehind",
@@ -3312,8 +3043,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "vsconf_gamesbehind",
-"value": 9.0,
-"displayValue": "9"
+"value": 0.0,
+"displayValue": "-"
 },
 {
 "id": "9",
@@ -3323,13 +3054,13 @@
 "shortDisplayName": "CONF",
 "description": "Conference Record",
 "type": "vsconf",
-"summary": "6-12",
-"displayValue": "6-12"
+"summary": "0-0",
+"displayValue": "0-0"
 }
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3337,10 +3068,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2024-08-21T18:58Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2400.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2016.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3348,7 +3079,71 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2018-06-05T12:08Z"
+"lastUpdated": "2024-08-21T18:58Z"
+}
+]
+},
+{
+"team": "Arkansas-Pine Bluff",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2029/arkansas-pine-bluff-golden-lions",
+"id": "2029",
+"uid": "s:40~l:54~t:2029",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "4-10",
+"displayValue": "4-10"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-11-28T21:26Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2029.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-11-28T21:31Z"
 }
 ]
 },
@@ -3366,8 +3161,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "6-24",
-"displayValue": "6-24"
+"summary": "3-8",
+"displayValue": "3-8"
 },
 {
 "name": "gamesBehind",
@@ -3376,8 +3171,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "vsconf_gamesbehind",
-"value": 11.0,
-"displayValue": "11"
+"value": 0.0,
+"displayValue": "-"
 },
 {
 "id": "9",
@@ -3387,8 +3182,8 @@
 "shortDisplayName": "CONF",
 "description": "Conference Record",
 "type": "vsconf",
-"summary": "4-14",
-"displayValue": "4-14"
+"summary": "0-0",
+"displayValue": "0-0"
 }
 ],
 "logo": [
@@ -3417,10 +3212,10 @@
 ]
 },
 {
-"team": "Arkansas-Pine Bluff",
-"link": "https://www.espn.com/womens-college-basketball/team/_/id/2029/arkansas-pine-bluff-golden-lions",
-"id": "2029",
-"uid": "s:40~l:54~t:2029",
+"team": "Florida A&M",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/50/florida-am-rattlers",
+"id": "50",
+"uid": "s:40~l:54~t:50",
 "stats": [
 {
 "id": "0",
@@ -3430,8 +3225,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "3-25",
-"displayValue": "3-25"
+"summary": "3-8",
+"displayValue": "3-8"
 },
 {
 "name": "gamesBehind",
@@ -3440,8 +3235,8 @@
 "description": "Games Back",
 "abbreviation": "GB",
 "type": "vsconf_gamesbehind",
-"value": 14.0,
-"displayValue": "14"
+"value": 0.0,
+"displayValue": "-"
 },
 {
 "id": "9",
@@ -3451,13 +3246,13 @@
 "shortDisplayName": "CONF",
 "description": "Conference Record",
 "type": "vsconf",
-"summary": "1-17",
-"displayValue": "1-17"
+"summary": "0-0",
+"displayValue": "0-0"
 }
 ],
 "logo": [
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2029.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3465,10 +3260,10 @@
 "full",
 "default"
 ],
-"lastUpdated": "2018-11-28T21:26Z"
+"lastUpdated": "2018-06-05T12:08Z"
 },
 {
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2029.png",
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/50.png",
 "width": 500,
 "height": 500,
 "alt": "",
@@ -3476,16 +3271,340 @@
 "full",
 "dark"
 ],
-"lastUpdated": "2018-11-28T21:31Z"
+"lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
+"team": "Grambling",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2755/grambling-lady-tigers",
+"id": "2755",
+"uid": "s:40~l:54~t:2755",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "3-11",
+"displayValue": "3-11"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2755.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
+"team": "Jackson State",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2296/jackson-state-lady-tigers",
+"id": "2296",
+"uid": "s:40~l:54~t:2296",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "2-8",
+"displayValue": "2-8"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2296.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
+"team": "Southern",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2582/southern-jaguars",
+"id": "2582",
+"uid": "s:40~l:54~t:2582",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "2-12",
+"displayValue": "2-12"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2582.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
+"team": "Mississippi Valley State",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2400/mississippi-valley-state-devilettes",
+"id": "2400",
+"uid": "s:40~l:54~t:2400",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "0-13",
+"displayValue": "0-13"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2400.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2400.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+}
+]
+},
+{
+"team": "Texas Southern",
+"link": "https://www.espn.com/womens-college-basketball/team/_/id/2640/texas-southern-tigers",
+"id": "2640",
+"uid": "s:40~l:54~t:2640",
+"stats": [
+{
+"id": "0",
+"name": "overall",
+"abbreviation": "Season",
+"displayName": "Team Season Record",
+"shortDisplayName": "Season",
+"description": "Overall Record",
+"type": "total",
+"summary": "0-13",
+"displayValue": "0-13"
+},
+{
+"name": "gamesBehind",
+"displayName": "Games Back",
+"shortDisplayName": "GB",
+"description": "Games Back",
+"abbreviation": "GB",
+"type": "vsconf_gamesbehind",
+"value": 0.0,
+"displayValue": "-"
+},
+{
+"id": "9",
+"name": "vs. Conf.",
+"abbreviation": "VS CONF",
+"displayName": "CONF",
+"shortDisplayName": "CONF",
+"description": "Conference Record",
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"logo": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2640.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2023-12-13T21:29Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2640.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2023-12-13T21:30Z"
 }
 ]
 }
 ]
 },
-"header": "2024-25 Southwestern Athletic Conference Standings",
-"href": "https://www.espn.com/womens-college-basketball/standings/_/group/26"
+"header": "2026-27 Southwestern Athletic Conference Standings",
+"href": "https://www.espn.com/womens-college-basketball/standings/_/group/26",
+"conferenceHeader": "NCAA Division I",
+"divisionHeader": "Southwestern Athletic Conference",
+"shortDivisionHeader": "SWAC"
 }
-]
+],
+"isSameConference": false
 },
 "teamInfo": {},
 "espnWP": {},

@@ -177,23 +177,23 @@
 "statistics": [
 {
 "name": "fieldGoalsMade-fieldGoalsAttempted",
-"displayValue": "35-67",
+"displayValue": "35-70",
 "label": "FG"
 },
 {
 "name": "fieldGoalPct",
-"displayValue": "52",
+"displayValue": "50",
 "abbreviation": "FG%",
 "label": "Field Goal %"
 },
 {
 "name": "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
-"displayValue": "6-27",
+"displayValue": "6-29",
 "label": "3PT"
 },
 {
 "name": "threePointFieldGoalPct",
-"displayValue": "22",
+"displayValue": "21",
 "abbreviation": "3P%",
 "label": "Three Point %"
 },
@@ -210,31 +210,31 @@
 },
 {
 "name": "totalRebounds",
-"displayValue": "40",
+"displayValue": "45",
 "abbreviation": "REB",
 "label": "Rebounds"
 },
 {
 "name": "offensiveRebounds",
-"displayValue": "13",
+"displayValue": "16",
 "abbreviation": "OR",
 "label": "Offensive Rebounds"
 },
 {
 "name": "defensiveRebounds",
-"displayValue": "27",
+"displayValue": "29",
 "abbreviation": "DR",
 "label": "Defensive Rebounds"
 },
 {
 "name": "assists",
-"displayValue": "21",
+"displayValue": "20",
 "abbreviation": "AST",
 "label": "Assists"
 },
 {
 "name": "steals",
-"displayValue": "16",
+"displayValue": "17",
 "abbreviation": "STL",
 "label": "Steals"
 },
@@ -246,7 +246,7 @@
 },
 {
 "name": "turnovers",
-"displayValue": "7",
+"displayValue": "12",
 "abbreviation": "TO",
 "label": "Turnovers"
 },
@@ -258,7 +258,7 @@
 },
 {
 "name": "totalTurnovers",
-"displayValue": "7",
+"displayValue": "12",
 "abbreviation": "ToTO",
 "label": "Total Turnovers"
 },
@@ -294,7 +294,7 @@
 },
 {
 "name": "fouls",
-"displayValue": "15",
+"displayValue": "16",
 "abbreviation": "PF",
 "label": "Fouls"
 },
@@ -1011,12 +1011,12 @@
 "8-8",
 "0-0",
 "0-1",
-"10",
-"0",
+"11",
+"1",
 "1",
 "0",
 "1",
-"3",
+"4",
 "7",
 "1"
 ]
@@ -1061,7 +1061,7 @@
 "4-11",
 "1-2",
 "2",
-"6",
+"5",
 "1",
 "4",
 "0",
@@ -1155,16 +1155,16 @@
 "stats": [
 "29",
 "11",
-"3-6",
-"1-4",
+"3-7",
+"1-5",
 "4-4",
-"4",
+"5",
 "7",
-"1",
+"2",
 "2",
 "1",
 "0",
-"4",
+"5",
 "1"
 ]
 },
@@ -1204,8 +1204,8 @@
 "stats": [
 "18",
 "9",
-"3-6",
-"0-1",
+"3-7",
+"0-2",
 "3-4",
 "7",
 "3",
@@ -1305,14 +1305,14 @@
 "1-1",
 "0-0",
 "1-4",
+"3",
+"0",
 "2",
 "0",
-"1",
-"0",
 "0",
 "1",
-"1",
-"0"
+"2",
+"1"
 ]
 },
 {
@@ -1356,7 +1356,7 @@
 "1-4",
 "3",
 "0",
-"0",
+"1",
 "0",
 "0",
 "2",
@@ -1403,12 +1403,12 @@
 "0-3",
 "0-3",
 "0-0",
-"0",
-"0",
-"2",
 "1",
 "0",
+"2",
+"2",
 "0",
+"1",
 "0",
 "0"
 ]
@@ -1449,15 +1449,15 @@
 "stats": [
 "20",
 "9",
-"4-9",
+"4-10",
 "0-2",
 "1-3",
-"1",
+"2",
+"0",
+"2",
 "1",
 "0",
 "1",
-"0",
-"0",
 "1",
 "4"
 ]
@@ -1501,17 +1501,17 @@
 "totals": [
 "",
 "88",
-"35-67",
-"6-27",
+"35-70",
+"6-29",
 "12-26",
-"40",
-"21",
-"7",
-"16",
+"45",
+"20",
+"12",
+"17",
 "5",
-"13",
-"27",
-"15"
+"16",
+"29",
+"16"
 ]
 }
 ],
@@ -1769,8 +1769,8 @@
 "shortDisplayName": "TO",
 "description": "The number of times a player loses possession to the other team.",
 "abbreviation": "TO",
-"value": 1.0,
-"displayValue": "1"
+"value": 2.0,
+"displayValue": "2"
 },
 {
 "name": "minutes",
@@ -1787,15 +1787,15 @@
 "shortDisplayName": "AST/TO",
 "description": "The average number of assists a player or team records per turnover",
 "abbreviation": "AST/TO",
-"value": 7.0,
-"displayValue": "7.0"
+"value": 3.5,
+"displayValue": "3.5"
 }
 ],
 "mainStat": {
 "value": "7",
 "label": "AST"
 },
-"summary": "1 TO, 29 MIN"
+"summary": "2 TO, 29 MIN"
 }
 ]
 },
@@ -1804,8 +1804,8 @@
 "displayName": "Rebounds",
 "leaders": [
 {
-"displayValue": "10",
-"value": 10.0,
+"displayValue": "11",
+"value": 11.0,
 "athlete": {
 "id": "5107561",
 "uid": "s:40~l:54~a:5107561",
@@ -1853,8 +1853,8 @@
 "shortDisplayName": "REB",
 "description": "The total number of rebounds (offensive and defensive).",
 "abbreviation": "REB",
-"value": 10.0,
-"displayValue": "10"
+"value": 11.0,
+"displayValue": "11"
 },
 {
 "name": "defensiveRebounds",
@@ -1871,15 +1871,15 @@
 "shortDisplayName": "OREB",
 "description": "The number of times when the offense obtains the possession of the ball after a missed shot.",
 "abbreviation": "OR",
-"value": 3.0,
-"displayValue": "3"
+"value": 4.0,
+"displayValue": "4"
 }
 ],
 "mainStat": {
-"value": "10",
+"value": "11",
 "label": "REB"
 },
-"summary": "7 DREB, 3 OREB"
+"summary": "7 DREB, 4 OREB"
 }
 ]
 }
@@ -23257,8 +23257,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "9-3",
-"displayValue": "9-3"
+"summary": "9-4",
+"displayValue": "9-4"
 },
 {
 "name": "gamesBehind",
@@ -23321,8 +23321,8 @@
 "shortDisplayName": "Season",
 "description": "Overall Record",
 "type": "total",
-"summary": "6-6",
-"displayValue": "6-6"
+"summary": "7-6",
+"displayValue": "7-6"
 },
 {
 "name": "gamesBehind",

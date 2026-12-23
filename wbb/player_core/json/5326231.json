@@ -7,11 +7,13 @@
 "alternateIds": {
 "sdr": "5326231"
 },
-"firstName": "Nyeria",
+"firstName": "Nyeira",
 "lastName": "Spady",
-"fullName": "Nyeria Spady",
-"displayName": "Nyeria Spady",
+"fullName": "Nyeira Spady",
+"displayName": "Nyeira Spady",
 "shortName": "N. Spady",
+"height": 70.0,
+"displayHeight": "5' 10\"",
 "links": [
 {
 "language": "en-US",
@@ -20,7 +22,7 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/stats/_/id/5326231/nyeria-spady",
+"href": "https://www.espn.com/womens-college-basketball/player/stats/_/id/5326231/nyeira-spady",
 "text": "Stats",
 "shortText": "Stats",
 "isExternal": false,
@@ -47,7 +49,7 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/gamelog/_/id/5326231/nyeria-spady",
+"href": "https://www.espn.com/womens-college-basketball/player/gamelog/_/id/5326231/nyeira-spady",
 "text": "Game Log",
 "shortText": "Game Log",
 "isExternal": false,
@@ -74,7 +76,7 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/news/_/id/5326231/nyeria-spady",
+"href": "https://www.espn.com/womens-college-basketball/player/news/_/id/5326231/nyeira-spady",
 "text": "News",
 "shortText": "News",
 "isExternal": false,
@@ -101,7 +103,7 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/bio/_/id/5326231/nyeria-spady",
+"href": "https://www.espn.com/womens-college-basketball/player/bio/_/id/5326231/nyeira-spady",
 "text": "Bio",
 "shortText": "Bio",
 "isExternal": false,
@@ -128,7 +130,7 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5326231/nyeria-spady",
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5326231/nyeira-spady",
 "text": "Overview",
 "shortText": "Overview",
 "isExternal": false,
@@ -149,15 +151,30 @@
 "isPremium": false
 }
 ],
-"birthPlace": {},
-"slug": "nyeria-spady",
+"birthPlace": {
+"city": "New Rochelle",
+"state": "NY",
+"country": "USA"
+},
+"birthCountry": {
+"alternateId": "1",
+"abbreviation": "USA"
+},
+"slug": "nyeira-spady",
 "jersey": "12",
+"flag": {
+"href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+"alt": "USA",
+"rel": [
+"country-flag"
+]
+},
 "position": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/positions/3?lang=en&region=us",
-"id": "3",
-"name": "Guard",
-"displayName": "Guard",
-"abbreviation": "G",
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/positions/2?lang=en&region=us",
+"id": "2",
+"name": "Forward",
+"displayName": "Forward",
+"abbreviation": "F",
 "leaf": false
 },
 "linked": true,
@@ -166,6 +183,11 @@
 },
 "statistics": {
 "$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/athletes/5326231/statistics?lang=en&region=us"
+},
+"experience": {
+"years": 4,
+"displayValue": "Senior",
+"abbreviation": "SR"
 },
 "active": true,
 "status": {

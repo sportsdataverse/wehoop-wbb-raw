@@ -93,6 +93,12 @@ by then. It is not in the crontab yet.
   which refuses them and never truncates an existing good capture. A 2026-08-03
   sweep of all four ESPN raw archives with that predicate found 0 poisoned
   captures here and 52 across the three repos that lacked the guard.
+- **A failed fetch fails its step.** The per-key workers in steps 03, 04 and 06 to 10 return `ok`, `skip`,
+  `no_data` (HTTP 404, an answer), `refused` (an error body `write_payload` would not save) or
+  `err <cause>`. Collect those strings and end `main()` with `return finish_step(step, outcomes)`,
+  called through `sys.exit(main())`: it runs after the last season, so everything fetched is saved
+  and committed, and one `err` or `refused` makes the step exit 1. Dropping `fut.result()` made a
+  403 on every request look like a quiet day.
 - Dependencies are `pyproject.toml` + `uv.lock` only. When adding an import,
   add the dependency in the same change — an import audit of `python/*.py` is
   what caught `pyreadr`/`pandas`/`numpy` going missing.

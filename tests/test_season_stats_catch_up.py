@@ -92,7 +92,7 @@ def test_unreadable_box_scores_stop_the_run(scraper, monkeypatch):
 def test_the_flag_reaches_the_catch_up(scraper, monkeypatch):
     """`--behind` runs the catch-up and never the full refetch."""
     seen = []
-    monkeypatch.setattr(scraper, "catch_up_season", lambda season, cores: seen.append(season))
+    monkeypatch.setattr(scraper, "catch_up_season", lambda season, cores: seen.append(season) or [])
     monkeypatch.setattr(scraper, "scrape_season", lambda *a: pytest.fail("full refetch ran"))
     monkeypatch.setattr(sys, "argv", ["scrape", "-s", "2027", "--behind"])
     scraper.main(scraper.parse_args())

@@ -27,18 +27,21 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import gc
-import json
 import logging
+import sys
 import time
 from pathlib import Path
 from typing import Any
 
 import pandas as pd
 import sportsdataverse as sdv
+from scrape_common.outcomes import finish_step
 
 # Bypass the broken espn_wbb_game_rosters helper (see module docstring);
 # call ESPN's summary endpoint via the SDK's HTTP helper instead.
 from sportsdataverse.dl_utils import download
+from sportsdataverse.errors import NoDataError
+from sportsdataverse.scrape.espn.persist import write_payload
 from tqdm import tqdm
 
 logging.basicConfig(
@@ -87,7 +90,8 @@ def download_game_rosters_batch(
     output_dir: Path,
     rerun_existing: bool,
     cores: int,
-) -> None:
+) -> list[str]:
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(game_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -101,7 +105,8 @@ def download_game_rosters_batch(
             total=len(futs),
             desc=f"WBB game rosters {season}",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
 def download_game_rosters(
@@ -113,9 +118,12 @@ def download_game_rosters(
     try:
         url = SUMMARY_URL.format(game_id=int(game_id))
         raw: dict[str, Any] = download(url, num_retries=MAX_RETRIES).json()
-        with open(out_path, "w", encoding="utf-8") as f:
-            json.dump(raw, f, indent=0, sort_keys=False)
+        if not write_payload(out_path, raw, indent=0):
+            logger.warning(f"refused error/empty payload: {out_path}")
+            return f"refused {game_id}"
         return f"ok {game_id}"
+    except NoDataError:
+        return f"no_data {game_id}"
     except Exception as e:
         # Per-game tolerance: 404s, schema drift, transient ESPN failures
         # must NOT abort the season's run.
@@ -125,25 +133,26 @@ def download_game_rosters(
 
 def scrape_season(
     season: int, cores: int, rerun_existing: bool, base_output_dir: str
-) -> None:
+) -> list[str]:
     output_dir = Path(base_output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     game_ids = fetch_game_ids_for_season(season)
     logger.info(f"season={season} games={len(game_ids)}")
     if not game_ids:
         logger.info(f"No game ids for {season}; skipping")
-        return
+        return []
     t0 = time.time()
-    download_game_rosters_batch(
+    outcomes = download_game_rosters_batch(
         season, game_ids, output_dir, rerun_existing, cores
     )
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(game_ids)} game rosters for {season}."
     )
+    return outcomes
 
 
-def main() -> None:
+def main() -> int:
     if args.start_year < 2002:
         start_year = 2002
     else:
@@ -153,10 +162,12 @@ def main() -> None:
     base_output_dir = args.output_dir or PATH_TO_OUTPUT
     rerun_existing = args.rerun_existing or args.force
 
+    outcomes: list[str] = []
     for season in range(start_year, end_year + 1):
-        scrape_season(season, cores, rerun_existing, base_output_dir)
+        outcomes += scrape_season(season, cores, rerun_existing, base_output_dir)
 
     gc.collect()
+    return finish_step("game rosters", outcomes)
 
 
 if __name__ == "__main__":
@@ -211,4 +222,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

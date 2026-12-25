@@ -21,11 +21,15 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import gc
-import json
 import logging
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+from scrape_common.outcomes import finish_step
+from sportsdataverse.errors import NoDataError
+from sportsdataverse.scrape.espn.persist import write_payload
 
 # The new module is not yet re-exported from ``sportsdataverse.wbb``, so we
 # import the function directly from its module to avoid relying on the
@@ -54,9 +58,12 @@ def download_standings(
         return f"skip {season}"
     try:
         raw: dict[str, Any] = espn_wbb_standings(season=int(season), raw=True, num_retries=MAX_RETRIES)
-        with open(out_path, "w", encoding="utf-8") as f:
-            json.dump(raw, f, indent=0, sort_keys=False)
+        if not write_payload(out_path, raw, indent=0):
+            logger.warning(f"refused error/empty payload: {out_path}")
+            return f"refused {season}"
         return f"ok {season}"
+    except NoDataError:
+        return f"no_data {season}"
     except Exception as e:
         logger.warning(f"season={season} failed: {e!r}")
         return f"err {season}: {e}"
@@ -67,7 +74,8 @@ def download_standings_batch(
     output_dir: Path,
     rerun_existing: bool,
     cores: int,
-) -> None:
+) -> list[str]:
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(seasons)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -81,10 +89,11 @@ def download_standings_batch(
             total=len(futs),
             desc="WBB standings",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
-def main() -> None:
+def main() -> int:
     if args.start_year < 2002:
         start_year = 2002
     else:
@@ -98,15 +107,16 @@ def main() -> None:
     seasons = list(range(start_year, end_year + 1))
     logger.info(f"seasons={seasons}")
     if not seasons:
-        return
+        return 0
     t0 = time.time()
-    download_standings_batch(seasons, base_output_dir, rerun_existing, cores)
+    outcomes = download_standings_batch(seasons, base_output_dir, rerun_existing, cores)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(seasons)} standings payloads."
     )
 
     gc.collect()
+    return finish_step("standings", outcomes)
 
 
 if __name__ == "__main__":
@@ -161,4 +171,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

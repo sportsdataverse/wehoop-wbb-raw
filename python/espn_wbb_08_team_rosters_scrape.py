@@ -16,13 +16,16 @@ Requirements:
 import argparse
 import concurrent.futures
 import gc
-import json
 import logging
+import sys
 import time
 from pathlib import Path
 
 import pandas as pd
 import sportsdataverse as sdv
+from scrape_common.outcomes import finish_step
+from sportsdataverse.errors import NoDataError
+from sportsdataverse.scrape.espn.persist import write_payload
 
 # The new module is not yet re-exported from ``sportsdataverse.wbb``, so we
 # import the function directly from its module to avoid relying on the
@@ -65,6 +68,7 @@ def fetch_team_ids_for_season(season):
 
 
 def download_team_rosters(season, team_ids, output_dir, rerun_existing):
+    outcomes: list[str] = []
     threads = min(MAX_THREADS, max(1, len(team_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -78,7 +82,8 @@ def download_team_rosters(season, team_ids, output_dir, rerun_existing):
             total=len(futs),
             desc=f"WBB rosters {season}",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
 def download_team_roster(season, team_id, output_dir, rerun_existing):
@@ -87,9 +92,12 @@ def download_team_roster(season, team_id, output_dir, rerun_existing):
         return f"skip {team_id}"
     try:
         raw = espn_wbb_team_roster(team_id=int(team_id), season=int(season), raw=True, num_retries=MAX_RETRIES)
-        with open(out_path, "w", encoding="utf-8") as f:
-            json.dump(raw, f, indent=0, sort_keys=False)
+        if not write_payload(out_path, raw, indent=0):
+            logger.warning(f"refused error/empty payload: {out_path}")
+            return f"refused {team_id}"
         return f"ok {team_id}"
+    except NoDataError:
+        return f"no_data {team_id}"
     except Exception as e:
         logger.warning(
             f"season={season} team_id={team_id} failed: {e!r}"
@@ -104,13 +112,14 @@ def scrape_season(season, cores, rerun_existing):
     logger.info(f"season={season} teams={len(team_ids)}")
     if not team_ids:
         logger.info(f"No team ids for {season}; skipping")
-        return
+        return []
     t0 = time.time()
-    download_team_rosters(season, team_ids, output_dir, rerun_existing)
+    outcomes = download_team_rosters(season, team_ids, output_dir, rerun_existing)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(team_ids)} team rosters for {season}."
     )
+    return outcomes
 
 
 def main():
@@ -121,10 +130,12 @@ def main():
     end_year = args.end_year if args.end_year is not None else start_year
     cores = args.cores if args.cores is not None else MAX_THREADS
 
+    outcomes: list[str] = []
     for season in range(start_year, end_year + 1):
-        scrape_season(season, cores, args.rerun_existing)
+        outcomes += scrape_season(season, cores, args.rerun_existing)
 
     gc.collect()
+    return finish_step("team rosters", outcomes)
 
 
 if __name__ == "__main__":
@@ -160,4 +171,4 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
 
-    main()
+    sys.exit(main())

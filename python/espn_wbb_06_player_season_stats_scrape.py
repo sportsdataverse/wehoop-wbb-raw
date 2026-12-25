@@ -29,10 +29,13 @@ import gc
 import io
 import json
 import logging
+import sys
 import time
 from pathlib import Path
 
+from scrape_common.outcomes import finish_step
 from sportsdataverse.dl_utils import download
+from sportsdataverse.errors import NoDataError
 from sportsdataverse.scrape.espn.persist import write_payload
 
 # Imported direct from the module path because the new helpers are not yet
@@ -63,7 +66,7 @@ PLAYER_BOX_RELEASE = (
 DEFAULT_THREADS = 4
 
 
-def fetch_athlete_ids_for_season(season):
+def fetch_athlete_ids_for_season(season, outcomes):
     """Read the espn_womens_college_basketball_player_boxscores release
     parquet for ``season`` and return the unique integer athlete ids that
     appeared that year. Never raises -- any failure (network, missing
@@ -84,8 +87,12 @@ def fetch_athlete_ids_for_season(season):
             }
         )
         return ids
+    except NoDataError:
+        logger.info(f"no player_box release for {season} yet")
+        return []
     except Exception as e:  # noqa: BLE001
         logger.warning(f"could not list player_box athletes for {season}: {e!r}")
+        outcomes.append(f"err player_box_{season}: {e}")
         return []
 
 
@@ -147,15 +154,18 @@ def catch_up_season(season, cores):
     output_dir.mkdir(parents=True, exist_ok=True)
     box_games = fetch_box_games_played(season)
     before = athletes_behind(box_games, output_dir, season)
+    outcomes: list[str] = []
     if before:
-        download_player_stats_batch(season, before, output_dir, True, cores)
+        outcomes = download_player_stats_batch(season, before, output_dir, True, cores)
     after = athletes_behind({aid: box_games[aid] for aid in before}, output_dir, season)
     summary = f"season={season} athletes={len(box_games)} behind={len(before)} still_behind={len(after)}"
     logger.info(summary)
     print(f"Season stats catch-up: {summary}")
+    return outcomes
 
 
 def download_player_stats_batch(season, athlete_ids, output_dir, rerun_existing, cores):
+    outcomes: list[str] = []
     threads = min(cores, max(1, len(athlete_ids)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=threads) as executor:
         futs = {
@@ -167,7 +177,8 @@ def download_player_stats_batch(season, athlete_ids, output_dir, rerun_existing,
             total=len(futs),
             desc=f"WBB player stats {season}",
         ):
-            fut.result()
+            outcomes.append(fut.result())
+    return outcomes
 
 
 def download_player_stats(season, athlete_id, output_dir, rerun_existing):
@@ -188,6 +199,8 @@ def download_player_stats(season, athlete_id, output_dir, rerun_existing):
             logger.warning(f"season={season} athlete_id={athlete_id} refused: provider error body")
             return f"err {athlete_id}: provider error body"
         return f"ok {athlete_id}"
+    except NoDataError:
+        return f"no_data {athlete_id}"
     except Exception as e:
         logger.warning(f"season={season} athlete_id={athlete_id} failed: {e!r}")
         return f"err {athlete_id}: {e}"
@@ -196,17 +209,19 @@ def download_player_stats(season, athlete_id, output_dir, rerun_existing):
 def scrape_season(season, cores, rerun_existing):
     output_dir = Path(f"{PATH_TO_OUTPUT}/{season}")
     output_dir.mkdir(parents=True, exist_ok=True)
-    athlete_ids = fetch_athlete_ids_for_season(season)
+    outcomes: list[str] = []
+    athlete_ids = fetch_athlete_ids_for_season(season, outcomes)
     logger.info(f"season={season} athletes={len(athlete_ids)}")
     if not athlete_ids:
         logger.info(f"No athlete ids for {season}; skipping")
-        return
+        return outcomes
     t0 = time.time()
-    download_player_stats_batch(season, athlete_ids, output_dir, rerun_existing, cores)
+    outcomes += download_player_stats_batch(season, athlete_ids, output_dir, rerun_existing, cores)
     t1 = time.time()
     logger.info(
         f"{(t1 - t0) / 60:.2f} minutes to download {len(athlete_ids)} player-stat payloads for {season}."
     )
+    return outcomes
 
 
 def main(args):
@@ -217,13 +232,15 @@ def main(args):
     end_year = args.end_year if args.end_year is not None else start_year
     cores = args.cores if args.cores is not None else DEFAULT_THREADS
 
+    outcomes: list[str] = []
     for season in range(start_year, end_year + 1):
         if args.behind:
-            catch_up_season(season, cores)
+            outcomes += catch_up_season(season, cores)
         else:
-            scrape_season(season, cores, args.rerun_existing)
+            outcomes += scrape_season(season, cores, args.rerun_existing)
 
     gc.collect()
+    return finish_step("player stats", outcomes)
 
 
 def parse_args():
@@ -266,4 +283,4 @@ def parse_args():
 
 
 if __name__ == "__main__":
-    main(parse_args())
+    sys.exit(main(parse_args()))

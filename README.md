@@ -146,7 +146,7 @@ Other game ids are in `wbb/wbb_schedule_master.parquet`.
 
 - **Reprocess or recreate:** `-r true`, the default, asks ESPN for every file again. `-r false` fetches only what is missing, so use it to resume a run that stopped.
 - **One dataset at a time:** each numbered script in `python/` takes the same `-s`, `-e` and `-r` options and doesn't commit.
-- **A push that changes `wbb/` starts the data build** through `wehoop_wbb_data_trigger.yaml`.
+- **A push to `main` that changes `wbb/` starts the data build** through `wehoop_wbb_data_trigger.yaml`.
 
 ### **Run order**
 
@@ -293,7 +293,7 @@ Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `s
   ```
 
 - **Secrets (names only):** `SDV_GH_TOKEN` lets the trigger workflow start the build in [`wehoop-wbb-data`](https://github.com/sportsdataverse/wehoop-wbb-data).
-- Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+- Contributions are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) has the commit and pull request rules; run the checks above instead of its R package steps.
 
 ## **The SportsDataverse**
 

@@ -1,6 +1,23 @@
-# wehoop-wbb-raw
+# **wehoop-wbb-raw** <a href='https://wehoop.sportsdataverse.org/'><img alt="wehoop hex logo" src='https://raw.githubusercontent.com/sportsdataverse/wehoop/main/logo.png' align="right" width="20%" min-width="100px"/></a>
 
-## wehoop ESPN WBB workflow diagram
+**Raw ESPN women's college basketball data: one JSON file per game plus schedules, rosters, standings and season statistics, saved daily in season and built into tables by `wehoop-wbb-data`.**
+
+<!-- badges: start -->
+
+[![tests](https://img.shields.io/github/actions/workflow/status/sportsdataverse/wehoop-wbb-raw/tests.yml?branch=main&label=tests&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/tests.yml?query=branch%3Amain)
+[![orphan scripts](https://img.shields.io/github/actions/workflow/status/sportsdataverse/wehoop-wbb-raw/orphan_scripts.yml?branch=main&label=orphan%20scripts&logo=github&style=for-the-badge)](https://github.com/sportsdataverse/wehoop-wbb-raw/actions/workflows/orphan_scripts.yml?query=branch%3Amain)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg?style=for-the-badge)](https://github.com/sportsdataverse/wehoop-wbb-raw/blob/main/LICENSE)
+[![Contributors](https://img.shields.io/github/contributors/sportsdataverse/wehoop-wbb-raw?style=for-the-badge)](https://github.com/sportsdataverse/wehoop-wbb-raw/graphs/contributors)
+[![GitHub stars](https://img.shields.io/github/stars/sportsdataverse/wehoop-wbb-raw?logo=github&style=for-the-badge)](https://github.com/sportsdataverse/wehoop-wbb-raw)
+[![X Follow](https://img.shields.io/twitter/follow/SportsDataverse?color=blue&label=%40SportsDataverse&logo=x&style=for-the-badge)](https://x.com/SportsDataverse)
+
+<!-- badges: end -->
+
+## **wehoop ESPN WBB workflow diagram**
+
+This repository scrapes ESPN and stores what it returns, one JSON file per game.
+[`wehoop-wbb-data`](https://github.com/sportsdataverse/wehoop-wbb-data) compiles those files into one table per season and publishes them as
+GitHub releases on [`sportsdataverse-data`](https://github.com/sportsdataverse/sportsdataverse-data/releases).
 
 ```mermaid
   graph LR;
@@ -83,23 +100,55 @@ daily drivers (the `00` role); stage numbers are intended build order, not run o
 On the raw side `05` (draft) is WNBA-only and intentionally vacant;
 `espn_wbb_00_all_scrape.py` sweeps every stage in one call.
 
-[wehoop-wbb-raw repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wbb-raw)
+## **What it produces**
 
-[wehoop-wbb-data repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wbb-data)
+The files are committed here. This repository publishes no releases. A season is the year it ends in: 2027 is 2026-27.
+Schedules start in 2000-01; the other files start when ESPN's own coverage does.
 
-[wehoop-wnba-raw repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wnba-raw)
+| Folder or file | What it holds |
+|---|---|
+| `wbb/wbb_schedule_master.parquet` | Every game of every season, in one table |
+| `wbb/schedules/` | One schedule per season, as `parquet` and `rds` |
+| `wbb/json/raw/` | Each game as ESPN returned it, one file per game id |
+| `wbb/json/final/` | Each game after cleaning: play-by-play, box scores and game details. The build reads these |
+| `wbb/game_rosters/` | Who was on each roster, by game |
+| `wbb/team_rosters/` | Team rosters, by season |
+| `wbb/player_core/` | One file per player: name, position, size, birth date |
+| `wbb/player_season_stats/` | Season statistics by player |
+| `wbb/team_stats/` | Season statistics by team |
+| `wbb/standings/` | Standings, by season |
+| `wbb/officials/` | The officials who worked each game |
 
-[wehoop-wnba-data repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wnba-data)
+## **Usage**
 
-[wehoop-wnba-stats-raw repository (source: WNBA Stats)](https://github.com/sportsdataverse/wehoop-wnba-stats-raw)
+### **Use the data**
 
-[wehoop-wnba-stats-data repository (source: WNBA Stats)](https://github.com/sportsdataverse/wehoop-wnba-stats-data)
+Most people want the finished tables, not these files. [`wehoop`](https://wehoop.sportsdataverse.org/) loads them in R, and
+[`sportsdataverse`](https://py.sportsdataverse.org/) loads them in Python. To read one stored game yourself:
 
-[ncaa-wbb-hoops-raw repository (source: stats.ncaa.org)](https://github.com/sportsdataverse/ncaa-wbb-hoops-raw)
+```python
+import requests
 
-[ncaa-wbb-hoops-data repository (source: stats.ncaa.org)](https://github.com/sportsdataverse/ncaa-wbb-hoops-data)
+base = "https://raw.githubusercontent.com/sportsdataverse/wehoop-wbb-raw/main"
+game = requests.get(f"{base}/wbb/json/final/401940406.json").json()
+```
 
-## Pipeline
+Other game ids are in `wbb/wbb_schedule_master.parquet`.
+
+### **Run the scrapers**
+
+| Command | What it does |
+|---|---|
+| `bash scripts/daily_wbb_scraper.sh` | Scrapes every dataset for the current season, commits and **pushes** |
+| `bash scripts/daily_wbb_scraper.sh -s 2027 -e 2027 -r false` | The same for a range of seasons, skipping files already saved |
+| `bash scripts/daily_wbb_scraper.sh --print-season` | Prints the seasons it would scrape, and stops |
+| `bash scripts/daily_wbb_scraper.sh --catch-up` | Fetches season statistics again for players ESPN hadn't updated at the morning run |
+
+- **Reprocess or recreate:** `-r true`, the default, asks ESPN for every file again. `-r false` fetches only what is missing, so use it to resume a run that stopped.
+- **One dataset at a time:** each numbered script in `python/` takes the same `-s`, `-e` and `-r` options and doesn't commit.
+- **A push that changes `wbb/` starts the data build** through `wehoop_wbb_data_trigger.yaml`.
+
+### **Run order**
 
 Script numbers are the **ecosystem-wide dataset identity**, not a strict
 execution sequence: `NN` means the same dataset in every ESPN `-raw` repo
@@ -113,8 +162,8 @@ Execution order lives in `python/espn_wbb_00_all_scrape.py` and
 the middle stages are independent, so the driver does not run strictly
 ascending (the nba/mbb/wnba drivers don't either).
 
-Numbers are **per-repo-family**: `wehoop-wbb-data`'s `espn_wbb_NN_*_creation.R`
-stages have their own build-order numbering and do NOT correspond to these.
+Numbers are **per-repo-family**: the `espn_wbb_NN_*_creation.py`
+stages in `wehoop-wbb-data` have their own build-order numbering and do NOT correspond to these.
 
 This repo publishes **no release tags**; it is the archive.
 Release tags are published by
@@ -132,35 +181,7 @@ Release tags are published by
 | 08 | `python/espn_wbb_04_game_rosters_scrape.py` | `wbb/game_rosters/json/` | `game_rosters` |
 | 09 | `python/espn_wbb_10_officials_scrape.py` | `wbb/officials/json/` | `officials` |
 
-Run everything for a season:
-
-```sh
-bash scripts/daily_wbb_scraper.sh -s 2026 -e 2026
-```
-
-`-r` defaults to **false**: payloads already on disk are skipped, because the
-raw tree is the scrape checkpoint.
-
-## Women's Basketball Data Releases
-
-[ESPN Women's College Basketball Schedules](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_womens_college_basketball_schedules)
-
-[ESPN Women's College Basketball PBP](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_womens_college_basketball_pbp)
-
-[ESPN Women's College Basketball Team Boxscores](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_womens_college_basketball_team_boxscores)
-
-[ESPN Women's College Basketball Player Boxscores](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_womens_college_basketball_player_boxscores)
-
-[ESPN WNBA Schedules](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_wnba_schedules)
-
-[ESPN WNBA PBP](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_wnba_pbp)
-
-[ESPN WNBA Team Boxscores](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_wnba_team_boxscores)
-
-[ESPN WNBA Player Boxscores](https://github.com/sportsdataverse/sportsdataverse-data/releases/tag/espn_wnba_player_boxscores)
-
-
-## Repository layout
+## **Repository layout**
 
 <!-- BEGIN GENERATED: layout -->
 
@@ -206,7 +227,7 @@ wehoop-wbb-raw/
 
 <!-- END GENERATED: layout -->
 
-## Reports & explainers
+## **Reports & explainers**
 
 <!-- BEGIN GENERATED: reports -->
 
@@ -216,7 +237,7 @@ wehoop-wbb-raw/
 
 <!-- END GENERATED: reports -->
 
-## Automation & status
+## **Automation & status**
 
 <!-- BEGIN GENERATED: status -->
 
@@ -228,14 +249,24 @@ wehoop-wbb-raw/
 
 <!-- END GENERATED: status -->
 
-## Consumers
+## **Consumers**
 
 The packages that read what this repo produces:
 
-- **R:** [wehoop](https://wehoop.sportsdataverse.org) — docs at <https://wehoop.sportsdataverse.org>
-- **Python:** [`sportsdataverse.wbb`](https://github.com/sportsdataverse/sportsdataverse-py) — docs at <https://py.sportsdataverse.org>
+- **R:** [wehoop](https://wehoop.sportsdataverse.org): docs at <https://wehoop.sportsdataverse.org>
+- **Python:** [`sportsdataverse.wbb`](https://github.com/sportsdataverse/sportsdataverse-py): docs at <https://py.sportsdataverse.org>
 
-## Stage inventory
+Related repositories:
+
+- [wehoop-wbb-data repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wbb-data)
+- [wehoop-wnba-raw repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wnba-raw)
+- [wehoop-wnba-data repository (source: ESPN)](https://github.com/sportsdataverse/wehoop-wnba-data)
+- [wehoop-wnba-stats-raw repository (source: WNBA Stats)](https://github.com/sportsdataverse/wehoop-wnba-stats-raw)
+- [wehoop-wnba-stats-data repository (source: WNBA Stats)](https://github.com/sportsdataverse/wehoop-wnba-stats-data)
+- [ncaa-wbb-hoops-raw repository (source: stats.ncaa.org)](https://github.com/sportsdataverse/ncaa-wbb-hoops-raw)
+- [ncaa-wbb-hoops-data repository (source: stats.ncaa.org)](https://github.com/sportsdataverse/ncaa-wbb-hoops-data)
+
+## **Stage inventory**
 
 Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `scripts/*.sh` drivers by number or name):
 
@@ -251,7 +282,77 @@ Every numbered pipeline stage in `python/` (auto-listed; run subsets with the `s
 - `python/espn_wbb_10_officials_scrape.py`
 - `python/espn_wbb_99_schedule_master_creation.py`
 
-## License
+## **Maintainer setup**
+
+- **Python 3 with [uv](https://docs.astral.sh/uv/).** These are the checks `tests.yml` runs:
+
+  ```sh
+  uv sync --frozen --dev
+  uv run pytest -q -m "not archive"
+  uv run ruff check python tests
+  ```
+
+- **Secrets (names only):** `SDV_GH_TOKEN` lets the trigger workflow start the build in [`wehoop-wbb-data`](https://github.com/sportsdataverse/wehoop-wbb-data).
+- Contributions are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## **The SportsDataverse**
+
+`wehoop-wbb-raw` is part of the [SportsDataverse](https://sportsdataverse.org/), a set of
+open-source packages for sports data. It stores the raw ESPN data behind the women's college basketball tables that `wehoop` and the Python package load.
+
+| Package | Sport / Scope |
+|---|---|
+| [**cfbfastR**](https://cfbfastR.sportsdataverse.org/) | College football |
+| [**hoopR**](https://hoopR.sportsdataverse.org/) | Men's basketball (NBA and NCAA) |
+| [**wehoop**](https://wehoop.sportsdataverse.org/) | Women's basketball (WNBA and NCAA) |
+| [**fastRhockey**](https://fastRhockey.sportsdataverse.org/) | Hockey (NHL and PWHL) |
+| [**baseballr**](https://billpetti.github.io/baseballr/) | Baseball (MLB, MiLB, NCAA) |
+| [**softballR**](https://github.com/sportsdataverse/softballR) | College softball |
+| [**oddsapiR**](https://oddsapiR.sportsdataverse.org/) | Sports betting odds |
+| [**recruitR**](https://recruitR.sportsdataverse.org/) | College football recruiting |
+| [**usfootballR**](https://usfootballR.sportsdataverse.org/) | US soccer |
+| [**cfbseedR**](https://cfbseedR.sportsdataverse.org/) · [**cfb4th**](https://cfb4th.sportsdataverse.org/) | CFB playoff simulation · fourth-down decisions |
+| [**cfbplotR**](https://cfbplotR.sportsdataverse.org/) · [**sdvplotR**](https://sdvplotR.sportsdataverse.org/) · [**sportyR**](https://sportyR.sportsdataverse.org/) | Logos, colors, tables · playing surfaces |
+| [**sportsdataverse-R**](https://r.sportsdataverse.org/) | Umbrella R metapackage |
+| [**sportsdataverse-py**](https://py.sportsdataverse.org/) · [**sportsdataverse.js**](https://js.sportsdataverse.org/) | Python and Node.js |
+
+See the full ecosystem at [sportsdataverse.org](https://sportsdataverse.org/).
+
+## **Follow [wehoop](https://x.com/wehoop) and the [SportsDataverse](https://x.com/SportsDataverse) on X and star this repo**
+
+[![X Follow](https://img.shields.io/twitter/follow/wehoop?color=blue&label=%40wehoop&logo=x&style=for-the-badge)](https://x.com/wehoop)
+[![X Follow](https://img.shields.io/twitter/follow/SportsDataverse?color=blue&label=%40SportsDataverse&logo=x&style=for-the-badge)](https://x.com/SportsDataverse)
+
+[![GitHub stars](https://img.shields.io/github/stars/sportsdataverse/wehoop-wbb-raw.svg?color=eee&logo=github&style=for-the-badge&label=Star%20wehoop--wbb--raw&maxAge=2592000)](https://github.com/sportsdataverse/wehoop-wbb-raw)
+
+## **Our Authors**
+
+- [Saiem Gilani](https://x.com/saiemgilani)
+  <a href="https://x.com/saiemgilani" target="blank"><img src="https://img.shields.io/twitter/follow/saiemgilani?color=blue&label=%40saiemgilani&logo=x&style=for-the-badge" alt="@saiemgilani" /></a>
+  <a href="https://github.com/saiemgilani" target="blank"><img src="https://img.shields.io/github/followers/saiemgilani?color=eee&logo=Github&style=for-the-badge" alt="@saiemgilani" /></a>
+
+- [Geoffery Hutchinson](https://x.com/hutchngo)
+  <a href="https://x.com/hutchngo" target="blank"><img src="https://img.shields.io/twitter/follow/hutchngo?color=blue&label=%40hutchngo&logo=x&style=for-the-badge" alt="@hutchngo" /></a>
+  <a href="https://github.com/hutchngo" target="blank"><img src="https://img.shields.io/github/followers/hutchngo?color=eee&logo=Github&style=for-the-badge" alt="@hutchngo" /></a>
+
+## **Code of Conduct**
+
+This project has a [Code of Conduct](CODE_OF_CONDUCT.md). By contributing, you agree to follow it.
+
+## **Citations**
+
+To cite this data in publications, please use:
+
+```bibtex
+@misc{wehoop_wbb_raw,
+  author = {Gilani, Saiem and Hutchinson, Geoffery},
+  title = {wehoop-wbb-raw: raw ESPN women's college basketball data for the SportsDataverse},
+  url = {https://github.com/sportsdataverse/wehoop-wbb-raw},
+  year = {2023}
+}
+```
+
+## **License**
 
 The data in this repository and its releases is licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); see [LICENSE](LICENSE). You may share and adapt SportsDataverse's part of it for any purpose, including commercially, as long as you give credit. Suggested credit: "Data: SportsDataverse (sportsdataverse.org), CC BY 4.0."
 

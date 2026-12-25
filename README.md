@@ -107,12 +107,12 @@ Schedules start in 2000-01; the other files start when ESPN's own coverage does.
 
 | Folder or file | What it holds |
 |---|---|
-| `wbb/wbb_schedule_master.parquet` | Every game of every season, in one table |
+| `wbb/wbb_schedule_master.parquet` | Every season's schedule in one table: regular-season and postseason games only. 2002 and 2025 are missing some game days |
 | `wbb/schedules/` | One schedule per season, as `parquet` and `rds` |
 | `wbb/json/raw/` | Each game as ESPN returned it, one file per game id |
 | `wbb/json/final/` | Each game after cleaning: play-by-play, box scores and game details. The build reads these |
 | `wbb/game_rosters/` | Who was on each roster, by game |
-| `wbb/team_rosters/` | Team rosters, by season |
+| `wbb/team_rosters/` | Team rosters, by season. ESPN always sends the current roster, so each file is the roster on the day it was fetched |
 | `wbb/player_core/` | One file per player: name, position, size, birth date |
 | `wbb/player_season_stats/` | Season statistics by player |
 | `wbb/team_stats/` | Season statistics by team |
@@ -144,8 +144,10 @@ Other game ids are in `wbb/wbb_schedule_master.parquet`.
 | `bash scripts/daily_wbb_scraper.sh --print-season` | Prints the seasons it would scrape, and stops |
 | `bash scripts/daily_wbb_scraper.sh --catch-up` | Fetches season statistics again for players ESPN hadn't updated at the morning run |
 
-- **Reprocess or recreate:** `-r true`, the default, asks ESPN for every file again. `-r false` fetches only what is missing, so use it to resume a run that stopped.
-- **One dataset at a time:** each numbered script in `python/` takes the same `-s`, `-e` and `-r` options and doesn't commit.
+- **Reprocess or recreate:** `-r true`, the default, asks ESPN for every file again. `-r false` skips files already saved, so use it to resume a run that stopped. A game counts as saved once its file is in `wbb/json/final/`: if a run died while writing one, delete that file first, and if only the raw file is missing, delete the final one to fetch both.
+- **Rosters:** ESPN ignores the season you ask for, so don't run a past season with `-r true` unless you mean to replace its saved rosters with today's.
+- **Player statistics** take their player ids from the published player box score release, so a player new to it appears only after that release is rebuilt.
+- **One dataset at a time:** each numbered script in `python/` except stage 99 takes the same `-s`, `-e` and `-r` options and doesn't commit. Stage 99 rebuilds the combined schedule and takes `-s` and `-e` only.
 - **A push to `main` that changes `wbb/` starts the data build** through `wehoop_wbb_data_trigger.yaml`.
 
 ### **Run order**

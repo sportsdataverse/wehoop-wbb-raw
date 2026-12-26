@@ -75,7 +75,7 @@
 },
 {
 "name": "steals",
-"displayValue": "6",
+"displayValue": "7",
 "abbreviation": "STL",
 "label": "Steals"
 },
@@ -87,7 +87,7 @@
 },
 {
 "name": "turnovers",
-"displayValue": "25",
+"displayValue": "26",
 "abbreviation": "TO",
 "label": "Turnovers"
 },
@@ -99,7 +99,7 @@
 },
 {
 "name": "totalTurnovers",
-"displayValue": "25",
+"displayValue": "26",
 "abbreviation": "ToTO",
 "label": "Total Turnovers"
 },
@@ -442,7 +442,7 @@
 "1",
 "1",
 "2",
-"2",
+"3",
 "0",
 "0",
 "1",
@@ -539,7 +539,7 @@
 "0-0",
 "1",
 "1",
-"1",
+"2",
 "0",
 "0",
 "0",
@@ -630,7 +630,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"22",
+"24",
 "9",
 "4-5",
 "0-0",
@@ -679,7 +679,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"10",
+"9",
 "2",
 "0-3",
 "0-1",
@@ -826,7 +826,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"10",
+"9",
 "2",
 "1-1",
 "0-0",
@@ -924,9 +924,58 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"2",
+"1",
 "0",
 "0-1",
+"0-0",
+"0-0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
+},
+{
+"active": true,
+"athlete": {
+"id": "5461462",
+"uid": "s:40~l:54~a:5461462",
+"guid": "30d7477e-5064-3b50-9ed9-846b9c949d67",
+"displayName": "Allister Caretti",
+"shortName": "A. Caretti",
+"links": [
+{
+"rel": [
+"playercard",
+"desktop",
+"athlete"
+],
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5461462/allister-caretti",
+"text": "Player Card"
+}
+],
+"headshot": {
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5461462.png",
+"alt": "Allister Caretti"
+},
+"jersey": "24",
+"position": {
+"name": "Guard",
+"displayName": "Guard",
+"abbreviation": "G"
+}
+},
+"starter": false,
+"didNotPlay": false,
+"ejected": false,
+"stats": [
+"1",
+"0",
+"0-0",
 "0-0",
 "0-0",
 "0",
@@ -973,7 +1022,7 @@
 "didNotPlay": false,
 "ejected": false,
 "stats": [
-"16",
+"17",
 "2",
 "1-2",
 "0-1",
@@ -1059,41 +1108,6 @@
 "stats": []
 },
 {
-"active": true,
-"athlete": {
-"id": "5461462",
-"uid": "s:40~l:54~a:5461462",
-"guid": "30d7477e-5064-3b50-9ed9-846b9c949d67",
-"displayName": "Allister Caretti",
-"shortName": "A. Caretti",
-"links": [
-{
-"rel": [
-"playercard",
-"desktop",
-"athlete"
-],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5461462/allister-caretti",
-"text": "Player Card"
-}
-],
-"headshot": {
-"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5461462.png",
-"alt": "Allister Caretti"
-},
-"jersey": "24",
-"position": {
-"name": "Guard",
-"displayName": "Guard",
-"abbreviation": "G"
-}
-},
-"starter": false,
-"didNotPlay": true,
-"ejected": false,
-"stats": []
-},
-{
 "active": false,
 "athlete": {
 "id": "5315689",
@@ -1137,8 +1151,8 @@
 "5-9",
 "30",
 "5",
-"25",
-"6",
+"26",
+"7",
 "1",
 "6",
 "24",
@@ -2432,8 +2446,8 @@
 "shortDisplayName": "MIN",
 "description": "The total number of minutes played.",
 "abbreviation": "MIN",
-"value": 22.0,
-"displayValue": "22"
+"value": 24.0,
+"displayValue": "24"
 },
 {
 "name": "assistTurnoverRatio",
@@ -2449,7 +2463,7 @@
 "value": "1",
 "label": "AST"
 },
-"summary": "7 TO, 22 MIN"
+"summary": "7 TO, 24 MIN"
 }
 ]
 },

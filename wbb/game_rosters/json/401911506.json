@@ -488,7 +488,7 @@
 "1-3",
 "3-3",
 "2",
-"5",
+"4",
 "2",
 "5",
 "0",
@@ -635,7 +635,7 @@
 "2-4",
 "0-0",
 "1",
-"4",
+"5",
 "1",
 "2",
 "0",
@@ -2250,13 +2250,13 @@
 "displayValue": "5",
 "value": 5.0,
 "athlete": {
-"id": "5313842",
-"uid": "s:40~l:54~a:5313842",
-"guid": "061a369e-2901-3939-8655-335e8fd88b26",
-"lastName": "Haywood",
-"fullName": "Cherish Haywood",
-"displayName": "Cherish Haywood",
-"shortName": "C. Haywood",
+"id": "5175451",
+"uid": "s:40~l:54~a:5175451",
+"guid": "b0ec818c-cb86-36d9-9fd0-5b3cb99386d0",
+"lastName": "Fields",
+"fullName": "Kailyn Fields",
+"displayName": "Kailyn Fields",
+"shortName": "K. Fields",
 "links": [
 {
 "rel": [
@@ -2264,15 +2264,15 @@
 "desktop",
 "athlete"
 ],
-"href": "https://www.espn.com/womens-college-basketball/player/_/id/5313842/cherish-haywood",
+"href": "https://www.espn.com/womens-college-basketball/player/_/id/5175451/kailyn-fields",
 "text": "Player Card"
 }
 ],
 "headshot": {
-"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5313842.png",
-"alt": "Cherish Haywood"
+"href": "https://a.espncdn.com/i/headshots/womens-college-basketball/players/full/5175451.png",
+"alt": "Kailyn Fields"
 },
-"jersey": "15",
+"jersey": "21",
 "position": {
 "name": "Guard",
 "displayName": "Guard",
@@ -2305,8 +2305,8 @@
 "shortDisplayName": "TO",
 "description": "The number of times a player loses possession to the other team.",
 "abbreviation": "TO",
-"value": 2.0,
-"displayValue": "2"
+"value": 1.0,
+"displayValue": "1"
 },
 {
 "name": "minutes",
@@ -2314,8 +2314,8 @@
 "shortDisplayName": "MIN",
 "description": "The total number of minutes played.",
 "abbreviation": "MIN",
-"value": 28.0,
-"displayValue": "28"
+"value": 29.0,
+"displayValue": "29"
 },
 {
 "name": "assistTurnoverRatio",
@@ -2323,15 +2323,15 @@
 "shortDisplayName": "AST/TO",
 "description": "The average number of assists a player or team records per turnover",
 "abbreviation": "AST/TO",
-"value": 2.5,
-"displayValue": "2.5"
+"value": 5.0,
+"displayValue": "5.0"
 }
 ],
 "mainStat": {
 "value": "5",
 "label": "AST"
 },
-"summary": "2 TO, 28 MIN"
+"summary": "1 TO, 29 MIN"
 }
 ]
 },
@@ -2537,6 +2537,774 @@
 "records": []
 }
 ],
+"header": {
+"id": "401911506",
+"uid": "s:40~l:54~e:401911506",
+"season": {
+"year": 2027,
+"current": true,
+"type": 2
+},
+"timeValid": true,
+"competitions": [
+{
+"id": "401911506",
+"uid": "s:40~l:54~e:401911506~c:401911506",
+"date": "2026-11-11T23:00Z",
+"neutralSite": false,
+"conferenceCompetition": false,
+"boxscoreAvailable": true,
+"commentaryAvailable": false,
+"liveAvailable": false,
+"shotChartAvailable": true,
+"timeoutsAvailable": false,
+"possessionArrowAvailable": false,
+"onWatchESPN": false,
+"recent": false,
+"wallclockAvailable": true,
+"boxscoreSource": "full",
+"playByPlaySource": "full",
+"competitors": [
+{
+"id": "2097",
+"uid": "s:40~l:54~t:2097",
+"order": 0,
+"homeAway": "home",
+"winner": false,
+"team": {
+"id": "2097",
+"guid": "34db83b0-ca91-1716-63f0-d225376e3b42",
+"uid": "s:40~l:54~t:2097",
+"location": "Campbell",
+"name": "Fighting Camels",
+"nickname": "Campbell",
+"abbreviation": "CAM",
+"displayName": "Campbell Fighting Camels",
+"color": "000000",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2023-07-26T21:58Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2097.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2023-07-26T21:59Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+},
+{
+"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-23T17:21Z"
+}
+],
+"groups": {
+"id": "10",
+"parent": {
+"id": "50",
+"name": "NCAA Division I",
+"slug": "ncaa-division-i"
+},
+"isConference": true,
+"slug": "coastal-athletic-association"
+},
+"links": [
+{
+"rel": [
+"clubhouse",
+"desktop",
+"team"
+],
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/2097/campbell-fighting-camels",
+"text": "Clubhouse"
+}
+]
+},
+"score": "56",
+"linescores": [
+{
+"displayValue": "18"
+},
+{
+"displayValue": "11"
+},
+{
+"displayValue": "12"
+},
+{
+"displayValue": "15"
+}
+],
+"record": [
+{
+"type": "total",
+"summary": "0-4",
+"displayValue": "0-4"
+},
+{
+"type": "home",
+"summary": "0-2",
+"displayValue": "0-2"
+},
+{
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"possession": false
+},
+{
+"id": "2515",
+"uid": "s:40~l:54~t:2515",
+"order": 1,
+"homeAway": "away",
+"winner": true,
+"team": {
+"id": "2515",
+"guid": "733cbe6d-f24a-b27b-6c02-93e2e7892162",
+"uid": "s:40~l:54~t:2515",
+"location": "Radford",
+"name": "Highlanders",
+"nickname": "Radford",
+"abbreviation": "RAD",
+"displayName": "Radford Highlanders",
+"color": "BC1515",
+"alternateColor": "c2c3c0",
+"logos": [
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"default"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2515.png",
+"width": 500,
+"height": 500,
+"alt": "",
+"rel": [
+"full",
+"dark"
+],
+"lastUpdated": "2018-06-05T12:08Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_black"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"primary_logo_white"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_white_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_white_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_black_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_black_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_primary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_primary_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_secondary_color.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_on_secondary_color"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_black.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_black"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+},
+{
+"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_white.png",
+"width": 4096,
+"height": 4096,
+"alt": "",
+"rel": [
+"full",
+"secondary_logo_white"
+],
+"lastUpdated": "2026-07-23T17:39Z"
+}
+],
+"groups": {
+"id": "6",
+"parent": {
+"id": "50",
+"name": "NCAA Division I",
+"slug": "ncaa-division-i"
+},
+"isConference": true,
+"slug": "big-south-conference"
+},
+"links": [
+{
+"rel": [
+"clubhouse",
+"desktop",
+"team"
+],
+"href": "https://www.espn.com/womens-college-basketball/team/_/id/2515/radford-highlanders",
+"text": "Clubhouse"
+}
+]
+},
+"score": "83",
+"linescores": [
+{
+"displayValue": "20"
+},
+{
+"displayValue": "22"
+},
+{
+"displayValue": "21"
+},
+{
+"displayValue": "20"
+}
+],
+"record": [
+{
+"type": "total",
+"summary": "2-2",
+"displayValue": "2-2"
+},
+{
+"type": "road",
+"summary": "1-2",
+"displayValue": "1-2"
+},
+{
+"type": "vsconf",
+"summary": "0-0",
+"displayValue": "0-0"
+}
+],
+"possession": false
+}
+],
+"status": {
+"type": {
+"id": "3",
+"name": "STATUS_FINAL",
+"state": "post",
+"completed": true,
+"description": "Final",
+"detail": "Final",
+"shortDetail": "Final"
+}
+},
+"broadcasts": [
+{
+"type": {
+"id": "4",
+"shortName": "Streaming"
+},
+"market": {
+"id": "2",
+"type": "Home"
+},
+"media": {
+"shortName": "FloSports"
+},
+"lang": "en",
+"region": "us",
+"isNational": false
+}
+],
+"boxscoreMinutes": true
+}
+],
+"links": [
+{
+"rel": [
+"summary",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/womens-college-basketball/game/_/gameId/401911506/radford-campbell",
+"text": "Gamecast",
+"shortText": "Summary",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"boxscore",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911506",
+"text": "Box Score",
+"shortText": "Box Score",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"pbp",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401911506",
+"text": "Play-by-Play",
+"shortText": "Play-by-Play",
+"isExternal": false,
+"isPremium": false
+},
+{
+"rel": [
+"teamstats",
+"desktop",
+"event"
+],
+"href": "https://www.espn.com/womens-college-basketball/matchup?gameId=401911506",
+"text": "Team Stats",
+"shortText": "Team Stats",
+"isExternal": false,
+"isPremium": false
+}
+],
+"week": 2,
+"league": {
+"id": "54",
+"uid": "s:40~l:54",
+"name": "NCAA Women's Basketball",
+"abbreviation": "NCAAW",
+"shortName": "NCAAW",
+"midsizeName": "NCAAW Basketball",
+"slug": "womens-college-basketball",
+"isTournament": false,
+"links": [
+{
+"rel": [
+"index",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/",
+"text": "Index"
+},
+{
+"rel": [
+"index",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54",
+"text": "Index"
+},
+{
+"rel": [
+"schedule",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/schedule",
+"text": "Schedule"
+},
+{
+"rel": [
+"schedule",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=scores",
+"text": "Schedule"
+},
+{
+"rel": [
+"standings",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/standings",
+"text": "Standings"
+},
+{
+"rel": [
+"standings",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=standings",
+"text": "Standings"
+},
+{
+"rel": [
+"rankings",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/rankings",
+"text": "Rankings"
+},
+{
+"rel": [
+"rankings",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=rankings",
+"text": "Rankings"
+},
+{
+"rel": [
+"scores",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/scoreboard",
+"text": "Scores"
+},
+{
+"rel": [
+"scores",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=scores",
+"text": "Scores"
+},
+{
+"rel": [
+"stats",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/stats",
+"text": "Stats"
+},
+{
+"rel": [
+"stats",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=stats",
+"text": "Stats"
+},
+{
+"rel": [
+"teams",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/teams",
+"text": "Teams"
+},
+{
+"rel": [
+"injuries",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/injuries",
+"text": "Injuries"
+},
+{
+"rel": [
+"odds",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/odds",
+"text": "Odds"
+},
+{
+"rel": [
+"odds",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=odds",
+"text": "Odds"
+},
+{
+"rel": [
+"playoff-bracket",
+"desktop",
+"league"
+],
+"href": "https://www.espn.com/womens-college-basketball/bracket",
+"text": "Bracket"
+},
+{
+"rel": [
+"playoff-bracket",
+"sportscenter",
+"app",
+"league"
+],
+"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=bracket",
+"text": "Bracket"
+}
+],
+"logos": [
+{
+"href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+"rel": [
+"full",
+"default"
+]
+},
+{
+"href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
+"rel": [
+"full",
+"dark"
+]
+}
+]
+}
+},
 "news": {
 "header": "Women's College Basketball News",
 "link": {
@@ -7397,6 +8165,2228 @@
 }
 ]
 },
+"winprobability": [
+{
+"homeWinPercentage": 0.179,
+"tiePercentage": 0.0,
+"playId": "401911506121126694"
+},
+{
+"homeWinPercentage": 0.188,
+"tiePercentage": 0.0,
+"playId": "401911506121126695"
+},
+{
+"homeWinPercentage": 0.171,
+"tiePercentage": 0.0,
+"playId": "401911506121126696"
+},
+{
+"homeWinPercentage": 0.177,
+"tiePercentage": 0.0,
+"playId": "401911506121126836"
+},
+{
+"homeWinPercentage": 0.173,
+"tiePercentage": 0.0,
+"playId": "401911506121126849"
+},
+{
+"homeWinPercentage": 0.157,
+"tiePercentage": 0.0,
+"playId": "401911506121126863"
+},
+{
+"homeWinPercentage": 0.174,
+"tiePercentage": 0.0,
+"playId": "401911506121126898"
+},
+{
+"homeWinPercentage": 0.141,
+"tiePercentage": 0.0,
+"playId": "401911506121127030"
+},
+{
+"homeWinPercentage": 0.133,
+"tiePercentage": 0.0,
+"playId": "401911506121127106"
+},
+{
+"homeWinPercentage": 0.133,
+"tiePercentage": 0.0,
+"playId": "401911506121127107"
+},
+{
+"homeWinPercentage": 0.12,
+"tiePercentage": 0.0,
+"playId": "401911506121127169"
+},
+{
+"homeWinPercentage": 0.111,
+"tiePercentage": 0.0,
+"playId": "401911506121127240"
+},
+{
+"homeWinPercentage": 0.121,
+"tiePercentage": 0.0,
+"playId": "401911506121127331"
+},
+{
+"homeWinPercentage": 0.112,
+"tiePercentage": 0.0,
+"playId": "401911506121127367"
+},
+{
+"homeWinPercentage": 0.089,
+"tiePercentage": 0.0,
+"playId": "401911506121127451"
+},
+{
+"homeWinPercentage": 0.089,
+"tiePercentage": 0.0,
+"playId": "401911506121127480"
+},
+{
+"homeWinPercentage": 0.089,
+"tiePercentage": 0.0,
+"playId": "401911506121127481"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121127482"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121127483"
+},
+{
+"homeWinPercentage": 0.1,
+"tiePercentage": 0.0,
+"playId": "401911506121127518"
+},
+{
+"homeWinPercentage": 0.108,
+"tiePercentage": 0.0,
+"playId": "401911506121127562"
+},
+{
+"homeWinPercentage": 0.1,
+"tiePercentage": 0.0,
+"playId": "401911506121127563"
+},
+{
+"homeWinPercentage": 0.109,
+"tiePercentage": 0.0,
+"playId": "401911506121127603"
+},
+{
+"homeWinPercentage": 0.112,
+"tiePercentage": 0.0,
+"playId": "401911506121127604"
+},
+{
+"homeWinPercentage": 0.1,
+"tiePercentage": 0.0,
+"playId": "401911506121127652"
+},
+{
+"homeWinPercentage": 0.1,
+"tiePercentage": 0.0,
+"playId": "401911506121127653"
+},
+{
+"homeWinPercentage": 0.09,
+"tiePercentage": 0.0,
+"playId": "401911506121127654"
+},
+{
+"homeWinPercentage": 0.09,
+"tiePercentage": 0.0,
+"playId": "401911506121127662"
+},
+{
+"homeWinPercentage": 0.09,
+"tiePercentage": 0.0,
+"playId": "401911506121127670"
+},
+{
+"homeWinPercentage": 0.09,
+"tiePercentage": 0.0,
+"playId": "401911506121128086"
+},
+{
+"homeWinPercentage": 0.09,
+"tiePercentage": 0.0,
+"playId": "401911506121128107"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121128108"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121128109"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121128144"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121128145"
+},
+{
+"homeWinPercentage": 0.072,
+"tiePercentage": 0.0,
+"playId": "401911506121128146"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121128402"
+},
+{
+"homeWinPercentage": 0.063,
+"tiePercentage": 0.0,
+"playId": "401911506121128443"
+},
+{
+"homeWinPercentage": 0.057,
+"tiePercentage": 0.0,
+"playId": "401911506121128472"
+},
+{
+"homeWinPercentage": 0.057,
+"tiePercentage": 0.0,
+"playId": "401911506121128473"
+},
+{
+"homeWinPercentage": 0.061,
+"tiePercentage": 0.0,
+"playId": "401911506121128474"
+},
+{
+"homeWinPercentage": 0.063,
+"tiePercentage": 0.0,
+"playId": "401911506121128481"
+},
+{
+"homeWinPercentage": 0.073,
+"tiePercentage": 0.0,
+"playId": "401911506121128482"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121128499"
+},
+{
+"homeWinPercentage": 0.081,
+"tiePercentage": 0.0,
+"playId": "401911506121128500"
+},
+{
+"homeWinPercentage": 0.102,
+"tiePercentage": 0.0,
+"playId": "401911506121128574"
+},
+{
+"homeWinPercentage": 0.112,
+"tiePercentage": 0.0,
+"playId": "401911506121128620"
+},
+{
+"homeWinPercentage": 0.116,
+"tiePercentage": 0.0,
+"playId": "401911506121128662"
+},
+{
+"homeWinPercentage": 0.143,
+"tiePercentage": 0.0,
+"playId": "401911506121128693"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128784"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128843"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128844"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128845"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128846"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128847"
+},
+{
+"homeWinPercentage": 0.155,
+"tiePercentage": 0.0,
+"playId": "401911506121128848"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121128849"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121128850"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121128853"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121128854"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121128855"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121128856"
+},
+{
+"homeWinPercentage": 0.157,
+"tiePercentage": 0.0,
+"playId": "401911506121128928"
+},
+{
+"homeWinPercentage": 0.174,
+"tiePercentage": 0.0,
+"playId": "401911506121128961"
+},
+{
+"homeWinPercentage": 0.161,
+"tiePercentage": 0.0,
+"playId": "401911506121129002"
+},
+{
+"homeWinPercentage": 0.161,
+"tiePercentage": 0.0,
+"playId": "401911506121129003"
+},
+{
+"homeWinPercentage": 0.161,
+"tiePercentage": 0.0,
+"playId": "401911506121129053"
+},
+{
+"homeWinPercentage": 0.16,
+"tiePercentage": 0.0,
+"playId": "401911506121129080"
+},
+{
+"homeWinPercentage": 0.172,
+"tiePercentage": 0.0,
+"playId": "401911506121129152"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129153"
+},
+{
+"homeWinPercentage": 0.176,
+"tiePercentage": 0.0,
+"playId": "401911506121129199"
+},
+{
+"homeWinPercentage": 0.176,
+"tiePercentage": 0.0,
+"playId": "401911506121129200"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129201"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129202"
+},
+{
+"homeWinPercentage": 0.173,
+"tiePercentage": 0.0,
+"playId": "401911506121129225"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129226"
+},
+{
+"homeWinPercentage": 0.173,
+"tiePercentage": 0.0,
+"playId": "401911506121129243"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129244"
+},
+{
+"homeWinPercentage": 0.173,
+"tiePercentage": 0.0,
+"playId": "401911506121129245"
+},
+{
+"homeWinPercentage": 0.177,
+"tiePercentage": 0.0,
+"playId": "401911506121129246"
+},
+{
+"homeWinPercentage": 0.167,
+"tiePercentage": 0.0,
+"playId": "401911506121129290"
+},
+{
+"homeWinPercentage": 0.178,
+"tiePercentage": 0.0,
+"playId": "401911506121129319"
+},
+{
+"homeWinPercentage": 0.178,
+"tiePercentage": 0.0,
+"playId": "401911506121129339"
+},
+{
+"homeWinPercentage": 0.178,
+"tiePercentage": 0.0,
+"playId": "401911506121129341"
+},
+{
+"homeWinPercentage": 0.168,
+"tiePercentage": 0.0,
+"playId": "401911506121129365"
+},
+{
+"homeWinPercentage": 0.179,
+"tiePercentage": 0.0,
+"playId": "401911506121129398"
+},
+{
+"homeWinPercentage": 0.224,
+"tiePercentage": 0.0,
+"playId": "401911506121129399"
+},
+{
+"homeWinPercentage": 0.179,
+"tiePercentage": 0.0,
+"playId": "401911506121129435"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129778"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129779"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129780"
+},
+{
+"homeWinPercentage": 0.162,
+"tiePercentage": 0.0,
+"playId": "401911506121129782"
+},
+{
+"homeWinPercentage": 0.177,
+"tiePercentage": 0.0,
+"playId": "401911506121129991"
+},
+{
+"homeWinPercentage": 0.181,
+"tiePercentage": 0.0,
+"playId": "401911506121130031"
+},
+{
+"homeWinPercentage": 0.168,
+"tiePercentage": 0.0,
+"playId": "401911506121130032"
+},
+{
+"homeWinPercentage": 0.164,
+"tiePercentage": 0.0,
+"playId": "401911506121130071"
+},
+{
+"homeWinPercentage": 0.148,
+"tiePercentage": 0.0,
+"playId": "401911506121130072"
+},
+{
+"homeWinPercentage": 0.134,
+"tiePercentage": 0.0,
+"playId": "401911506121130160"
+},
+{
+"homeWinPercentage": 0.134,
+"tiePercentage": 0.0,
+"playId": "401911506121130161"
+},
+{
+"homeWinPercentage": 0.149,
+"tiePercentage": 0.0,
+"playId": "401911506121130162"
+},
+{
+"homeWinPercentage": 0.149,
+"tiePercentage": 0.0,
+"playId": "401911506121130184"
+},
+{
+"homeWinPercentage": 0.149,
+"tiePercentage": 0.0,
+"playId": "401911506121130186"
+},
+{
+"homeWinPercentage": 0.134,
+"tiePercentage": 0.0,
+"playId": "401911506121130281"
+},
+{
+"homeWinPercentage": 0.117,
+"tiePercentage": 0.0,
+"playId": "401911506121130371"
+},
+{
+"homeWinPercentage": 0.106,
+"tiePercentage": 0.0,
+"playId": "401911506121130405"
+},
+{
+"homeWinPercentage": 0.117,
+"tiePercentage": 0.0,
+"playId": "401911506121130419"
+},
+{
+"homeWinPercentage": 0.117,
+"tiePercentage": 0.0,
+"playId": "401911506121130420"
+},
+{
+"homeWinPercentage": 0.094,
+"tiePercentage": 0.0,
+"playId": "401911506121130442"
+},
+{
+"homeWinPercentage": 0.134,
+"tiePercentage": 0.0,
+"playId": "401911506121130680"
+},
+{
+"homeWinPercentage": 0.145,
+"tiePercentage": 0.0,
+"playId": "401911506121130758"
+},
+{
+"homeWinPercentage": 0.149,
+"tiePercentage": 0.0,
+"playId": "401911506121130759"
+},
+{
+"homeWinPercentage": 0.138,
+"tiePercentage": 0.0,
+"playId": "401911506121130760"
+},
+{
+"homeWinPercentage": 0.134,
+"tiePercentage": 0.0,
+"playId": "401911506121130776"
+},
+{
+"homeWinPercentage": 0.132,
+"tiePercentage": 0.0,
+"playId": "401911506121130821"
+},
+{
+"homeWinPercentage": 0.147,
+"tiePercentage": 0.0,
+"playId": "401911506121130839"
+},
+{
+"homeWinPercentage": 0.147,
+"tiePercentage": 0.0,
+"playId": "401911506121130840"
+},
+{
+"homeWinPercentage": 0.133,
+"tiePercentage": 0.0,
+"playId": "401911506121130841"
+},
+{
+"homeWinPercentage": 0.133,
+"tiePercentage": 0.0,
+"playId": "401911506121130842"
+},
+{
+"homeWinPercentage": 0.147,
+"tiePercentage": 0.0,
+"playId": "401911506121130859"
+},
+{
+"homeWinPercentage": 0.147,
+"tiePercentage": 0.0,
+"playId": "401911506121130860"
+},
+{
+"homeWinPercentage": 0.103,
+"tiePercentage": 0.0,
+"playId": "401911506121130922"
+},
+{
+"homeWinPercentage": 0.105,
+"tiePercentage": 0.0,
+"playId": "401911506121131073"
+},
+{
+"homeWinPercentage": 0.117,
+"tiePercentage": 0.0,
+"playId": "401911506121131089"
+},
+{
+"homeWinPercentage": 0.121,
+"tiePercentage": 0.0,
+"playId": "401911506121131130"
+},
+{
+"homeWinPercentage": 0.132,
+"tiePercentage": 0.0,
+"playId": "401911506121131159"
+},
+{
+"homeWinPercentage": 0.132,
+"tiePercentage": 0.0,
+"playId": "401911506121131161"
+},
+{
+"homeWinPercentage": 0.118,
+"tiePercentage": 0.0,
+"playId": "401911506121131212"
+},
+{
+"homeWinPercentage": 0.12,
+"tiePercentage": 0.0,
+"playId": "401911506121131295"
+},
+{
+"homeWinPercentage": 0.12,
+"tiePercentage": 0.0,
+"playId": "401911506121131296"
+},
+{
+"homeWinPercentage": 0.117,
+"tiePercentage": 0.0,
+"playId": "401911506121131339"
+},
+{
+"homeWinPercentage": 0.105,
+"tiePercentage": 0.0,
+"playId": "401911506121131393"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131435"
+},
+{
+"homeWinPercentage": 0.073,
+"tiePercentage": 0.0,
+"playId": "401911506121131550"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131602"
+},
+{
+"homeWinPercentage": 0.071,
+"tiePercentage": 0.0,
+"playId": "401911506121131603"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131613"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131614"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131615"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131616"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131617"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131638"
+},
+{
+"homeWinPercentage": 0.071,
+"tiePercentage": 0.0,
+"playId": "401911506121131655"
+},
+{
+"homeWinPercentage": 0.071,
+"tiePercentage": 0.0,
+"playId": "401911506121131656"
+},
+{
+"homeWinPercentage": 0.077,
+"tiePercentage": 0.0,
+"playId": "401911506121131741"
+},
+{
+"homeWinPercentage": 0.079,
+"tiePercentage": 0.0,
+"playId": "401911506121131742"
+},
+{
+"homeWinPercentage": 0.071,
+"tiePercentage": 0.0,
+"playId": "401911506121131788"
+},
+{
+"homeWinPercentage": 0.071,
+"tiePercentage": 0.0,
+"playId": "401911506121131870"
+},
+{
+"homeWinPercentage": 0.052,
+"tiePercentage": 0.0,
+"playId": "401911506121131871"
+},
+{
+"homeWinPercentage": 0.045,
+"tiePercentage": 0.0,
+"playId": "401911506121131882"
+},
+{
+"homeWinPercentage": 0.045,
+"tiePercentage": 0.0,
+"playId": "401911506121131913"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121131914"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121131951"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121131952"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121132555"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121132556"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121132557"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121132558"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121132579"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121132580"
+},
+{
+"homeWinPercentage": 0.034,
+"tiePercentage": 0.0,
+"playId": "401911506121132693"
+},
+{
+"homeWinPercentage": 0.034,
+"tiePercentage": 0.0,
+"playId": "401911506121132694"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121132696"
+},
+{
+"homeWinPercentage": 0.045,
+"tiePercentage": 0.0,
+"playId": "401911506121132723"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121132786"
+},
+{
+"homeWinPercentage": 0.032,
+"tiePercentage": 0.0,
+"playId": "401911506121132889"
+},
+{
+"homeWinPercentage": 0.031,
+"tiePercentage": 0.0,
+"playId": "401911506121132953"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121132959"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121132960"
+},
+{
+"homeWinPercentage": 0.032,
+"tiePercentage": 0.0,
+"playId": "401911506121132970"
+},
+{
+"homeWinPercentage": 0.031,
+"tiePercentage": 0.0,
+"playId": "401911506121133050"
+},
+{
+"homeWinPercentage": 0.02,
+"tiePercentage": 0.0,
+"playId": "401911506121133051"
+},
+{
+"homeWinPercentage": 0.021,
+"tiePercentage": 0.0,
+"playId": "401911506121133142"
+},
+{
+"homeWinPercentage": 0.02,
+"tiePercentage": 0.0,
+"playId": "401911506121133175"
+},
+{
+"homeWinPercentage": 0.02,
+"tiePercentage": 0.0,
+"playId": "401911506121133176"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121133177"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121133178"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121133179"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121133180"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121133255"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121133262"
+},
+{
+"homeWinPercentage": 0.029,
+"tiePercentage": 0.0,
+"playId": "401911506121133266"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121133499"
+},
+{
+"homeWinPercentage": 0.029,
+"tiePercentage": 0.0,
+"playId": "401911506121133500"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121133501"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121133511"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121133532"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121133533"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121133534"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121133535"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133536"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133537"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121133566"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133613"
+},
+{
+"homeWinPercentage": 0.038,
+"tiePercentage": 0.0,
+"playId": "401911506121133698"
+},
+{
+"homeWinPercentage": 0.039,
+"tiePercentage": 0.0,
+"playId": "401911506121133699"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121133707"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133708"
+},
+{
+"homeWinPercentage": 0.038,
+"tiePercentage": 0.0,
+"playId": "401911506121133763"
+},
+{
+"homeWinPercentage": 0.038,
+"tiePercentage": 0.0,
+"playId": "401911506121133773"
+},
+{
+"homeWinPercentage": 0.038,
+"tiePercentage": 0.0,
+"playId": "401911506121133774"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133831"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133833"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133834"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121133835"
+},
+{
+"homeWinPercentage": 0.035,
+"tiePercentage": 0.0,
+"playId": "401911506121133937"
+},
+{
+"homeWinPercentage": 0.034,
+"tiePercentage": 0.0,
+"playId": "401911506121133974"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121135899"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121135900"
+},
+{
+"homeWinPercentage": 0.036,
+"tiePercentage": 0.0,
+"playId": "401911506121136009"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121136387"
+},
+{
+"homeWinPercentage": 0.034,
+"tiePercentage": 0.0,
+"playId": "401911506121136537"
+},
+{
+"homeWinPercentage": 0.034,
+"tiePercentage": 0.0,
+"playId": "401911506121136540"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121136619"
+},
+{
+"homeWinPercentage": 0.04,
+"tiePercentage": 0.0,
+"playId": "401911506121136651"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121136828"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121136832"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121136942"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121137025"
+},
+{
+"homeWinPercentage": 0.033,
+"tiePercentage": 0.0,
+"playId": "401911506121137026"
+},
+{
+"homeWinPercentage": 0.037,
+"tiePercentage": 0.0,
+"playId": "401911506121137061"
+},
+{
+"homeWinPercentage": 0.038,
+"tiePercentage": 0.0,
+"playId": "401911506121137130"
+},
+{
+"homeWinPercentage": 0.034,
+"tiePercentage": 0.0,
+"playId": "401911506121137131"
+},
+{
+"homeWinPercentage": 0.032,
+"tiePercentage": 0.0,
+"playId": "401911506121137227"
+},
+{
+"homeWinPercentage": 0.025,
+"tiePercentage": 0.0,
+"playId": "401911506121137315"
+},
+{
+"homeWinPercentage": 0.025,
+"tiePercentage": 0.0,
+"playId": "401911506121137558"
+},
+{
+"homeWinPercentage": 0.025,
+"tiePercentage": 0.0,
+"playId": "401911506121137559"
+},
+{
+"homeWinPercentage": 0.021,
+"tiePercentage": 0.0,
+"playId": "401911506121137629"
+},
+{
+"homeWinPercentage": 0.02,
+"tiePercentage": 0.0,
+"playId": "401911506121137634"
+},
+{
+"homeWinPercentage": 0.023,
+"tiePercentage": 0.0,
+"playId": "401911506121137739"
+},
+{
+"homeWinPercentage": 0.019,
+"tiePercentage": 0.0,
+"playId": "401911506121137818"
+},
+{
+"homeWinPercentage": 0.023,
+"tiePercentage": 0.0,
+"playId": "401911506121137819"
+},
+{
+"homeWinPercentage": 0.024,
+"tiePercentage": 0.0,
+"playId": "401911506121137822"
+},
+{
+"homeWinPercentage": 0.02,
+"tiePercentage": 0.0,
+"playId": "401911506121137901"
+},
+{
+"homeWinPercentage": 0.019,
+"tiePercentage": 0.0,
+"playId": "401911506121137984"
+},
+{
+"homeWinPercentage": 0.019,
+"tiePercentage": 0.0,
+"playId": "401911506121138102"
+},
+{
+"homeWinPercentage": 0.023,
+"tiePercentage": 0.0,
+"playId": "401911506121138272"
+},
+{
+"homeWinPercentage": 0.023,
+"tiePercentage": 0.0,
+"playId": "401911506121138275"
+},
+{
+"homeWinPercentage": 0.015,
+"tiePercentage": 0.0,
+"playId": "401911506121138306"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121138422"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121138424"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121138544"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121138654"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121138874"
+},
+{
+"homeWinPercentage": 0.018,
+"tiePercentage": 0.0,
+"playId": "401911506121138898"
+},
+{
+"homeWinPercentage": 0.021,
+"tiePercentage": 0.0,
+"playId": "401911506121138899"
+},
+{
+"homeWinPercentage": 0.027,
+"tiePercentage": 0.0,
+"playId": "401911506121138900"
+},
+{
+"homeWinPercentage": 0.031,
+"tiePercentage": 0.0,
+"playId": "401911506121139008"
+},
+{
+"homeWinPercentage": 0.032,
+"tiePercentage": 0.0,
+"playId": "401911506121139009"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121139051"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121139052"
+},
+{
+"homeWinPercentage": 0.032,
+"tiePercentage": 0.0,
+"playId": "401911506121139189"
+},
+{
+"homeWinPercentage": 0.032,
+"tiePercentage": 0.0,
+"playId": "401911506121139191"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121139193"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121139194"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121139195"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121139196"
+},
+{
+"homeWinPercentage": 0.015,
+"tiePercentage": 0.0,
+"playId": "401911506121139324"
+},
+{
+"homeWinPercentage": 0.025,
+"tiePercentage": 0.0,
+"playId": "401911506121139685"
+},
+{
+"homeWinPercentage": 0.029,
+"tiePercentage": 0.0,
+"playId": "401911506121139750"
+},
+{
+"homeWinPercentage": 0.03,
+"tiePercentage": 0.0,
+"playId": "401911506121139751"
+},
+{
+"homeWinPercentage": 0.047,
+"tiePercentage": 0.0,
+"playId": "401911506121139753"
+},
+{
+"homeWinPercentage": 0.035,
+"tiePercentage": 0.0,
+"playId": "401911506121139835"
+},
+{
+"homeWinPercentage": 0.029,
+"tiePercentage": 0.0,
+"playId": "401911506121139929"
+},
+{
+"homeWinPercentage": 0.029,
+"tiePercentage": 0.0,
+"playId": "401911506121139932"
+},
+{
+"homeWinPercentage": 0.035,
+"tiePercentage": 0.0,
+"playId": "401911506121141024"
+},
+{
+"homeWinPercentage": 0.035,
+"tiePercentage": 0.0,
+"playId": "401911506121141026"
+},
+{
+"homeWinPercentage": 0.023,
+"tiePercentage": 0.0,
+"playId": "401911506121141073"
+},
+{
+"homeWinPercentage": 0.024,
+"tiePercentage": 0.0,
+"playId": "401911506121141298"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121141300"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121141398"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121141432"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121141434"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121141485"
+},
+{
+"homeWinPercentage": 0.027,
+"tiePercentage": 0.0,
+"playId": "401911506121141488"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121141525"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121141526"
+},
+{
+"homeWinPercentage": 0.029,
+"tiePercentage": 0.0,
+"playId": "401911506121141697"
+},
+{
+"homeWinPercentage": 0.028,
+"tiePercentage": 0.0,
+"playId": "401911506121141849"
+},
+{
+"homeWinPercentage": 0.027,
+"tiePercentage": 0.0,
+"playId": "401911506121141851"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121141930"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121141933"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121142007"
+},
+{
+"homeWinPercentage": 0.022,
+"tiePercentage": 0.0,
+"playId": "401911506121142010"
+},
+{
+"homeWinPercentage": 0.019,
+"tiePercentage": 0.0,
+"playId": "401911506121142253"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121142339"
+},
+{
+"homeWinPercentage": 0.026,
+"tiePercentage": 0.0,
+"playId": "401911506121142341"
+},
+{
+"homeWinPercentage": 0.017,
+"tiePercentage": 0.0,
+"playId": "401911506121142364"
+},
+{
+"homeWinPercentage": 0.016,
+"tiePercentage": 0.0,
+"playId": "401911506121142486"
+},
+{
+"homeWinPercentage": 0.016,
+"tiePercentage": 0.0,
+"playId": "401911506121142739"
+},
+{
+"homeWinPercentage": 0.012,
+"tiePercentage": 0.0,
+"playId": "401911506121142762"
+},
+{
+"homeWinPercentage": 0.012,
+"tiePercentage": 0.0,
+"playId": "401911506121142763"
+},
+{
+"homeWinPercentage": 0.016,
+"tiePercentage": 0.0,
+"playId": "401911506121142869"
+},
+{
+"homeWinPercentage": 0.015,
+"tiePercentage": 0.0,
+"playId": "401911506121142870"
+},
+{
+"homeWinPercentage": 0.012,
+"tiePercentage": 0.0,
+"playId": "401911506121142998"
+},
+{
+"homeWinPercentage": 0.012,
+"tiePercentage": 0.0,
+"playId": "401911506121143000"
+},
+{
+"homeWinPercentage": 0.009,
+"tiePercentage": 0.0,
+"playId": "401911506121143170"
+},
+{
+"homeWinPercentage": 0.007,
+"tiePercentage": 0.0,
+"playId": "401911506121143413"
+},
+{
+"homeWinPercentage": 0.008,
+"tiePercentage": 0.0,
+"playId": "401911506121143414"
+},
+{
+"homeWinPercentage": 0.008,
+"tiePercentage": 0.0,
+"playId": "401911506121143437"
+},
+{
+"homeWinPercentage": 0.008,
+"tiePercentage": 0.0,
+"playId": "401911506121143440"
+},
+{
+"homeWinPercentage": 0.006,
+"tiePercentage": 0.0,
+"playId": "401911506121143444"
+},
+{
+"homeWinPercentage": 0.006,
+"tiePercentage": 0.0,
+"playId": "401911506121143447"
+},
+{
+"homeWinPercentage": 0.006,
+"tiePercentage": 0.0,
+"playId": "401911506121143534"
+},
+{
+"homeWinPercentage": 0.006,
+"tiePercentage": 0.0,
+"playId": "401911506121143535"
+},
+{
+"homeWinPercentage": 0.005,
+"tiePercentage": 0.0,
+"playId": "401911506121143647"
+},
+{
+"homeWinPercentage": 0.006,
+"tiePercentage": 0.0,
+"playId": "401911506121143741"
+},
+{
+"homeWinPercentage": 0.006,
+"tiePercentage": 0.0,
+"playId": "401911506121143742"
+},
+{
+"homeWinPercentage": 0.004,
+"tiePercentage": 0.0,
+"playId": "401911506121143816"
+},
+{
+"homeWinPercentage": 0.004,
+"tiePercentage": 0.0,
+"playId": "401911506121143877"
+},
+{
+"homeWinPercentage": 0.005,
+"tiePercentage": 0.0,
+"playId": "401911506121144225"
+},
+{
+"homeWinPercentage": 0.003,
+"tiePercentage": 0.0,
+"playId": "401911506121144294"
+},
+{
+"homeWinPercentage": 0.002,
+"tiePercentage": 0.0,
+"playId": "401911506121144346"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121144619"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121144631"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121144705"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121144706"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121144766"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121144768"
+},
+{
+"homeWinPercentage": 0.002,
+"tiePercentage": 0.0,
+"playId": "401911506121144947"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145121"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145122"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145150"
+},
+{
+"homeWinPercentage": 0.002,
+"tiePercentage": 0.0,
+"playId": "401911506121145151"
+},
+{
+"homeWinPercentage": 0.002,
+"tiePercentage": 0.0,
+"playId": "401911506121145152"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145355"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145357"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145384"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145543"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145545"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121145624"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121146826"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121146828"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121146830"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121146833"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121146836"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121146837"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147074"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147075"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147104"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147275"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147361"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147436"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147522"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147523"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147525"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147690"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147692"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147693"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147754"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147832"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121147833"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121148061"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121148175"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121148178"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121148409"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149386"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149387"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149388"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149390"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149392"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149395"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149396"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149398"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149400"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149401"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149647"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149648"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149650"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149677"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149970"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121149971"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150056"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150214"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150323"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150499"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150602"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150651"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150653"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121150909"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121151070"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152427"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152429"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152430"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152434"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152436"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152438"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152439"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152440"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152441"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152469"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152636"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152668"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152760"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152761"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152869"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152871"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121152962"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153116"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153118"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153121"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153250"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153348"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153465"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153466"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153467"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153672"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153842"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153844"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153845"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121153998"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154000"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154001"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154076"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154154"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154156"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154157"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154184"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154185"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154387"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154388"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154473"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154506"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154508"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154640"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154641"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154804"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154805"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154806"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121154931"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155013"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155174"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155213"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155214"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155430"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155431"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155432"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155768"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155808"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121155891"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121156015"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121156269"
+},
+{
+"homeWinPercentage": 0.001,
+"tiePercentage": 0.0,
+"playId": "401911506121156295"
+},
+{
+"homeWinPercentage": 0.0,
+"tiePercentage": 0.0,
+"playId": "401911506121156342"
+},
+{
+"homeWinPercentage": 0.0,
+"tiePercentage": 0.0,
+"playId": "401911506121157928"
+}
+],
 "plays": [
 {
 "id": "401911506121126694",
@@ -24233,2997 +27223,7 @@
 "shortDescription": "End of Game"
 }
 ],
-"winprobability": [
-{
-"homeWinPercentage": 0.179,
-"tiePercentage": 0.0,
-"playId": "401911506121126694"
-},
-{
-"homeWinPercentage": 0.188,
-"tiePercentage": 0.0,
-"playId": "401911506121126695"
-},
-{
-"homeWinPercentage": 0.171,
-"tiePercentage": 0.0,
-"playId": "401911506121126696"
-},
-{
-"homeWinPercentage": 0.177,
-"tiePercentage": 0.0,
-"playId": "401911506121126836"
-},
-{
-"homeWinPercentage": 0.173,
-"tiePercentage": 0.0,
-"playId": "401911506121126849"
-},
-{
-"homeWinPercentage": 0.157,
-"tiePercentage": 0.0,
-"playId": "401911506121126863"
-},
-{
-"homeWinPercentage": 0.174,
-"tiePercentage": 0.0,
-"playId": "401911506121126898"
-},
-{
-"homeWinPercentage": 0.141,
-"tiePercentage": 0.0,
-"playId": "401911506121127030"
-},
-{
-"homeWinPercentage": 0.133,
-"tiePercentage": 0.0,
-"playId": "401911506121127106"
-},
-{
-"homeWinPercentage": 0.133,
-"tiePercentage": 0.0,
-"playId": "401911506121127107"
-},
-{
-"homeWinPercentage": 0.12,
-"tiePercentage": 0.0,
-"playId": "401911506121127169"
-},
-{
-"homeWinPercentage": 0.111,
-"tiePercentage": 0.0,
-"playId": "401911506121127240"
-},
-{
-"homeWinPercentage": 0.121,
-"tiePercentage": 0.0,
-"playId": "401911506121127331"
-},
-{
-"homeWinPercentage": 0.112,
-"tiePercentage": 0.0,
-"playId": "401911506121127367"
-},
-{
-"homeWinPercentage": 0.089,
-"tiePercentage": 0.0,
-"playId": "401911506121127451"
-},
-{
-"homeWinPercentage": 0.089,
-"tiePercentage": 0.0,
-"playId": "401911506121127480"
-},
-{
-"homeWinPercentage": 0.089,
-"tiePercentage": 0.0,
-"playId": "401911506121127481"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121127482"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121127483"
-},
-{
-"homeWinPercentage": 0.1,
-"tiePercentage": 0.0,
-"playId": "401911506121127518"
-},
-{
-"homeWinPercentage": 0.108,
-"tiePercentage": 0.0,
-"playId": "401911506121127562"
-},
-{
-"homeWinPercentage": 0.1,
-"tiePercentage": 0.0,
-"playId": "401911506121127563"
-},
-{
-"homeWinPercentage": 0.109,
-"tiePercentage": 0.0,
-"playId": "401911506121127603"
-},
-{
-"homeWinPercentage": 0.112,
-"tiePercentage": 0.0,
-"playId": "401911506121127604"
-},
-{
-"homeWinPercentage": 0.1,
-"tiePercentage": 0.0,
-"playId": "401911506121127652"
-},
-{
-"homeWinPercentage": 0.1,
-"tiePercentage": 0.0,
-"playId": "401911506121127653"
-},
-{
-"homeWinPercentage": 0.09,
-"tiePercentage": 0.0,
-"playId": "401911506121127654"
-},
-{
-"homeWinPercentage": 0.09,
-"tiePercentage": 0.0,
-"playId": "401911506121127662"
-},
-{
-"homeWinPercentage": 0.09,
-"tiePercentage": 0.0,
-"playId": "401911506121127670"
-},
-{
-"homeWinPercentage": 0.09,
-"tiePercentage": 0.0,
-"playId": "401911506121128086"
-},
-{
-"homeWinPercentage": 0.09,
-"tiePercentage": 0.0,
-"playId": "401911506121128107"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121128108"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121128109"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121128144"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121128145"
-},
-{
-"homeWinPercentage": 0.072,
-"tiePercentage": 0.0,
-"playId": "401911506121128146"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121128402"
-},
-{
-"homeWinPercentage": 0.063,
-"tiePercentage": 0.0,
-"playId": "401911506121128443"
-},
-{
-"homeWinPercentage": 0.057,
-"tiePercentage": 0.0,
-"playId": "401911506121128472"
-},
-{
-"homeWinPercentage": 0.057,
-"tiePercentage": 0.0,
-"playId": "401911506121128473"
-},
-{
-"homeWinPercentage": 0.061,
-"tiePercentage": 0.0,
-"playId": "401911506121128474"
-},
-{
-"homeWinPercentage": 0.063,
-"tiePercentage": 0.0,
-"playId": "401911506121128481"
-},
-{
-"homeWinPercentage": 0.073,
-"tiePercentage": 0.0,
-"playId": "401911506121128482"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121128499"
-},
-{
-"homeWinPercentage": 0.081,
-"tiePercentage": 0.0,
-"playId": "401911506121128500"
-},
-{
-"homeWinPercentage": 0.102,
-"tiePercentage": 0.0,
-"playId": "401911506121128574"
-},
-{
-"homeWinPercentage": 0.112,
-"tiePercentage": 0.0,
-"playId": "401911506121128620"
-},
-{
-"homeWinPercentage": 0.116,
-"tiePercentage": 0.0,
-"playId": "401911506121128662"
-},
-{
-"homeWinPercentage": 0.143,
-"tiePercentage": 0.0,
-"playId": "401911506121128693"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128784"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128843"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128844"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128845"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128846"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128847"
-},
-{
-"homeWinPercentage": 0.155,
-"tiePercentage": 0.0,
-"playId": "401911506121128848"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121128849"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121128850"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121128853"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121128854"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121128855"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121128856"
-},
-{
-"homeWinPercentage": 0.157,
-"tiePercentage": 0.0,
-"playId": "401911506121128928"
-},
-{
-"homeWinPercentage": 0.174,
-"tiePercentage": 0.0,
-"playId": "401911506121128961"
-},
-{
-"homeWinPercentage": 0.161,
-"tiePercentage": 0.0,
-"playId": "401911506121129002"
-},
-{
-"homeWinPercentage": 0.161,
-"tiePercentage": 0.0,
-"playId": "401911506121129003"
-},
-{
-"homeWinPercentage": 0.161,
-"tiePercentage": 0.0,
-"playId": "401911506121129053"
-},
-{
-"homeWinPercentage": 0.16,
-"tiePercentage": 0.0,
-"playId": "401911506121129080"
-},
-{
-"homeWinPercentage": 0.172,
-"tiePercentage": 0.0,
-"playId": "401911506121129152"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129153"
-},
-{
-"homeWinPercentage": 0.176,
-"tiePercentage": 0.0,
-"playId": "401911506121129199"
-},
-{
-"homeWinPercentage": 0.176,
-"tiePercentage": 0.0,
-"playId": "401911506121129200"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129201"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129202"
-},
-{
-"homeWinPercentage": 0.173,
-"tiePercentage": 0.0,
-"playId": "401911506121129225"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129226"
-},
-{
-"homeWinPercentage": 0.173,
-"tiePercentage": 0.0,
-"playId": "401911506121129243"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129244"
-},
-{
-"homeWinPercentage": 0.173,
-"tiePercentage": 0.0,
-"playId": "401911506121129245"
-},
-{
-"homeWinPercentage": 0.177,
-"tiePercentage": 0.0,
-"playId": "401911506121129246"
-},
-{
-"homeWinPercentage": 0.167,
-"tiePercentage": 0.0,
-"playId": "401911506121129290"
-},
-{
-"homeWinPercentage": 0.178,
-"tiePercentage": 0.0,
-"playId": "401911506121129319"
-},
-{
-"homeWinPercentage": 0.178,
-"tiePercentage": 0.0,
-"playId": "401911506121129339"
-},
-{
-"homeWinPercentage": 0.178,
-"tiePercentage": 0.0,
-"playId": "401911506121129341"
-},
-{
-"homeWinPercentage": 0.168,
-"tiePercentage": 0.0,
-"playId": "401911506121129365"
-},
-{
-"homeWinPercentage": 0.179,
-"tiePercentage": 0.0,
-"playId": "401911506121129398"
-},
-{
-"homeWinPercentage": 0.224,
-"tiePercentage": 0.0,
-"playId": "401911506121129399"
-},
-{
-"homeWinPercentage": 0.179,
-"tiePercentage": 0.0,
-"playId": "401911506121129435"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129778"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129779"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129780"
-},
-{
-"homeWinPercentage": 0.162,
-"tiePercentage": 0.0,
-"playId": "401911506121129782"
-},
-{
-"homeWinPercentage": 0.177,
-"tiePercentage": 0.0,
-"playId": "401911506121129991"
-},
-{
-"homeWinPercentage": 0.181,
-"tiePercentage": 0.0,
-"playId": "401911506121130031"
-},
-{
-"homeWinPercentage": 0.168,
-"tiePercentage": 0.0,
-"playId": "401911506121130032"
-},
-{
-"homeWinPercentage": 0.164,
-"tiePercentage": 0.0,
-"playId": "401911506121130071"
-},
-{
-"homeWinPercentage": 0.148,
-"tiePercentage": 0.0,
-"playId": "401911506121130072"
-},
-{
-"homeWinPercentage": 0.134,
-"tiePercentage": 0.0,
-"playId": "401911506121130160"
-},
-{
-"homeWinPercentage": 0.134,
-"tiePercentage": 0.0,
-"playId": "401911506121130161"
-},
-{
-"homeWinPercentage": 0.149,
-"tiePercentage": 0.0,
-"playId": "401911506121130162"
-},
-{
-"homeWinPercentage": 0.149,
-"tiePercentage": 0.0,
-"playId": "401911506121130184"
-},
-{
-"homeWinPercentage": 0.149,
-"tiePercentage": 0.0,
-"playId": "401911506121130186"
-},
-{
-"homeWinPercentage": 0.134,
-"tiePercentage": 0.0,
-"playId": "401911506121130281"
-},
-{
-"homeWinPercentage": 0.117,
-"tiePercentage": 0.0,
-"playId": "401911506121130371"
-},
-{
-"homeWinPercentage": 0.106,
-"tiePercentage": 0.0,
-"playId": "401911506121130405"
-},
-{
-"homeWinPercentage": 0.117,
-"tiePercentage": 0.0,
-"playId": "401911506121130419"
-},
-{
-"homeWinPercentage": 0.117,
-"tiePercentage": 0.0,
-"playId": "401911506121130420"
-},
-{
-"homeWinPercentage": 0.094,
-"tiePercentage": 0.0,
-"playId": "401911506121130442"
-},
-{
-"homeWinPercentage": 0.134,
-"tiePercentage": 0.0,
-"playId": "401911506121130680"
-},
-{
-"homeWinPercentage": 0.145,
-"tiePercentage": 0.0,
-"playId": "401911506121130758"
-},
-{
-"homeWinPercentage": 0.149,
-"tiePercentage": 0.0,
-"playId": "401911506121130759"
-},
-{
-"homeWinPercentage": 0.138,
-"tiePercentage": 0.0,
-"playId": "401911506121130760"
-},
-{
-"homeWinPercentage": 0.134,
-"tiePercentage": 0.0,
-"playId": "401911506121130776"
-},
-{
-"homeWinPercentage": 0.132,
-"tiePercentage": 0.0,
-"playId": "401911506121130821"
-},
-{
-"homeWinPercentage": 0.147,
-"tiePercentage": 0.0,
-"playId": "401911506121130839"
-},
-{
-"homeWinPercentage": 0.147,
-"tiePercentage": 0.0,
-"playId": "401911506121130840"
-},
-{
-"homeWinPercentage": 0.133,
-"tiePercentage": 0.0,
-"playId": "401911506121130841"
-},
-{
-"homeWinPercentage": 0.133,
-"tiePercentage": 0.0,
-"playId": "401911506121130842"
-},
-{
-"homeWinPercentage": 0.147,
-"tiePercentage": 0.0,
-"playId": "401911506121130859"
-},
-{
-"homeWinPercentage": 0.147,
-"tiePercentage": 0.0,
-"playId": "401911506121130860"
-},
-{
-"homeWinPercentage": 0.103,
-"tiePercentage": 0.0,
-"playId": "401911506121130922"
-},
-{
-"homeWinPercentage": 0.105,
-"tiePercentage": 0.0,
-"playId": "401911506121131073"
-},
-{
-"homeWinPercentage": 0.117,
-"tiePercentage": 0.0,
-"playId": "401911506121131089"
-},
-{
-"homeWinPercentage": 0.121,
-"tiePercentage": 0.0,
-"playId": "401911506121131130"
-},
-{
-"homeWinPercentage": 0.132,
-"tiePercentage": 0.0,
-"playId": "401911506121131159"
-},
-{
-"homeWinPercentage": 0.132,
-"tiePercentage": 0.0,
-"playId": "401911506121131161"
-},
-{
-"homeWinPercentage": 0.118,
-"tiePercentage": 0.0,
-"playId": "401911506121131212"
-},
-{
-"homeWinPercentage": 0.12,
-"tiePercentage": 0.0,
-"playId": "401911506121131295"
-},
-{
-"homeWinPercentage": 0.12,
-"tiePercentage": 0.0,
-"playId": "401911506121131296"
-},
-{
-"homeWinPercentage": 0.117,
-"tiePercentage": 0.0,
-"playId": "401911506121131339"
-},
-{
-"homeWinPercentage": 0.105,
-"tiePercentage": 0.0,
-"playId": "401911506121131393"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131435"
-},
-{
-"homeWinPercentage": 0.073,
-"tiePercentage": 0.0,
-"playId": "401911506121131550"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131602"
-},
-{
-"homeWinPercentage": 0.071,
-"tiePercentage": 0.0,
-"playId": "401911506121131603"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131613"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131614"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131615"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131616"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131617"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131638"
-},
-{
-"homeWinPercentage": 0.071,
-"tiePercentage": 0.0,
-"playId": "401911506121131655"
-},
-{
-"homeWinPercentage": 0.071,
-"tiePercentage": 0.0,
-"playId": "401911506121131656"
-},
-{
-"homeWinPercentage": 0.077,
-"tiePercentage": 0.0,
-"playId": "401911506121131741"
-},
-{
-"homeWinPercentage": 0.079,
-"tiePercentage": 0.0,
-"playId": "401911506121131742"
-},
-{
-"homeWinPercentage": 0.071,
-"tiePercentage": 0.0,
-"playId": "401911506121131788"
-},
-{
-"homeWinPercentage": 0.071,
-"tiePercentage": 0.0,
-"playId": "401911506121131870"
-},
-{
-"homeWinPercentage": 0.052,
-"tiePercentage": 0.0,
-"playId": "401911506121131871"
-},
-{
-"homeWinPercentage": 0.045,
-"tiePercentage": 0.0,
-"playId": "401911506121131882"
-},
-{
-"homeWinPercentage": 0.045,
-"tiePercentage": 0.0,
-"playId": "401911506121131913"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121131914"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121131951"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121131952"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121132555"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121132556"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121132557"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121132558"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121132579"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121132580"
-},
-{
-"homeWinPercentage": 0.034,
-"tiePercentage": 0.0,
-"playId": "401911506121132693"
-},
-{
-"homeWinPercentage": 0.034,
-"tiePercentage": 0.0,
-"playId": "401911506121132694"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121132696"
-},
-{
-"homeWinPercentage": 0.045,
-"tiePercentage": 0.0,
-"playId": "401911506121132723"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121132786"
-},
-{
-"homeWinPercentage": 0.032,
-"tiePercentage": 0.0,
-"playId": "401911506121132889"
-},
-{
-"homeWinPercentage": 0.031,
-"tiePercentage": 0.0,
-"playId": "401911506121132953"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121132959"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121132960"
-},
-{
-"homeWinPercentage": 0.032,
-"tiePercentage": 0.0,
-"playId": "401911506121132970"
-},
-{
-"homeWinPercentage": 0.031,
-"tiePercentage": 0.0,
-"playId": "401911506121133050"
-},
-{
-"homeWinPercentage": 0.02,
-"tiePercentage": 0.0,
-"playId": "401911506121133051"
-},
-{
-"homeWinPercentage": 0.021,
-"tiePercentage": 0.0,
-"playId": "401911506121133142"
-},
-{
-"homeWinPercentage": 0.02,
-"tiePercentage": 0.0,
-"playId": "401911506121133175"
-},
-{
-"homeWinPercentage": 0.02,
-"tiePercentage": 0.0,
-"playId": "401911506121133176"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121133177"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121133178"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121133179"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121133180"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121133255"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121133262"
-},
-{
-"homeWinPercentage": 0.029,
-"tiePercentage": 0.0,
-"playId": "401911506121133266"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121133499"
-},
-{
-"homeWinPercentage": 0.029,
-"tiePercentage": 0.0,
-"playId": "401911506121133500"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121133501"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121133511"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121133532"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121133533"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121133534"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121133535"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133536"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133537"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121133566"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133613"
-},
-{
-"homeWinPercentage": 0.038,
-"tiePercentage": 0.0,
-"playId": "401911506121133698"
-},
-{
-"homeWinPercentage": 0.039,
-"tiePercentage": 0.0,
-"playId": "401911506121133699"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121133707"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133708"
-},
-{
-"homeWinPercentage": 0.038,
-"tiePercentage": 0.0,
-"playId": "401911506121133763"
-},
-{
-"homeWinPercentage": 0.038,
-"tiePercentage": 0.0,
-"playId": "401911506121133773"
-},
-{
-"homeWinPercentage": 0.038,
-"tiePercentage": 0.0,
-"playId": "401911506121133774"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133831"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133833"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133834"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121133835"
-},
-{
-"homeWinPercentage": 0.035,
-"tiePercentage": 0.0,
-"playId": "401911506121133937"
-},
-{
-"homeWinPercentage": 0.034,
-"tiePercentage": 0.0,
-"playId": "401911506121133974"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121135899"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121135900"
-},
-{
-"homeWinPercentage": 0.036,
-"tiePercentage": 0.0,
-"playId": "401911506121136009"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121136387"
-},
-{
-"homeWinPercentage": 0.034,
-"tiePercentage": 0.0,
-"playId": "401911506121136537"
-},
-{
-"homeWinPercentage": 0.034,
-"tiePercentage": 0.0,
-"playId": "401911506121136540"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121136619"
-},
-{
-"homeWinPercentage": 0.04,
-"tiePercentage": 0.0,
-"playId": "401911506121136651"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121136828"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121136832"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121136942"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121137025"
-},
-{
-"homeWinPercentage": 0.033,
-"tiePercentage": 0.0,
-"playId": "401911506121137026"
-},
-{
-"homeWinPercentage": 0.037,
-"tiePercentage": 0.0,
-"playId": "401911506121137061"
-},
-{
-"homeWinPercentage": 0.038,
-"tiePercentage": 0.0,
-"playId": "401911506121137130"
-},
-{
-"homeWinPercentage": 0.034,
-"tiePercentage": 0.0,
-"playId": "401911506121137131"
-},
-{
-"homeWinPercentage": 0.032,
-"tiePercentage": 0.0,
-"playId": "401911506121137227"
-},
-{
-"homeWinPercentage": 0.025,
-"tiePercentage": 0.0,
-"playId": "401911506121137315"
-},
-{
-"homeWinPercentage": 0.025,
-"tiePercentage": 0.0,
-"playId": "401911506121137558"
-},
-{
-"homeWinPercentage": 0.025,
-"tiePercentage": 0.0,
-"playId": "401911506121137559"
-},
-{
-"homeWinPercentage": 0.021,
-"tiePercentage": 0.0,
-"playId": "401911506121137629"
-},
-{
-"homeWinPercentage": 0.02,
-"tiePercentage": 0.0,
-"playId": "401911506121137634"
-},
-{
-"homeWinPercentage": 0.023,
-"tiePercentage": 0.0,
-"playId": "401911506121137739"
-},
-{
-"homeWinPercentage": 0.019,
-"tiePercentage": 0.0,
-"playId": "401911506121137818"
-},
-{
-"homeWinPercentage": 0.023,
-"tiePercentage": 0.0,
-"playId": "401911506121137819"
-},
-{
-"homeWinPercentage": 0.024,
-"tiePercentage": 0.0,
-"playId": "401911506121137822"
-},
-{
-"homeWinPercentage": 0.02,
-"tiePercentage": 0.0,
-"playId": "401911506121137901"
-},
-{
-"homeWinPercentage": 0.019,
-"tiePercentage": 0.0,
-"playId": "401911506121137984"
-},
-{
-"homeWinPercentage": 0.019,
-"tiePercentage": 0.0,
-"playId": "401911506121138102"
-},
-{
-"homeWinPercentage": 0.023,
-"tiePercentage": 0.0,
-"playId": "401911506121138272"
-},
-{
-"homeWinPercentage": 0.023,
-"tiePercentage": 0.0,
-"playId": "401911506121138275"
-},
-{
-"homeWinPercentage": 0.015,
-"tiePercentage": 0.0,
-"playId": "401911506121138306"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121138422"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121138424"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121138544"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121138654"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121138874"
-},
-{
-"homeWinPercentage": 0.018,
-"tiePercentage": 0.0,
-"playId": "401911506121138898"
-},
-{
-"homeWinPercentage": 0.021,
-"tiePercentage": 0.0,
-"playId": "401911506121138899"
-},
-{
-"homeWinPercentage": 0.027,
-"tiePercentage": 0.0,
-"playId": "401911506121138900"
-},
-{
-"homeWinPercentage": 0.031,
-"tiePercentage": 0.0,
-"playId": "401911506121139008"
-},
-{
-"homeWinPercentage": 0.032,
-"tiePercentage": 0.0,
-"playId": "401911506121139009"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121139051"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121139052"
-},
-{
-"homeWinPercentage": 0.032,
-"tiePercentage": 0.0,
-"playId": "401911506121139189"
-},
-{
-"homeWinPercentage": 0.032,
-"tiePercentage": 0.0,
-"playId": "401911506121139191"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121139193"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121139194"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121139195"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121139196"
-},
-{
-"homeWinPercentage": 0.015,
-"tiePercentage": 0.0,
-"playId": "401911506121139324"
-},
-{
-"homeWinPercentage": 0.025,
-"tiePercentage": 0.0,
-"playId": "401911506121139685"
-},
-{
-"homeWinPercentage": 0.029,
-"tiePercentage": 0.0,
-"playId": "401911506121139750"
-},
-{
-"homeWinPercentage": 0.03,
-"tiePercentage": 0.0,
-"playId": "401911506121139751"
-},
-{
-"homeWinPercentage": 0.047,
-"tiePercentage": 0.0,
-"playId": "401911506121139753"
-},
-{
-"homeWinPercentage": 0.035,
-"tiePercentage": 0.0,
-"playId": "401911506121139835"
-},
-{
-"homeWinPercentage": 0.029,
-"tiePercentage": 0.0,
-"playId": "401911506121139929"
-},
-{
-"homeWinPercentage": 0.029,
-"tiePercentage": 0.0,
-"playId": "401911506121139932"
-},
-{
-"homeWinPercentage": 0.035,
-"tiePercentage": 0.0,
-"playId": "401911506121141024"
-},
-{
-"homeWinPercentage": 0.035,
-"tiePercentage": 0.0,
-"playId": "401911506121141026"
-},
-{
-"homeWinPercentage": 0.023,
-"tiePercentage": 0.0,
-"playId": "401911506121141073"
-},
-{
-"homeWinPercentage": 0.024,
-"tiePercentage": 0.0,
-"playId": "401911506121141298"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121141300"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121141398"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121141432"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121141434"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121141485"
-},
-{
-"homeWinPercentage": 0.027,
-"tiePercentage": 0.0,
-"playId": "401911506121141488"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121141525"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121141526"
-},
-{
-"homeWinPercentage": 0.029,
-"tiePercentage": 0.0,
-"playId": "401911506121141697"
-},
-{
-"homeWinPercentage": 0.028,
-"tiePercentage": 0.0,
-"playId": "401911506121141849"
-},
-{
-"homeWinPercentage": 0.027,
-"tiePercentage": 0.0,
-"playId": "401911506121141851"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121141930"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121141933"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121142007"
-},
-{
-"homeWinPercentage": 0.022,
-"tiePercentage": 0.0,
-"playId": "401911506121142010"
-},
-{
-"homeWinPercentage": 0.019,
-"tiePercentage": 0.0,
-"playId": "401911506121142253"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121142339"
-},
-{
-"homeWinPercentage": 0.026,
-"tiePercentage": 0.0,
-"playId": "401911506121142341"
-},
-{
-"homeWinPercentage": 0.017,
-"tiePercentage": 0.0,
-"playId": "401911506121142364"
-},
-{
-"homeWinPercentage": 0.016,
-"tiePercentage": 0.0,
-"playId": "401911506121142486"
-},
-{
-"homeWinPercentage": 0.016,
-"tiePercentage": 0.0,
-"playId": "401911506121142739"
-},
-{
-"homeWinPercentage": 0.012,
-"tiePercentage": 0.0,
-"playId": "401911506121142762"
-},
-{
-"homeWinPercentage": 0.012,
-"tiePercentage": 0.0,
-"playId": "401911506121142763"
-},
-{
-"homeWinPercentage": 0.016,
-"tiePercentage": 0.0,
-"playId": "401911506121142869"
-},
-{
-"homeWinPercentage": 0.015,
-"tiePercentage": 0.0,
-"playId": "401911506121142870"
-},
-{
-"homeWinPercentage": 0.012,
-"tiePercentage": 0.0,
-"playId": "401911506121142998"
-},
-{
-"homeWinPercentage": 0.012,
-"tiePercentage": 0.0,
-"playId": "401911506121143000"
-},
-{
-"homeWinPercentage": 0.009,
-"tiePercentage": 0.0,
-"playId": "401911506121143170"
-},
-{
-"homeWinPercentage": 0.007,
-"tiePercentage": 0.0,
-"playId": "401911506121143413"
-},
-{
-"homeWinPercentage": 0.008,
-"tiePercentage": 0.0,
-"playId": "401911506121143414"
-},
-{
-"homeWinPercentage": 0.008,
-"tiePercentage": 0.0,
-"playId": "401911506121143437"
-},
-{
-"homeWinPercentage": 0.008,
-"tiePercentage": 0.0,
-"playId": "401911506121143440"
-},
-{
-"homeWinPercentage": 0.006,
-"tiePercentage": 0.0,
-"playId": "401911506121143444"
-},
-{
-"homeWinPercentage": 0.006,
-"tiePercentage": 0.0,
-"playId": "401911506121143447"
-},
-{
-"homeWinPercentage": 0.006,
-"tiePercentage": 0.0,
-"playId": "401911506121143534"
-},
-{
-"homeWinPercentage": 0.006,
-"tiePercentage": 0.0,
-"playId": "401911506121143535"
-},
-{
-"homeWinPercentage": 0.005,
-"tiePercentage": 0.0,
-"playId": "401911506121143647"
-},
-{
-"homeWinPercentage": 0.006,
-"tiePercentage": 0.0,
-"playId": "401911506121143741"
-},
-{
-"homeWinPercentage": 0.006,
-"tiePercentage": 0.0,
-"playId": "401911506121143742"
-},
-{
-"homeWinPercentage": 0.004,
-"tiePercentage": 0.0,
-"playId": "401911506121143816"
-},
-{
-"homeWinPercentage": 0.004,
-"tiePercentage": 0.0,
-"playId": "401911506121143877"
-},
-{
-"homeWinPercentage": 0.005,
-"tiePercentage": 0.0,
-"playId": "401911506121144225"
-},
-{
-"homeWinPercentage": 0.003,
-"tiePercentage": 0.0,
-"playId": "401911506121144294"
-},
-{
-"homeWinPercentage": 0.002,
-"tiePercentage": 0.0,
-"playId": "401911506121144346"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121144619"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121144631"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121144705"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121144706"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121144766"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121144768"
-},
-{
-"homeWinPercentage": 0.002,
-"tiePercentage": 0.0,
-"playId": "401911506121144947"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145121"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145122"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145150"
-},
-{
-"homeWinPercentage": 0.002,
-"tiePercentage": 0.0,
-"playId": "401911506121145151"
-},
-{
-"homeWinPercentage": 0.002,
-"tiePercentage": 0.0,
-"playId": "401911506121145152"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145355"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145357"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145384"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145543"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145545"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121145624"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121146826"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121146828"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121146830"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121146833"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121146836"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121146837"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147074"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147075"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147104"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147275"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147361"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147436"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147522"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147523"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147525"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147690"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147692"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147693"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147754"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147832"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121147833"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121148061"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121148175"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121148178"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121148409"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149386"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149387"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149388"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149390"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149392"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149395"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149396"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149398"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149400"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149401"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149647"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149648"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149650"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149677"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149970"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121149971"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150056"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150214"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150323"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150499"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150602"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150651"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150653"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121150909"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121151070"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152427"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152429"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152430"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152434"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152436"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152438"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152439"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152440"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152441"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152469"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152636"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152668"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152760"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152761"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152869"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152871"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121152962"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153116"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153118"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153121"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153250"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153348"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153465"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153466"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153467"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153672"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153842"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153844"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153845"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121153998"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154000"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154001"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154076"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154154"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154156"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154157"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154184"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154185"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154387"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154388"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154473"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154506"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154508"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154640"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154641"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154804"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154805"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154806"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121154931"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155013"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155174"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155213"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155214"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155430"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155431"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155432"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155768"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155808"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121155891"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121156015"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121156269"
-},
-{
-"homeWinPercentage": 0.001,
-"tiePercentage": 0.0,
-"playId": "401911506121156295"
-},
-{
-"homeWinPercentage": 0.0,
-"tiePercentage": 0.0,
-"playId": "401911506121156342"
-},
-{
-"homeWinPercentage": 0.0,
-"tiePercentage": 0.0,
-"playId": "401911506121157928"
-}
-],
 "videos": [],
-"header": {
-"id": "401911506",
-"uid": "s:40~l:54~e:401911506",
-"season": {
-"year": 2027,
-"current": true,
-"type": 2
-},
-"timeValid": true,
-"competitions": [
-{
-"id": "401911506",
-"uid": "s:40~l:54~e:401911506~c:401911506",
-"date": "2026-11-11T23:00Z",
-"neutralSite": false,
-"conferenceCompetition": false,
-"boxscoreAvailable": true,
-"commentaryAvailable": false,
-"liveAvailable": false,
-"shotChartAvailable": true,
-"timeoutsAvailable": false,
-"possessionArrowAvailable": false,
-"onWatchESPN": false,
-"recent": false,
-"wallclockAvailable": true,
-"boxscoreSource": "full",
-"playByPlaySource": "full",
-"competitors": [
-{
-"id": "2097",
-"uid": "s:40~l:54~t:2097",
-"order": 0,
-"homeAway": "home",
-"winner": false,
-"team": {
-"id": "2097",
-"guid": "34db83b0-ca91-1716-63f0-d225376e3b42",
-"uid": "s:40~l:54~t:2097",
-"location": "Campbell",
-"name": "Fighting Camels",
-"nickname": "Campbell",
-"abbreviation": "CAM",
-"displayName": "Campbell Fighting Camels",
-"color": "000000",
-"logos": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2023-07-26T21:58Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2097.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2023-07-26T21:59Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_white_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_white_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_black_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_black_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_primary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_primary_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_on_secondary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_secondary_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_black.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_black"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/primary_logo_white.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_white"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_white_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_white_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_black_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_black_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_primary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_primary_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_on_secondary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_secondary_color"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_black.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_black"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-},
-{
-"href": "https://a.espncdn.com/guid/34db83b0-ca91-1716-63f0-d225376e3b42/logos/secondary_logo_white.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_white"
-],
-"lastUpdated": "2026-07-23T17:21Z"
-}
-],
-"groups": {
-"id": "10",
-"parent": {
-"id": "50",
-"name": "NCAA Division I",
-"slug": "ncaa-division-i"
-},
-"isConference": true,
-"slug": "coastal-athletic-association"
-},
-"links": [
-{
-"rel": [
-"clubhouse",
-"desktop",
-"team"
-],
-"href": "https://www.espn.com/womens-college-basketball/team/_/id/2097/campbell-fighting-camels",
-"text": "Clubhouse"
-}
-]
-},
-"score": "56",
-"linescores": [
-{
-"displayValue": "18"
-},
-{
-"displayValue": "11"
-},
-{
-"displayValue": "12"
-},
-{
-"displayValue": "15"
-}
-],
-"record": [
-{
-"type": "total",
-"summary": "0-4",
-"displayValue": "0-4"
-},
-{
-"type": "home",
-"summary": "0-2",
-"displayValue": "0-2"
-},
-{
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"possession": false
-},
-{
-"id": "2515",
-"uid": "s:40~l:54~t:2515",
-"order": 1,
-"homeAway": "away",
-"winner": true,
-"team": {
-"id": "2515",
-"guid": "733cbe6d-f24a-b27b-6c02-93e2e7892162",
-"uid": "s:40~l:54~t:2515",
-"location": "Radford",
-"name": "Highlanders",
-"nickname": "Radford",
-"abbreviation": "RAD",
-"displayName": "Radford Highlanders",
-"color": "BC1515",
-"alternateColor": "c2c3c0",
-"logos": [
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"default"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2515.png",
-"width": 500,
-"height": 500,
-"alt": "",
-"rel": [
-"full",
-"dark"
-],
-"lastUpdated": "2018-06-05T12:08Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_white_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_white_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_black_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_black_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_primary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_primary_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_on_secondary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_on_secondary_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_black.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_black"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/primary_logo_white.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"primary_logo_white"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_white_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_white_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_black_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_black_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_primary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_primary_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_on_secondary_color.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_on_secondary_color"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_black.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_black"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-},
-{
-"href": "https://a.espncdn.com/guid/733cbe6d-f24a-b27b-6c02-93e2e7892162/logos/secondary_logo_white.png",
-"width": 4096,
-"height": 4096,
-"alt": "",
-"rel": [
-"full",
-"secondary_logo_white"
-],
-"lastUpdated": "2026-07-23T17:39Z"
-}
-],
-"groups": {
-"id": "6",
-"parent": {
-"id": "50",
-"name": "NCAA Division I",
-"slug": "ncaa-division-i"
-},
-"isConference": true,
-"slug": "big-south-conference"
-},
-"links": [
-{
-"rel": [
-"clubhouse",
-"desktop",
-"team"
-],
-"href": "https://www.espn.com/womens-college-basketball/team/_/id/2515/radford-highlanders",
-"text": "Clubhouse"
-}
-]
-},
-"score": "83",
-"linescores": [
-{
-"displayValue": "20"
-},
-{
-"displayValue": "22"
-},
-{
-"displayValue": "21"
-},
-{
-"displayValue": "20"
-}
-],
-"record": [
-{
-"type": "total",
-"summary": "2-2",
-"displayValue": "2-2"
-},
-{
-"type": "road",
-"summary": "1-2",
-"displayValue": "1-2"
-},
-{
-"type": "vsconf",
-"summary": "0-0",
-"displayValue": "0-0"
-}
-],
-"possession": false
-}
-],
-"status": {
-"type": {
-"id": "3",
-"name": "STATUS_FINAL",
-"state": "post",
-"completed": true,
-"description": "Final",
-"detail": "Final",
-"shortDetail": "Final"
-}
-},
-"broadcasts": [
-{
-"type": {
-"id": "4",
-"shortName": "Streaming"
-},
-"market": {
-"id": "2",
-"type": "Home"
-},
-"media": {
-"shortName": "FloSports"
-},
-"lang": "en",
-"region": "us",
-"isNational": false
-}
-],
-"boxscoreMinutes": true
-}
-],
-"links": [
-{
-"rel": [
-"summary",
-"desktop",
-"event"
-],
-"href": "https://www.espn.com/womens-college-basketball/game/_/gameId/401911506/radford-campbell",
-"text": "Gamecast",
-"shortText": "Summary",
-"isExternal": false,
-"isPremium": false
-},
-{
-"rel": [
-"boxscore",
-"desktop",
-"event"
-],
-"href": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911506",
-"text": "Box Score",
-"shortText": "Box Score",
-"isExternal": false,
-"isPremium": false
-},
-{
-"rel": [
-"pbp",
-"desktop",
-"event"
-],
-"href": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401911506",
-"text": "Play-by-Play",
-"shortText": "Play-by-Play",
-"isExternal": false,
-"isPremium": false
-},
-{
-"rel": [
-"teamstats",
-"desktop",
-"event"
-],
-"href": "https://www.espn.com/womens-college-basketball/matchup?gameId=401911506",
-"text": "Team Stats",
-"shortText": "Team Stats",
-"isExternal": false,
-"isPremium": false
-}
-],
-"week": 2,
-"league": {
-"id": "54",
-"uid": "s:40~l:54",
-"name": "NCAA Women's Basketball",
-"abbreviation": "NCAAW",
-"shortName": "NCAAW",
-"midsizeName": "NCAAW Basketball",
-"slug": "womens-college-basketball",
-"isTournament": false,
-"links": [
-{
-"rel": [
-"index",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/",
-"text": "Index"
-},
-{
-"rel": [
-"index",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54",
-"text": "Index"
-},
-{
-"rel": [
-"schedule",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/schedule",
-"text": "Schedule"
-},
-{
-"rel": [
-"schedule",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=scores",
-"text": "Schedule"
-},
-{
-"rel": [
-"standings",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/standings",
-"text": "Standings"
-},
-{
-"rel": [
-"standings",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=standings",
-"text": "Standings"
-},
-{
-"rel": [
-"rankings",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/rankings",
-"text": "Rankings"
-},
-{
-"rel": [
-"rankings",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=rankings",
-"text": "Rankings"
-},
-{
-"rel": [
-"scores",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/scoreboard",
-"text": "Scores"
-},
-{
-"rel": [
-"scores",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=scores",
-"text": "Scores"
-},
-{
-"rel": [
-"stats",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/stats",
-"text": "Stats"
-},
-{
-"rel": [
-"stats",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=stats",
-"text": "Stats"
-},
-{
-"rel": [
-"teams",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/teams",
-"text": "Teams"
-},
-{
-"rel": [
-"injuries",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/injuries",
-"text": "Injuries"
-},
-{
-"rel": [
-"odds",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/odds",
-"text": "Odds"
-},
-{
-"rel": [
-"odds",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=odds",
-"text": "Odds"
-},
-{
-"rel": [
-"playoff-bracket",
-"desktop",
-"league"
-],
-"href": "https://www.espn.com/womens-college-basketball/bracket",
-"text": "Bracket"
-},
-{
-"rel": [
-"playoff-bracket",
-"sportscenter",
-"app",
-"league"
-],
-"href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:54&section=bracket",
-"text": "Bracket"
-}
-],
-"logos": [
-{
-"href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-"rel": [
-"full",
-"default"
-]
-},
-{
-"href": "https://a.espncdn.com/redesign/assets/img/icons/NCAASports_WomensBasketball.png",
-"rel": [
-"full",
-"dark"
-]
-}
-]
-}
-},
 "wallclockAvailable": true,
 "meta": {
 "group": "10",

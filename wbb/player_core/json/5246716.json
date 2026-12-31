@@ -161,11 +161,11 @@
 "abbreviation": "USA"
 },
 "slug": "jasmyn-strobridge",
-"jersey": "2",
+"jersey": "1",
 "hand": {
-"type": "RIGHT",
-"abbreviation": "R",
-"displayValue": "Right"
+"type": "LEFT",
+"abbreviation": "L",
+"displayValue": "Left"
 },
 "flag": {
 "href": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
@@ -184,7 +184,10 @@
 },
 "linked": true,
 "team": {
-"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/seasons/2027/teams/2695?lang=en&region=us"
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/seasons/2027/teams/2019?lang=en&region=us"
+},
+"statistics": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/athletes/5246716/statistics?lang=en&region=us"
 },
 "experience": {
 "years": 4,
@@ -197,5 +200,8 @@
 "name": "Active",
 "type": "active",
 "abbreviation": "Active"
+},
+"statisticslog": {
+"$ref": "http://sports.core.api.espn.com/v2/sports/basketball/leagues/womens-college-basketball/athletes/5246716/statisticslog?lang=en&region=us"
 }
 }
